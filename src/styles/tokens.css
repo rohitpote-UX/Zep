@@ -1,0 +1,119 @@
+/* ==========================================================================
+   ZEP CONSTRUCTION — DESIGN SYSTEM TOKENS
+   Palette: Charcoal (#20211F), Ivory (#F4F1EA), Stone (#B9B1A3),
+            Bronze (#997C59), Neutral Grey (#777A73)
+   Spacing unit: 8px grid
+   ========================================================================== */
+
+:root {
+  /* Brand & Semantic Colours (Light Theme Default) */
+  --color-ink: #20211f;
+  --color-paper: #f4f1ea;
+  --color-stone: #b9b1a3;
+  --color-accent: #997c59;
+  --color-muted: #777a73;
+  --color-line: rgba(32, 33, 31, 0.14);
+  --color-surface: #ebe6dc;
+
+  /* AA Accessible Text Extensions */
+  --color-muted-ink: #575952;
+  --color-accent-ink: #72593b;
+  --color-paper-translucent: rgba(244, 241, 234, 0.86);
+  --color-ink-subtle: rgba(32, 33, 31, 0.06);
+
+  /* Typography Scale (Fluid) */
+  --text-hero: clamp(2.9rem, 7.5vw, 7rem);
+  --text-h1: clamp(2.5rem, 5.5vw, 5rem);
+  --text-h2: clamp(2.1rem, 4.5vw, 4.5rem);
+  --text-h3: clamp(1.5rem, 2.5vw, 2.5rem);
+  --text-body: clamp(0.9375rem, 1.1vw, 1.125rem);
+  --text-small: 0.875rem;
+  --text-caption: 0.75rem;
+
+  /* Tracking & Leading */
+  --tracking-hero: -0.035em;
+  --tracking-display: -0.025em;
+  --tracking-tight: -0.015em;
+  --tracking-eyebrow: 0.14em;
+  --leading-display: 0.98;
+  --leading-heading: 1.08;
+  --leading-body: 1.6;
+
+  /* Layout & 8px Spacing Rhythm */
+  --space-unit: 8px;
+  --container-width: 1440px;
+  --grid-columns: 12;
+  --grid-gap: 16px;
+  --page-gutter: 20px;
+  --section-space: 72px;
+  --header-height: 72px;
+
+  /* Radii & Elevation */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-pill: 9999px;
+
+  /* Motion Timing Tokens */
+  --duration-fast: 250ms;
+  --duration-normal: 450ms;
+  --duration-reveal: 700ms;
+  --duration-cinematic: 1000ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.87, 0, 0.13, 1);
+
+  /* Z-Index Scale */
+  --z-base: 1;
+  --z-elevated: 10;
+  --z-header: 40;
+  --z-floating: 45;
+  --z-overlay: 60;
+  --z-cursor: 80;
+  --z-preloader: 90;
+}
+
+/* Tablet: 640px – 1023px */
+@media (min-width: 640px) {
+  :root {
+    --page-gutter: 32px;
+    --section-space: 88px;
+    --grid-gap: 24px;
+    --header-height: 80px;
+  }
+}
+
+/* Desktop: 1024px – 1439px */
+@media (min-width: 1024px) {
+  :root {
+    --page-gutter: 48px;
+    --section-space: 128px;
+    --grid-gap: 24px;
+    --header-height: 88px;
+  }
+}
+
+/* Large Desktop: 1440px+ */
+@media (min-width: 1440px) {
+  :root {
+    --page-gutter: 48px;
+    --section-space: 144px;
+    --grid-gap: 32px;
+  }
+}
+
+/* Dark Theme Surface Scope (Selected Cinematic Sections & Footer) */
+[data-theme="dark"],
+.theme-dark {
+  --color-ink: #f4f1ea;
+  --color-paper: #20211f;
+  --color-stone: #b9b1a3;
+  --color-accent: #997c59;
+  --color-muted: #9b9d96;
+  --color-line: rgba(244, 241, 234, 0.16);
+  --color-surface: #2a2b28;
+
+  --color-muted-ink: #b9b1a3;
+  --color-accent-ink: #c7a982;
+  --color-paper-translucent: rgba(32, 33, 31, 0.86);
+  --color-ink-subtle: rgba(244, 241, 234, 0.08);
+}

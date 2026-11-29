@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "services": "Services",
+    "gallery": "Gallery",
+    "blog": "Blog",
+    "contact": "Contact",
+    "inquire": "Inquire"
+  },
+  "hero": {
+    "eyebrow": "CONSTRUCTION | QUALITY | TRUST",
+    "headlineLine1": "Building Strong Foundations.",
+    "headlineLine2": "Creating Lasting Spaces.",
+    "description": "From residential homes to commercial developments, we bring together quality materials, skilled manpower and modern construction practices to deliver strong, safe and durable spaces.",
+    "primaryCta": "Discuss Your Project",
+    "secondaryCta": "Explore Our Services",
+    "caption": "ZEP Construction · Maharashtra, India"
+  },
+  "about": {
+    "eyebrow": "ABOUT ZEP",
+    "headingLine1": "Building with Purpose.",
+    "headingLine2": "Delivering with Trust.",
+    "description": "ZEP Construction focuses on delivering dependable construction solutions through quality materials, skilled manpower and modern building practices. Our approach is built around careful planning, transparent dealings and a commitment to customer satisfaction.",
+    "cta": "About ZEP",
+    "missionHeading": "Our Mission",
+    "missionText": "To deliver strong, safe and durable construction to clients using quality materials, skilled manpower and modern construction methods."
+  },
+  "services": {
+    "heading": "Our Services",
+    "intro": "Comprehensive construction solutions designed to meet residential and commercial requirements.",
+    "exploreCta": "Explore Service"
+  },
+  "strengths": {
+    "eyebrow": "OUR STRENGTHS",
+    "heading": "Why Choose ZEP?"
+  },
+  "process": {
+    "eyebrow": "OUR PROCESS",
+    "heading": "How We Work"
+  },
+  "faq": {
+    "heading": "Frequently Asked Questions"
+  },
+  "projects": {
+    "emptyState": "Our project portfolio will be updated soon."
+  },
+  "cta": {
+    "heading": "Planning Your Next Project?",
+    "description": "Let's discuss your construction requirements and explore the right approach for your project.",
+    "button": "Contact Us"
+  },
+  "contact": {
+    "whatsappFirstNote": "Reach our team quickly on WhatsApp or phone to discuss your project requirements.",
+    "primaryLabel": "Primary",
+    "secondaryLabel": "Secondary"
+  }
+}

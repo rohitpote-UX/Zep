@@ -1,0 +1,1152 @@
+{
+  "common": {
+    "brandName": "ZEP Construction",
+    "brandShort": "ZEP",
+    "brandSuffix": "Construction",
+    "telephone": "Telephone",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "call": "Call",
+    "view": "View",
+    "all": "All",
+    "contactStudio": "Contact Studio",
+    "regionFallback": "Maharashtra, India",
+    "preloaderTagline": "Architecture · Craft · Structure",
+    "preloaderStatus": "Initialising Atelier",
+    "industry": "Architectural Construction & Development"
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "services": "Services",
+    "gallery": "Gallery",
+    "videos": "Films & Reviews",
+    "blog": "Blog",
+    "contact": "Contact",
+    "careers": "Careers",
+    "privacyPolicy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "inquireCta": "Inquire",
+    "discussCommission": "Discuss a Commission",
+    "menuLabel": "Menu",
+    "closeHint": "Close",
+    "indexLabel": "Index",
+    "menuSubtitles": {
+      "home": "Studio Overview",
+      "about": "Practice & Ethics",
+      "projects": "Built Commissions",
+      "services": "Core Disciplines",
+      "gallery": "Site Archive",
+      "videos": "Client Stories & Reels",
+      "blog": "Field Journal",
+      "contact": "Start a Dialogue"
+    },
+    "menuCaptions": {
+      "home": "Limestone and structural concrete residences built across Maharashtra.",
+      "about": "Disciplined site engineering from layout grid to handover.",
+      "projects": "Residential and commercial architecture crafted for structural longevity.",
+      "services": "Turnkey construction, RCC structural framing, and active site supervision.",
+      "gallery": "Verified field photography spanning structure, materials, and finishes.",
+      "videos": "Watch client testimonials, live site execution, and completed project walkthroughs.",
+      "blog": "Practical construction guidance on planning, materials, and RCC strength.",
+      "contact": "Discuss drawings, site visits, budgets, and timelines with our team."
+    }
+  },
+  "accessibility": {
+    "languageSwitcher": "Language selection",
+    "switchToEnglish": "Switch language to English",
+    "switchToMarathi": "Switch language to Marathi",
+    "skipToContent": "Skip to main content",
+    "returnHome": "{brandName} — Return to homepage",
+    "primaryNav": "Primary navigation",
+    "openMenu": "Open navigation menu",
+    "mobileMenuDialog": "Site navigation",
+    "mobileHomeLink": "{companyName} home",
+    "closeMenu": "Close navigation menu",
+    "mobileNav": "Mobile primary navigation",
+    "breadcrumb": "Breadcrumb",
+    "backToTop": "Back to top of page",
+    "quickMobileContact": "Quick mobile contact",
+    "messageWhatsapp": "Message {brandName} on WhatsApp ({phone})",
+    "openContactPage": "Open contact inquiry page",
+    "callPhone": "Call {brandName} at {phone}",
+    "contactBrand": "Contact {brandName}",
+    "loadingPage": "Loading page content",
+    "loadingProjects": "Loading projects",
+    "scrollToIntro": "Scroll to company introduction",
+    "openInLightbox": "Open in gallery lightbox",
+    "inspectImage": "Inspect {alt} in full gallery viewer",
+    "galleryFilterTabs": "Gallery category filter",
+    "galleryViewerDialog": "Gallery viewer: {title}",
+    "closeGalleryViewer": "Close gallery viewer",
+    "previousImage": "Previous image",
+    "nextImage": "Next image",
+    "officeMap": "{brandName} office location map"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "CONSTRUCTION | QUALITY | TRUST",
+      "headlineLine1": "Building Strong Foundations.",
+      "headlineLine2": "Creating Lasting Spaces.",
+      "description": "From residential homes to commercial developments, we bring together quality materials, skilled manpower and modern construction practices to deliver strong, safe and durable spaces.",
+      "primaryCta": "Discuss Your Project",
+      "secondaryCta": "Explore Our Services",
+      "caption": "ZEP Construction · Maharashtra, India",
+      "scroll": "Scroll"
+    },
+    "heroStats": {
+      "regionLabel": "ZEP Construction key highlights",
+      "supportingText": "Quality materials, skilled people and modern methods come together to build spaces made to last.",
+      "items": {
+        "experience": {
+          "label": "Years of Experience"
+        },
+        "projects": {
+          "label": "Projects Completed"
+        },
+        "rating": {
+          "label": "Client Rating\u00A0/\u00A05"
+        }
+      }
+    },
+    "intro": {
+      "eyebrow": "ABOUT ZEP",
+      "headingLine1": "Building with Purpose.",
+      "headingLine2": "Delivering with Trust.",
+      "lead": "ZEP Construction focuses on delivering dependable construction solutions through quality materials, skilled manpower and modern building practices. Our approach is built around careful planning, transparent dealings and a commitment to customer satisfaction.",
+      "body": "We work closely with homeowners and business owners across residential, commercial, structural, renovation, and turnkey mandates.",
+      "cta": "About ZEP"
+    },
+    "achievements": {
+      "eyebrow": "Verified Practice Metrics",
+      "heading": "Audited delivery records managed in Filament",
+      "emptyDescription": "Verified experience counters publish here automatically once audited metrics are marked verified in the Achievements admin panel. Unverified metrics are omitted.",
+      "labels": {
+        "completed": "Projects Completed",
+        "years": "Years of Experience",
+        "clients": "Satisfied Clients",
+        "ongoing": "Ongoing Projects"
+      }
+    },
+    "featuredProjects": {
+      "eyebrow": "Selected Works",
+      "title": "Selected structures across residential and commercial construction.",
+      "description": "Verified projects and site developments undertaken by ZEP Construction.",
+      "noticeContext": "Featured projects"
+    },
+    "ongoing": {
+      "eyebrow": "Active Sites",
+      "title": "Ongoing works in active structural and facade execution.",
+      "description": "Live construction status, current site stage, and field documentation updated strictly from verified engineering logs."
+    },
+    "testimonials": {
+      "eyebrow": "Client Perspective",
+      "title": "Trusted by homeowners, architects, and institutional partners.",
+      "descriptionPublished": "Verified remarks from commissioned clients and collaborating architectural practices.",
+      "descriptionPending": "Client endorsements publish here only after explicit client sign-off.",
+      "emptyEyebrow": "Client References",
+      "emptyBody": "Verified client testimonials publish once approved in Filament Admin. Direct private references can be requested during initial project consultation.",
+      "requestReferences": "Request References"
+    },
+    "finalCta": {
+      "eyebrow": "START A CONVERSATION",
+      "heading": "Planning Your Next Project?",
+      "description": "Let's discuss your construction requirements and explore the right approach for your project.",
+      "primaryButton": "Contact Us",
+      "whatsappButton": "WhatsApp Enquiry"
+    },
+    "catalanVault": {
+      "eyebrow": "STRUCTURAL INNOVATION • HANDS-ON WORKSHOP",
+      "title": "Catalan Vault & Sustainable Masonry.",
+      "description": "Combining herringbone brick vaulting, funicular catenary geometry, and natural terracotta mud pots to engineer self-supporting, thermally cool architectural shells.",
+      "cta": "Explore Our Craft",
+      "platePrefix": "PLATE",
+      "inspectHint": "Inspect Plate",
+      "closeViewer": "Close plate viewer",
+      "previousPlate": "Previous plate",
+      "nextPlate": "Next plate",
+      "filters": {
+        "all": "All Plates",
+        "geometry": "Formwork & Geometry",
+        "shell": "Vault Shell & Materials",
+        "workshop": "Workshop & Craft"
+      },
+      "plates": {
+        "p1": {
+          "title": "Catenary Herringbone Vault",
+          "caption": "Self-supporting brick Catalan vault demonstrated with live funicular chain geometry.",
+          "tag": "Shell Geometry"
+        },
+        "p2": {
+          "title": "Vault & Terracotta Samples",
+          "caption": "Completed double-curved brick shell paired with mud-pot and bamboo material studies.",
+          "tag": "Completed Shell"
+        },
+        "p3": {
+          "title": "Natural Material Palette",
+          "caption": "Terracotta filler pots, clay tiles, woven bamboo mats, wire mesh, and basalt stone.",
+          "tag": "Materials"
+        },
+        "p4": {
+          "title": "Funicular Wire Model",
+          "caption": "Physical structural scale model mapping pure compression ribs before full-scale build.",
+          "tag": "Structural Study"
+        },
+        "p5": {
+          "title": "Hands-On Workshop Seminar",
+          "caption": "Architects and engineers gathered for the Catalan Vault with Mud Pots field workshop.",
+          "tag": "Knowledge Share"
+        },
+        "p6": {
+          "title": "Bamboo Centering Framework",
+          "caption": "Precision bamboo scaffolding and arched edge guides erected for the shell profile.",
+          "tag": "Formwork"
+        },
+        "p7": {
+          "title": "Woven Mat Formwork",
+          "caption": "Flexible bamboo mat centering supporting the initial masonry rib and mortar bed.",
+          "tag": "Centering"
+        },
+        "p8": {
+          "title": "Vaulted Pavilion Session",
+          "caption": "Technical presentation hosted directly beneath the acoustically calm brick vault.",
+          "tag": "Field Session"
+        },
+        "p9": {
+          "title": "Craft & Certification",
+          "caption": "Workshop completion and recognition beneath the finished Catalan brick arch.",
+          "tag": "Recognition"
+        }
+      }
+    }
+  },
+  "mission": {
+    "heading": "Our Mission",
+    "statement": "To deliver strong, safe and durable construction to clients using quality materials, skilled manpower and modern construction methods."
+  },
+  "strengths": {
+    "section": {
+      "eyebrow": "OUR STRENGTHS",
+      "title": "Why Choose ZEP?",
+      "description": "Guided by quality materials, careful planning, and transparent client communication across every project stage."
+    },
+    "items": {
+      "strength01": {
+        "title": "Quality Work Guarantee",
+        "description": "Focused attention on workmanship, material selection and dependable execution across every building stage."
+      },
+      "strength02": {
+        "title": "Proper Time Planning",
+        "description": "Structured scheduling and coordinated site milestones to support steady, organized construction progress."
+      },
+      "strength03": {
+        "title": "Transparent Dealings",
+        "description": "Clear communication around project scope, material selection and execution expectations at every step."
+      },
+      "strength04": {
+        "title": "Excellent Build Quality",
+        "description": "Skilled execution and modern building practices combined to deliver strong, safe and durable structures."
+      },
+      "strength05": {
+        "title": "Customer Trust & Satisfaction",
+        "description": "A client-centered approach built around responsive communication and dependable project follow-through."
+      }
+    }
+  },
+  "process": {
+    "section": {
+      "eyebrow": "OUR PROCESS",
+      "title": "How We Work",
+      "description": "Five clear stages from initial consultation through quality checks and final handover."
+    },
+    "stages": {
+      "approach01": {
+        "title": "CONSULTATION",
+        "description": "Understanding your requirements, project goals and expectations.",
+        "detail": "Initial discussion on site requirements, scope preferences, and project direction."
+      },
+      "approach02": {
+        "title": "PLANNING",
+        "description": "Planning the project scope, materials, resources and execution approach.",
+        "detail": "Coordinating drawings, material choices, manpower, and staged work sequence."
+      },
+      "approach03": {
+        "title": "EXECUTION",
+        "description": "Carrying out construction activities according to the agreed plan.",
+        "detail": "Coordinated civil, structural, and finishing work by skilled site teams."
+      },
+      "approach04": {
+        "title": "QUALITY CHECKS",
+        "description": "Reviewing workmanship and construction quality throughout the process.",
+        "detail": "Ongoing internal site reviews of materials, levels, and finishing consistency."
+      },
+      "approach05": {
+        "title": "HANDOVER",
+        "description": "Completing the agreed work and handing over the project.",
+        "detail": "Final walkthrough and orderly completion of all agreed project deliverables."
+      }
+    }
+  },
+  "about": {
+    "overview": {
+      "eyebrow": "Company Overview",
+      "headingWithCity": "Rooted in {city}, {country}.",
+      "headingDefault": "Built by {brandName}.",
+      "noticeContext": "Company profile details"
+    },
+    "vision": {
+      "eyebrow": "Vision",
+      "statement": "Delivering practical, lasting structures built with sound materials, skilled workmanship, and transparent client collaboration."
+    },
+    "values": {
+      "eyebrow": "Core Values",
+      "title": "Principles guiding every drawing, pour, and handover.",
+      "items": {
+        "val01": {
+          "title": "Quality Materials",
+          "description": "Careful attention to material selection aligned with strength and longevity requirements."
+        },
+        "val02": {
+          "title": "Skilled Manpower",
+          "description": "Experienced site teams committed to disciplined workmanship and clean execution."
+        },
+        "val03": {
+          "title": "Transparent Dealings",
+          "description": "Clear scope communication and honest updates across every milestone of work."
+        },
+        "val04": {
+          "title": "Client Satisfaction",
+          "description": "Dependable coordination designed around safe, practical, and lasting outcomes."
+        }
+      }
+    },
+    "leadership": {
+      "portraitPending": "Portrait Pending Upload",
+      "directorEyebrow": "Founding Perspective",
+      "directorRoleFallback": "Practice Leadership",
+      "founderBadge": "Founder — ZEP Construction",
+      "founderTitle": "Founder & Managing Director",
+      "founderCompany": "ZEP Construction, Maharashtra",
+      "founderQuote": "Every structure we build carries our name and our word. When sound engineering, honest materials, and disciplined site execution come together, a building becomes a legacy that stands for generations.",
+      "founderCaption": "Leading design discipline, structural quality, and transparent client delivery.",
+      "founderPortraitAlt": "Founder of ZEP Construction standing in front of the ZEP Construction signage",
+      "founderCta": "Discuss Your Project",
+      "teamEyebrow": "Leadership & Team",
+      "teamHeading": "Meet the architects and engineers steering every detail."
+    },
+    "team": {
+      "empty": "No team member profiles have been published yet. Add verified profiles and authentic photos under Team Members in Filament Admin.",
+      "noticeContext": "Team profiles",
+      "items": {
+        "zep-team-01": {
+          "role": "Leadership",
+          "bio": "Site supervision, material coordination, and execution planning in {city}."
+        }
+      }
+    },
+    "credentials": {
+      "eyebrow": "Credentials & Governance",
+      "title": "Registrations, safety compliance, and verified accreditations.",
+      "statutoryEyebrow": "Statutory Notice",
+      "empty": "Verified certifications and accreditations publish here only once explicitly verified in Company Settings inside Filament Admin."
+    }
+  },
+  "services": {
+    "section": {
+      "eyebrow": "OUR SERVICES",
+      "pageEyebrow": "Capabilities",
+      "title": "Our Services",
+      "description": "Comprehensive construction solutions designed to meet residential and commercial requirements.",
+      "noticeContext": "Service capabilities",
+      "pageNoticeContext": "Services",
+      "emptyState": "Service details will be updated soon."
+    },
+    "actions": {
+      "exploreService": "Explore Service",
+      "discussService": "Discuss {serviceTitle}"
+    },
+    "labels": {
+      "coreDeliverables": "Core Deliverables",
+      "supportingProjects": "Supporting Project References"
+    },
+    "faq": {
+      "eyebrow": "SERVICE FAQ",
+      "title": "Frequently Asked Questions"
+    },
+    "items": {
+      "residential-construction": {
+        "eyebrow": "Residential",
+        "title": "Residential Construction",
+        "description": "Construction solutions for homes, planned with attention to structural quality, functionality and lasting comfort.",
+        "overview": "Planned residential building works focused on structural integrity, practical layout coordination, quality material selection, and reliable site execution.",
+        "d1": "Planned residential structural execution",
+        "d2": "Coordinated material selection and site supervision",
+        "d3": "Finishing works as per agreed project scope",
+        "faqQuestion": "Do you undertake residential construction projects?",
+        "faqAnswer": "ZEP Construction offers residential construction services. Contact our team to discuss your requirements and project scope."
+      },
+      "commercial-construction": {
+        "eyebrow": "Commercial",
+        "title": "Commercial Construction",
+        "description": "Construction solutions for commercial spaces with a focus on practical planning, quality and reliable execution.",
+        "overview": "Commercial building execution tailored to operational practicality, planned workflows, and consistent site supervision across structural and finishing stages.",
+        "d1": "Commercial space structure and civil execution",
+        "d2": "Coordinated trade scheduling and resource management",
+        "d3": "Planned handover readiness per approved brief",
+        "faqQuestion": "Do you provide commercial construction services?",
+        "faqAnswer": "Yes, ZEP Construction undertakes commercial construction works. Connect with our team over phone or WhatsApp to share your project outline."
+      },
+      "turnkey-projects": {
+        "eyebrow": "End-to-End Delivery",
+        "title": "Turnkey Projects",
+        "description": "Coordinated project solutions from initial planning through execution and final handover.",
+        "overview": "Integrated project execution handling planning coordination, material sourcing, skilled workforce deployment, and step-by-step delivery under clear communication.",
+        "d1": "Single-point coordination from planning to completion",
+        "d2": "Scheduled execution across all building stages",
+        "d3": "Final project readiness and client handover",
+        "faqQuestion": "Can I discuss a complete turnkey project?",
+        "faqAnswer": "Yes. We discuss end-to-end turnkey project requirements covering planning coordination, execution, and handover based on your site and goals."
+      },
+      "home-renovation": {
+        "eyebrow": "Renovation",
+        "title": "Home Renovation",
+        "description": "Renovation solutions to improve the functionality, appearance and usability of existing homes.",
+        "overview": "Thoughtful upgrades and remodelling for existing residential properties to enhance daily comfort, layout flow, and long-term durability.",
+        "d1": "Site condition assessment and scope definition",
+        "d2": "Layout modifications and civil upgrades",
+        "d3": "Surface renewal and practical finishing improvements",
+        "faqQuestion": "Do you undertake home renovation work?",
+        "faqAnswer": "Yes, we undertake residential renovation works tailored to improve the usability, appearance, and upkeep of existing homes."
+      },
+      "structural-construction": {
+        "eyebrow": "Core Structure",
+        "title": "Structural Construction",
+        "description": "Structural construction work carried out with attention to planning, material quality and execution requirements.",
+        "overview": "Disciplined foundation, RCC framing, and masonry execution aligned with structural drawings, material standards, and safety practices.",
+        "d1": "Substructure and RCC framework execution",
+        "d2": "Skilled reinforcement, shuttering, and concrete placement",
+        "d3": "Masonry and core structural completion",
+        "faqQuestion": "Can I enquire about structural construction?",
+        "faqAnswer": "Yes, you can reach out to discuss standalone structural construction works as well as complete building requirements."
+      },
+      "construction-supervision-management": {
+        "eyebrow": "Supervision",
+        "title": "Construction Supervision & Project Management",
+        "description": "Construction coordination and supervision to support planned execution and project management.",
+        "overview": "Dedicated on-site coordination, work sequence planning, workmanship reviews, and transparent client reporting across active construction milestones.",
+        "d1": "Site work coordination and stage tracking",
+        "d2": "Ongoing workmanship and material checks",
+        "d3": "Clear communication with clients and project teams",
+        "faqQuestion": "Do you provide construction supervision and project management?",
+        "faqAnswer": "Yes, ZEP Construction offers construction supervision and project management support to help keep execution organized and on track."
+      },
+      "complete-construction-with-material": {
+        "eyebrow": "With Material",
+        "title": "Complete Construction with Material",
+        "description": "Construction solutions that include material and work as per the agreed project scope.",
+        "overview": "Complete building packages combining quality construction materials, skilled labour, and disciplined site execution matched to your agreed scope.",
+        "d1": "Procurement and supply of agreed construction materials",
+        "d2": "Skilled labour and end-to-end site execution",
+        "d3": "Transparent scope clarity from start to handover",
+        "faqQuestion": "Can I discuss construction with materials included?",
+        "faqAnswer": "Yes. Contact us to discuss construction packages with materials included based on your agreed project scope and preferences."
+      }
+    }
+  },
+  "projects": {
+    "page": {
+      "eyebrow": "Selected Works",
+      "title": "Residential, commercial, and construction developments.",
+      "description": "Explore verified residential and commercial construction works by ZEP Construction."
+    },
+    "dossiers": {
+      "eyebrow": "ARCHITECTURAL DOSSIERS • DESIGN DRAWINGS",
+      "title": "Working Drawings & Design Models.",
+      "description": "Inspect our architectural elevations, 3D concept presentations, and project design sheets directly in your browser or open the full PDF.",
+      "folioPrefix": "FOLIO",
+      "fileBadge": "PDF DESIGN",
+      "viewDrawing": "View Design",
+      "openPdf": "Open PDF",
+      "closeViewer": "Close PDF viewer",
+      "previousFolio": "Previous design folio",
+      "nextFolio": "Next design folio",
+      "items": {
+        "d1": {
+          "title": "Model Revision 02 — Architectural Elevation",
+          "caption": "Comprehensive 3D facade study, massing proportions, and exterior material palette.",
+          "tag": "Concept Model",
+          "size": "8.9 MB"
+        },
+        "d2": {
+          "title": "Mr. Omkar Saheb Residence — Design Dossier",
+          "caption": "Complete residential architectural layout, elevation views, and spatial planning sheet.",
+          "tag": "Residential Design",
+          "size": "4.4 MB"
+        },
+        "d3": {
+          "title": "Mr. Saurabh Residence — Architectural Drawings",
+          "caption": "Detailed project design sheet covering facade treatment and structural proportions.",
+          "tag": "Working Sheet",
+          "size": "0.7 MB"
+        }
+      }
+    },
+    "emptyState": "Our project portfolio will be updated soon.",
+    "actions": {
+      "exploreProject": "Explore Project",
+      "viewAllProjects": "View All Projects",
+      "viewProject": "View Project"
+    },
+    "labels": {
+      "location": "Location",
+      "year": "Year",
+      "currentStage": "Current Stage",
+      "activeConstructionFallback": "Active Construction",
+      "verifiedProgress": "Verified Progress",
+      "lastUpdate": "Last Update"
+    },
+    "status": {
+      "completed": "Completed",
+      "ongoing": "Ongoing",
+      "upcoming": "Upcoming",
+      "defaultStatus": "Commissioned"
+    },
+    "card": {
+      "defaultTitle": "Architectural Commission",
+      "defaultLocation": "[CITY, MAHARASHTRA]"
+    },
+    "categories": {
+      "residential": "Residential Construction",
+      "commercial": "Commercial Construction",
+      "turnkey": "Turnkey Projects",
+      "renovation": "Home Renovation",
+      "structural": "Structural Construction"
+    },
+    "filters": {
+      "categoryLegend": "Project Category",
+      "searchLabel": "Search",
+      "searchPlaceholder": "Search title, typology, or location...",
+      "statusLabel": "Status",
+      "allStatuses": "All Statuses",
+      "locationLabel": "Location",
+      "allLocations": "All Locations",
+      "yearLabel": "Year",
+      "allYears": "All Years",
+      "sortLabel": "Sort",
+      "sortLatest": "Latest First",
+      "sortOldest": "Oldest First",
+      "chipCategory": "Category",
+      "reset": "Reset Filters",
+      "resetAll": "Reset All Filters"
+    },
+    "directory": {
+      "eyebrow": "Portfolio",
+      "noticeContext": "Project portfolio",
+      "updating": "Updating portfolio...",
+      "countOne": "{count} commission shown",
+      "countMany": "{count} commissions shown",
+      "emptySubtext": "Verified residential and commercial works from ZEP Construction will be added here as portfolio records are approved.",
+      "noMatchesEyebrow": "No Matching Projects",
+      "noMatchesTitle": "No commissions match the selected filter combination.",
+      "noMatchesBody": "Adjust your search terms or reset active filters to view all works.",
+      "loadMore": "Load More Projects ({remaining} remaining)"
+    },
+    "detail": {
+      "allProjects": "All Projects",
+      "overviewHeading": "01 · Project Overview",
+      "challengesHeading": "02 · Site & Structural Challenges",
+      "executionHeading": "{step} · Execution Approach",
+      "specsHeading": "Specifications",
+      "specLabels": {
+        "projectType": "Project Type",
+        "builtUpArea": "Built-Up Area",
+        "location": "Location",
+        "completionYear": "Completion Year",
+        "scopeOfWork": "Scope of Work",
+        "architect": "Architect",
+        "constructionStage": "Construction Stage"
+      },
+      "enquireScope": "Enquire About Similar Scope",
+      "logEyebrow": "Construction Log",
+      "logTitle": "Phased execution timeline.",
+      "galleryEyebrow": "Project Gallery",
+      "galleryTitle": "Architectural plates & site details.",
+      "filmEyebrow": "Site Film",
+      "filmTitle": "Motion & walkthrough documentation.",
+      "relatedEyebrow": "Related Commissions",
+      "relatedTitle": "Continue exploring ZEP Construction."
+    },
+    "items": {
+      "zep-proj-01": {
+        "title": "Project 01 — Contemporary Two-Story Residence",
+        "summary": "Completed two-story contemporary residence featuring textured charcoal upper massing, cantilevered projections, and warm illuminated circulation bays.",
+        "overview": "Executed by ZEP Construction as a private two-story residence pairing sharp horizontal slabs, vertical window slots, and textured exterior plaster calibrated for evening architectural lighting.",
+        "executionApproach": "Constructed with disciplined RCC framing, external textured facade finishes, glazed double-height stairwell lighting, and coordinated exterior twilight illumination.",
+        "renderCaption": "3D Architectural Concept Render: Daytime exterior visualization prepared for Project 01"
+      },
+      "zep-proj-02": {
+        "title": "Project 02 — Basalt Stone & Filler-Slab Residence",
+        "summary": "Climate-responsive residential execution combining dressed black basalt plinth masonry, terracotta filler-slab roofing, and recessed coffered ceilings.",
+        "overview": "Built using dressed local black basalt plinth stonework interlocked with clay brick masonry and a thermal terracotta pot filler-slab roof system with concealed lighting conduits.",
+        "executionApproach": "Detailed structural sequence spanning braced plinth beam reinforcement, machine-hacked RCC columns for plaster bonding, and precision clay-pot coffered slab formwork."
+      },
+      "zep-proj-03": {
+        "title": "Project 03 — Turnkey Interior & Cantilevered Staircase",
+        "summary": "Turnkey interior finishing featuring a cantilevered timber-tread staircase with warm ambient backlighting and seamless marble-vein stone suites.",
+        "overview": "Finished residential interiors uniting precision metal-and-timber staircase detailing, warm amber concealed wall washing, large-format marble flooring, and garden-facing bedroom openings.",
+        "executionApproach": "Coordinated interior carpentry, concealed lighting integration, stone laying, and glazing delivery under single-point turnkey supervision."
+      },
+      "zep-proj-04": {
+        "title": "Project 04 — Hillside Brick & RCC Frame Residence",
+        "summary": "Active superstructure execution combining reinforced concrete framing, multi-level clay brickwork, and timber slab shuttering beside surrounding green hills.",
+        "overview": "Currently under construction with reinforced structural columns, clay-brick infill walls, and upper slab shuttering staged ahead of plastering and facade completion.",
+        "executionApproach": "Systematic RCC column casting, plumbed brick masonry execution, and active formwork staging inspected for structural accuracy.",
+        "currentStage": "Superstructure brickwork & slab formwork"
+      }
+    }
+  },
+  "gallery": {
+    "eyebrow": "Visual Archive",
+    "curated": {
+      "eyebrow": "CURATED FIELD FOLIO • STUDIO & SITE",
+      "title": "Architectural Light & Structural Craft.",
+      "description": "A closer editorial look at our residential elevations, commercial landmarks, and active site engineering across Maharashtra.",
+      "platePrefix": "ARCHIVE",
+      "inspectHint": "Inspect Full Frame",
+      "closeViewer": "Close image viewer",
+      "previousPlate": "Previous frame",
+      "nextPlate": "Next frame",
+      "items": {
+        "a1": {
+          "title": "Contemporary RCC Residence",
+          "caption": "Stilt-level structural columns paired with recessed architectural louvers and cantilevered balcony.",
+          "tag": "Residential Design"
+        },
+        "a2": {
+          "title": "Yadav Dairy Commercial Hub",
+          "caption": "Brick-framed glazing bays and clean geometric massing for high-visibility commercial operations.",
+          "tag": "Commercial Facade"
+        },
+        "a3": {
+          "title": "Commercial Pavilion Elevation",
+          "caption": "Integrated loading forecourt, stepped entry plinth, and disciplined exterior symmetry.",
+          "tag": "Commercial Build"
+        },
+        "a4": {
+          "title": "Foundation Grid Calibration",
+          "caption": "ZEP Construction site engineers verifying footing line markings and chalk grid tolerances.",
+          "tag": "Site Engineering"
+        },
+        "a5": {
+          "title": "Terracotta Filler-Slab Matrix",
+          "caption": "Clay pots arranged symmetrically inside steel slab reinforcement for passive thermal cooling.",
+          "tag": "Sustainable Craft"
+        },
+        "a6": {
+          "title": "Masonry & Plumb Inspection",
+          "caption": "On-site alignment verification ensuring structural plumb accuracy during active brickwork.",
+          "tag": "Field Supervision"
+        }
+      }
+    },
+    "page": {
+      "title": "Built light, formwork stages, and finished architecture.",
+      "description": "Filter across completed works, active structural stages, interiors, and site reels. Select any frame for full-screen inspection.",
+      "previewTitle": "Photography from active formwork through completed spaces.",
+      "previewDescription": "Curated architectural compositions, interior finishes, construction methodology, and video-ready project records.",
+      "openFullGallery": "Open Full Gallery",
+      "noticeContext": "Visual archive",
+      "emptyState": "No visual items match this category yet. Upload project media marked \"Include in Public Gallery\" in Filament Admin.",
+      "videoAwaiting": "Video slot awaiting asset"
+    },
+    "filters": {
+      "all": "All",
+      "completed": "Completed projects",
+      "ongoing": "Ongoing projects",
+      "process": "Construction process",
+      "architecture": "Architecture",
+      "interior": "Interior",
+      "video": "Video"
+    },
+    "items": {
+      "gal-zep-01": {
+        "title": "Marble-Vein Suite & Balcony Opening (Project 03)"
+      },
+      "gal-zep-02": {
+        "title": "Cantilevered Twilight Elevation (Project 01)"
+      },
+      "gal-zep-03": {
+        "title": "Basalt Masonry & Shell Finishing Stage (Project 02)"
+      },
+      "gal-zep-04": {
+        "title": "Compacted Basalt Boulder Foundation Soling"
+      },
+      "gal-zep-05": {
+        "title": "Site Engineering Walkthrough & Supervision"
+      },
+      "gal-zep-06": {
+        "title": "Dusk Stone Porch Illumination (Project 02)"
+      },
+      "gal-zep-07": {
+        "title": "Cantilevered Timber Staircase (Project 03)"
+      },
+      "gal-zep-08": {
+        "title": "Illuminated Filler-Slab Ceiling (Project 02)"
+      },
+      "gal-zep-09": {
+        "title": "Terracotta Clay-Pot Coffered Ceiling (Project 02)"
+      },
+      "gal-zep-10": {
+        "title": "Contemporary Dusk Residence (Project 01)"
+      },
+      "gal-zep-11": {
+        "title": "Hillside Brick & Slab Shuttering (Project 04)"
+      },
+      "gal-zep-12": {
+        "title": "Filler-Slab Clay Pots & Steel Reinforcement"
+      },
+      "gal-zep-13": {
+        "title": "Clay Pots & Electrical Conduits in Slab Formwork"
+      },
+      "gal-zep-14": {
+        "title": "Basalt Plinth & Clay Brickwork Bond (Project 02)"
+      },
+      "gal-zep-15": {
+        "title": "Brickwork Adjoining Column Shuttering (Project 02)"
+      },
+      "gal-zep-16": {
+        "title": "Clay-Brick Masonry & Concrete Coping (Project 02)"
+      },
+      "gal-zep-17": {
+        "title": "Plinth Beam Reinforcement Inside Trench Formwork"
+      },
+      "gal-zep-18": {
+        "title": "Radial RCC Column Hacking for Plaster Key"
+      },
+      "gal-zep-19": {
+        "title": "Field Masonry Alignment & Level Inspection"
+      },
+      "gal-zep-20": {
+        "title": "Foundation Layout Dimension Verification"
+      },
+      "gal-zep-21": {
+        "title": "On-Site Safety Gear & Active Execution Inspection"
+      },
+      "gal-zep-22": {
+        "title": "3D Architectural Concept Render — Contemporary Pergola Residence"
+      },
+      "gal-zep-23": {
+        "title": "3D Architectural Concept Render — Front Elevation Study"
+      },
+      "gal-zep-24": {
+        "title": "3D Architectural Concept Render — Daytime Study (Project 01)",
+        "caption": "3D Architectural Concept Render: Daytime exterior visualization prepared for Project 01"
+      },
+      "gal-zep-25": {
+        "title": "3D Architectural Concept Render — Compact Terrace Residence"
+      },
+      "gal-01": {
+        "title": "Residence Slab Elevation",
+        "caption": "Limestone courtyard facade & cantilevered slab composition"
+      },
+      "gal-02": {
+        "title": "Structural Atrium Glazing",
+        "caption": "Triple-height structural concrete bays and bronze mullions"
+      },
+      "gal-03": {
+        "title": "Precision Formwork & Rebar",
+        "caption": "Timber board-formed concrete formwork and reinforcement cage on site"
+      },
+      "gal-04": {
+        "title": "Double-Height Limestone Hall",
+        "caption": "Honed stone wall composition with natural skylight gradient"
+      },
+      "gal-05": {
+        "title": "Stepped Hillside Massing",
+        "caption": "Retaining structure integrated with hillside topography"
+      },
+      "gal-06": {
+        "title": "Material & Detailing Study",
+        "caption": "Close architectural study of concrete, dressed stone, and metal joinery"
+      },
+      "gal-07": {
+        "title": "Structural Steel & Masonry Study",
+        "caption": "Renovation and structural strengthening framework study"
+      },
+      "gal-08": {
+        "title": "Site Construction Reel (Slot Ready)",
+        "caption": "Video playback activates once verified footage is uploaded under /public/videos/."
+      }
+    }
+  },
+  "blog": {
+    "page": {
+      "eyebrow": "Journal & Monographs",
+      "title": "Field notes on materials, tolerances, and structural execution.",
+      "description": "Company-approved editorial perspectives on engineering methodology and architectural build craft."
+    },
+    "directory": {
+      "noticeContext": "Journal articles",
+      "emptyBadge": "Editorial Archive",
+      "emptyTitle": "No published journal articles yet.",
+      "emptyBody": "Published articles and field monographs appear here once created and marked published inside Filament Admin.",
+      "emptyCta": "Explore Portfolio Instead",
+      "featuredBadge": "Featured",
+      "minRead": "{minutes} min read",
+      "minShort": "{minutes} min",
+      "readArticle": "Read Article"
+    },
+    "detail": {
+      "backToJournal": "Back to Journal",
+      "contents": "Contents",
+      "inquiryEyebrow": "Commission Inquiry",
+      "inquiryHeading": "Have a project in mind?",
+      "inquiryBody": "Speak directly with our technical leadership team at {brandName}.",
+      "startProjectFallback": "Start a Project",
+      "relatedHeading": "Related Articles"
+    }
+  },
+  "careers": {
+    "page": {
+      "eyebrow": "Careers",
+      "title": "Build enduring structures with people who respect the craft.",
+      "description": "Build your engineering, architectural detailing, and site delivery career with {brandName}."
+    },
+    "culture": {
+      "eyebrow": "Studio Culture",
+      "title": "How we work on site and in pre-construction.",
+      "items": {
+        "cult01": {
+          "title": "Field-First Rigour",
+          "description": "Workmanship decisions are supported closely on site alongside skilled teams."
+        },
+        "cult02": {
+          "title": "Clear Planning",
+          "description": "Organized project scheduling supports reliable daily site execution."
+        },
+        "cult03": {
+          "title": "Safety Without Shortcuts",
+          "description": "Disciplined site practices protect people, materials, and structural quality."
+        }
+      }
+    },
+    "openings": {
+      "noticeContext": "Career openings",
+      "availableEyebrow": "Available Positions",
+      "availableTitle": "Open disciplines.",
+      "applyEyebrow": "Apply Now",
+      "applyTitle": "Submit your application securely.",
+      "applyDescription": "Uploaded resumes are stored privately and reviewed strictly by authorized hiring staff.",
+      "responsibilities": "Responsibilities",
+      "requirements": "Requirements",
+      "emptyBadge": "Current Openings: 0",
+      "emptyTitle": "No active openings are currently listed.",
+      "emptyBaseBody": "{brandName} recruits selectively as new commissions mobilize.",
+      "emptySpeculativeYes": "You may submit a speculative resume below for future consideration.",
+      "emptySpeculativeNo": "Speculative applications will open here once enabled in Company Settings."
+    }
+  },
+  "contact": {
+    "page": {
+      "eyebrow": "Commission & Consultation",
+      "title": "Let's build your next structure with clarity.",
+      "description": "Reach {brandName} to discuss residential, commercial, or technical advisory scopes."
+    },
+    "headOffice": "Head Office",
+    "whatsappEnquiry": "WhatsApp Enquiry",
+    "directWhatsappHint": "Message our team directly on WhatsApp or call to discuss your construction project.",
+    "whatsappPrefix": "WhatsApp: {phone}",
+    "telephoneLabel": "Telephone",
+    "studioHours": "Studio Hours",
+    "openGoogleMaps": "Open Location in Google Maps",
+    "mapPlaceholderNotice": "Location map links activate automatically when verified coordinates are configured in Company Settings.",
+    "whatsappPrefill": "Hello {brandName}, I would like to discuss a construction inquiry.",
+    "phoneLabels": {
+      "primary": "Primary",
+      "secondary": "Secondary"
+    }
+  },
+  "forms": {
+    "honeypotLabel": "Website",
+    "submitting": "Submitting...",
+    "uploading": "Uploading...",
+    "referencePrefix": "Reference: {code}",
+    "existingReference": "Existing reference: {code}",
+    "contact": {
+      "defaultService": "General Consultation",
+      "projectPrefill": "Inquiry regarding scope similar to {project}: ",
+      "nameLabel": "Full Name",
+      "namePlaceholder": "Your full name",
+      "phoneLabel": "Phone Number",
+      "phonePlaceholder": "Include country / area code",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "name@domain.com",
+      "locationLabel": "Project Location",
+      "locationPlaceholder": "City, district, or site address",
+      "serviceLabel": "Interested Service",
+      "messageLabel": "Message & Project Outline",
+      "messagePlaceholder": "Share approximate built-up scale, design stage, and target schedule.",
+      "consentLabel": "I consent to {companyName} reviewing this inquiry solely to respond regarding my project request.",
+      "directCorrespondence": "Direct correspondence: {email}",
+      "whatsappFooter": "WhatsApp enquiry:",
+      "submit": "Send Inquiry",
+      "successEyebrow": "Inquiry Recorded",
+      "successHeading": "Thank you — your project inquiry is confirmed.",
+      "successDefaultMessage": "Thank you. Your inquiry has been saved and routed to our team.",
+      "sendAnother": "Send Another Inquiry",
+      "deliveryError": "We could not confirm delivery of your inquiry. Please reach our studio directly.",
+      "networkError": "Network error while sending your inquiry. Please retry or contact us directly."
+    },
+    "careers": {
+      "nameLabel": "Full Name",
+      "emailLabel": "Email Address",
+      "phoneLabel": "Phone Number",
+      "positionLabel": "Position",
+      "positionPlaceholder": "Role or engineering discipline",
+      "resumeLabel": "Resume (PDF, DOC, DOCX — Max 5 MB)",
+      "coverNoteLabel": "Cover Note (Optional)",
+      "submit": "Submit Application",
+      "successEyebrow": "Application Recorded",
+      "successBody": "Your resume has been encrypted and stored privately for review by the hiring team.",
+      "submitAnother": "Submit Another Application",
+      "notConfigured": "Career application endpoint is not configured yet (NEXT_PUBLIC_API_URL missing).",
+      "resumeRequired": "Please attach your resume in PDF, DOC, or DOCX format.",
+      "submitError": "Unable to submit application. Please verify fields and resume format.",
+      "networkError": "Network error submitting application. Please try again."
+    },
+    "validation": {
+      "nameMin": "Please provide your full name (at least 2 characters).",
+      "phoneMin": "Please enter a valid contact phone number.",
+      "phoneMax": "Phone number is too long.",
+      "emailInvalid": "Please enter a valid email address.",
+      "serviceRequired": "Please select an interested service.",
+      "locationMin": "Please indicate the city or site location.",
+      "messageMin": "Please share at least 20 characters describing your scope.",
+      "consentRequired": "Please confirm consent so our team may respond to your inquiry."
+    },
+    "api": {
+      "invalidJson": "Request body must be valid JSON.",
+      "validationError": "Please review the highlighted fields and try again.",
+      "backendUnreachable": "Unable to reach the inquiry backend right now. Please contact our office directly.",
+      "notConfigured": "Online inquiry routing is not connected yet (NEXT_PUBLIC_API_URL is not configured). Please use the direct contact details listed on this page."
+    }
+  },
+  "footer": {
+    "ctaEyebrow": "Commission & Consultation",
+    "ctaHeading": "Let's build something enduring together.",
+    "ctaButton": "Start a Conversation",
+    "headOffice": "Head Office",
+    "contactHeading": "Contact",
+    "contactUnavailable": "Contact details will populate once connected to the CMS.",
+    "exploreHeading": "Explore",
+    "channelsHeading": "Channels",
+    "studioLabel": "Studio",
+    "directLabel": "Direct",
+    "copyright": "© {year} {brandName}. All rights reserved.",
+    "backToTop": "Back to Top"
+  },
+  "legal": {
+    "eyebrow": "Legal Governance",
+    "draftBadge": "Draft Framework · Awaiting Legal Counsel Sign-Off",
+    "privacy": {
+      "title": "Privacy Policy",
+      "description": "Data stewardship framework for {brandName}.",
+      "draftNote": "Statutory clauses are maintained cleanly without fictitious legal guarantees pending final counsel approval.",
+      "s1Heading": "1. Information Collected",
+      "s1Body": "{brandName} collects inquiry information—such as name, telephone number, email address, project location, and project brief—only when voluntarily submitted through our contact channels.",
+      "s2Heading": "2. Purpose of Processing",
+      "s2Body": "Submitted details are used solely to evaluate prospective construction inquiries, prepare consultations, and communicate regarding requested services.",
+      "s3Heading": "3. Governance & Statutory Notice",
+      "s3Body": "Full statutory disclosures, retention windows, and jurisdictional contact rights for {city}, {country} ({registrationNumber}) await final legal approval."
+    },
+    "terms": {
+      "title": "Terms & Conditions",
+      "description": "Terms governing access to {brandName} digital properties.",
+      "draftNote": "No fictitious guarantees are asserted here; binding terms are populated from company-approved legal documentation.",
+      "s1Heading": "1. Informational Scope",
+      "s1Body": "Content published across the {brandName} website is provided for general construction overview purposes and does not constitute a binding construction tender, structural specification, or statutory warranty.",
+      "s2Heading": "2. Intellectual Property",
+      "s2Body": "All photographs, drawings, descriptions, and brand marks remain the intellectual property of {brandName} or respective project collaborators.",
+      "s3Heading": "3. Approved Contractual Terms",
+      "s3Body": "Formal governing law, dispute jurisdiction ({city}, {country}), and entity disclosures ({registrationNumber}) await final legal review."
+    }
+  },
+  "errors": {
+    "apiUnavailableTitle": "{contextLabel} are temporarily unavailable from the content server.",
+    "apiUnavailableBody": "Please refresh shortly or contact our studio directly for up-to-date project documentation.",
+    "notFound": {
+      "eyebrow": "Error 404 · Route Not Found",
+      "title": "Looks like this path wasn't built.",
+      "description": "The architectural route or document you requested could not be located. Return to our homepage or browse selected residential and commercial commissions.",
+      "backHome": "Back to Homepage",
+      "exploreProjects": "Explore Projects"
+    },
+    "projectNotFound": {
+      "title": "Project Not Found",
+      "description": "Requested project commission was not found."
+    },
+    "articleNotFound": {
+      "title": "Article Not Found",
+      "description": "Requested journal article was not found."
+    },
+    "fallbacks": {
+      "untitledProject": "Untitled Project",
+      "projectAltFallback": "ZEP Construction project",
+      "projectVideo": "Project Video",
+      "constructionService": "Construction Service",
+      "serviceAltFallback": "ZEP Construction service",
+      "teamMemberFallback": "Team member"
+    }
+  },
+  "videos": {
+    "banner": {
+      "eyebrow": "CLIENT STORIES & FIELD REELS",
+      "title": "Built on Trust. Captured on Site.",
+      "description": "From homeowner testimonials to live RCC pours and finished walkthroughs — explore our work in motion."
+    },
+    "spotlight": {
+      "eyebrow": "NOW SCREENING",
+      "reelPrefix": "REEL",
+      "durationLabel": "Duration",
+      "selectHint": "Click to Screen",
+      "playingBadge": "Screening",
+      "cta": "Start Your Project"
+    },
+    "filters": {
+      "all": "All Films",
+      "reviews": "Client Reviews",
+      "siteWork": "Site Execution",
+      "walkthroughs": "Project Highlights"
+    },
+    "reels": {
+      "r1": {
+        "title": "Homeowner Experience & Handover Story",
+        "caption": "Client perspective on timeline discipline, material transparency, and finished quality.",
+        "tag": "Client Review"
+      },
+      "r2": {
+        "title": "Client Testimonial — Structural Confidence",
+        "caption": "Homeowner feedback covering site supervision, communication, and craftsmanship.",
+        "tag": "Client Review"
+      },
+      "r3": {
+        "title": "Client Journey — Concept to Keys",
+        "caption": "Reflecting on seamless coordination from architectural drawings to final handover.",
+        "tag": "Client Review"
+      },
+      "r4": {
+        "title": "Active Site Execution & Engineering",
+        "caption": "On-ground look at ZEP Construction's disciplined masonry and structural work.",
+        "tag": "Site Execution"
+      },
+      "r5": {
+        "title": "Structural Craft & Finishing Sequence",
+        "caption": "Detailed progress reel showing plaster alignment, detailing, and site teamwork.",
+        "tag": "Site Execution"
+      },
+      "r6": {
+        "title": "Architectural Elevation & Materiality",
+        "caption": "Quick visual study of exterior proportions, textures, and lighting.",
+        "tag": "Project Highlight"
+      },
+      "r7": {
+        "title": "Interior & Daylight Walkthrough",
+        "caption": "Capturing spatial volume, natural light, and clean architectural finishes.",
+        "tag": "Project Highlight"
+      },
+      "r8": {
+        "title": "Complete Residence Tour & Craftsmanship",
+        "caption": "Comprehensive walkthrough highlighting structural strength and spatial flow.",
+        "tag": "Project Highlight"
+      },
+      "r9": {
+        "title": "Evening Architectural Showcase",
+        "caption": "Completed facade and architectural lighting detail captured at dusk.",
+        "tag": "Project Highlight"
+      }
+    }
+  },
+  "metadata": {
+    "defaultTitle": "ZEP Construction | Residential & Commercial Construction in Maharashtra",
+    "defaultDescription": "Explore ZEP Construction's residential construction, commercial projects, turnkey solutions, home renovation and construction management services in Maharashtra.",
+    "home": {
+      "title": "ZEP Construction | Residential & Commercial Construction in Maharashtra",
+      "description": "Explore ZEP Construction's residential construction, commercial projects, turnkey solutions, home renovation and construction management services in Maharashtra."
+    },
+    "about": {
+      "title": "About ZEP Construction | Purpose, Mission & Principles",
+      "description": "Learn about ZEP Construction's mission, transparent dealings, skilled manpower and focus on strong, safe and durable construction."
+    },
+    "services": {
+      "title": "Construction Services in Maharashtra | ZEP Construction",
+      "description": "Residential construction, commercial construction, turnkey projects, home renovation, structural construction, supervision and complete construction with material."
+    },
+    "projects": {
+      "title": "Projects Portfolio | ZEP Construction",
+      "description": "View residential and commercial construction project updates shared by ZEP Construction."
+    },
+    "gallery": {
+      "title": "Construction Gallery & Visual References | ZEP Construction",
+      "description": "Architectural, interior, structural framing and finish study photography curated by ZEP Construction."
+    },
+    "videos": {
+      "title": "Client Reviews & Site Films | ZEP Construction",
+      "description": "Watch verified client testimonials, construction execution reels, and project walkthroughs from ZEP Construction."
+    },
+    "blog": {
+      "title": "Construction Journal & Updates | ZEP Construction",
+      "description": "Published articles and construction notes from ZEP Construction."
+    },
+    "contact": {
+      "title": "Contact ZEP Construction | 7057897434 & 9763799777",
+      "description": "Connect with ZEP Construction via phone, WhatsApp or enquiry form to discuss residential or commercial construction requirements."
+    },
+    "careers": {
+      "title": "Careers | ZEP Construction",
+      "description": "Construction, site supervision and engineering career opportunities with ZEP Construction."
+    },
+    "privacy": {
+      "title": "Privacy Policy | ZEP Construction",
+      "description": "Privacy notice and enquiry data handling guidelines for ZEP Construction."
+    },
+    "terms": {
+      "title": "Terms & Conditions | ZEP Construction",
+      "description": "Website terms of use and informational notices for ZEP Construction."
+    }
+  },
+  "media": {
+    "heroDesktopAlt": "{companyName} construction showcase",
+    "mobileHeroAlt": "Nighttime architectural lighting across dressed natural stone wall and exposed coffered porch ceiling",
+    "companyIntroAlt": "Two ZEP Construction engineers verifying foundation grid dimensions with measuring tape",
+    "whyZepStudioAlt": "Geometric arrangement of hollow terracotta clay pots placed within structural steel slab reinforcement for passive thermal cooling",
+    "finalCtaAlt": "Completed contemporary two-story home at twilight with textured charcoal upper mass and illuminated staircase foyer",
+    "altByAssetId": {
+      "img-008": "ZEP Construction field engineer in safety helmet and vest checking masonry alignment line on site",
+      "img-014": "Two ZEP Construction engineers verifying foundation grid dimensions with measuring tape",
+      "img-018": "Back view of ZEP Construction engineer wearing orange branded safety vest and hard hat on site",
+      "img-019": "Two ZEP Construction engineers in branded safety vests walking across active site",
+      "img-020": "3D Architectural Concept Render: Contemporary flat-roof neutral facade residence with upper pergola",
+      "img-021": "3D Architectural Concept Render: Front elevation view of flat-roof two-bay residence concept",
+      "img-026": "Structural clay-brick masonry wall crowned with concrete coping beam",
+      "img-027": "Masons laying red brick wall adjoining concrete column and formwork",
+      "img-029": "Dressed black basalt stone plinth masonry interlocked with clay brickwork",
+      "img-034": "Twilight upward architectural view of cantilevered grey textured facade with three narrow vertical windows",
+      "img-037": "Completed contemporary two-story home at twilight with textured charcoal upper mass and illuminated staircase foyer",
+      "img-045": "Plinth beam reinforcement cage inside braced timber formwork trench",
+      "img-061": "Cured structural concrete columns mechanically hacked in radial pattern to ensure plaster adhesion",
+      "img-065": "Brick and concrete frame residence under construction beside green hills",
+      "img-072": "Excavated foundation pit compacted with crushed basalt boulder rubble soling layer",
+      "img-073": "3D Architectural Concept Render: Daytime exterior visualization of two-story residence later built under Project 07",
+      "img-080": "Geometric arrangement of hollow terracotta clay pots placed within structural steel slab reinforcement for passive thermal cooling",
+      "img-083": "Near-complete basalt stone facade residence framed between coconut palms prior to site landscape finishing",
+      "img-084": "Minimalist bedroom interior featuring marble-vein flooring and balcony door opening to lush greenery",
+      "img-086": "3D Architectural Concept Render: Compact flat-roof grey residence with black window frames and terrace planters",
+      "img-103": "Architectural interior framing of cantilevered timber-tread steel staircase lit with warm amber glow",
+      "img-108": "Nighttime architectural lighting across dressed natural stone wall and exposed coffered porch ceiling",
+      "img-109": "Exposed terracotta clay-pot coffered slab ceiling with textured earthy wall finish",
+      "img-111": "Completed sustainable filler-slab ceiling revealing symmetric recessed terracotta clay pots with integrated LED lighting",
+      "img-112": "Terracotta filler pots and concealed PVC electrical conduits tied inside roof slab formwork"
+    }
+  }
+}

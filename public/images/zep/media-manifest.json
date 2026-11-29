@@ -1,0 +1,837 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-11-28T23:21:52.546Z",
+  "total_approved_assets": 25,
+  "formats": [
+    "webp",
+    "avif"
+  ],
+  "crop_mode": "strict_uncropped",
+  "assets": [
+    {
+      "asset_id": "img-008",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-008",
+      "public_name": "supervision-masonry-alignment-vest",
+      "category": "services-supervision",
+      "project_group": "project-01",
+      "output_directory": "public/images/zep/services/supervision/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/services/supervision/supervision-masonry-alignment-vest-480.webp",
+          "768": "/images/zep/services/supervision/supervision-masonry-alignment-vest-768.webp",
+          "1280": "/images/zep/services/supervision/supervision-masonry-alignment-vest-1280.webp",
+          "1920": "/images/zep/services/supervision/supervision-masonry-alignment-vest-1920.webp"
+        },
+        "avif": {
+          "480": "/images/zep/services/supervision/supervision-masonry-alignment-vest-480.avif",
+          "768": "/images/zep/services/supervision/supervision-masonry-alignment-vest-768.avif",
+          "1280": "/images/zep/services/supervision/supervision-masonry-alignment-vest-1280.avif",
+          "1920": "/images/zep/services/supervision/supervision-masonry-alignment-vest-1920.avif"
+        }
+      },
+      "dimensions": {
+        "width": 3024,
+        "height": 4032
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAgCdASoMABAAAsBMJbACdADa6FUo7fQAAP76/lHxoTYakOvtngReyWb5jv0oW1LC1LzeM+TJudnZ2MDxIqJRYUGiQEsHvnDUxoWbaVG/ku2ofcftGPH8t3CP/YxqlZ1U+AAA",
+      "alt_text": {
+        "en": "ZEP Construction field engineer in safety helmet and vest checking masonry alignment line on site",
+        "mr": "झेप कन्स्ट्रक्शनचे अभियंते सुरक्षा हेल्मेट आणि जॅकेट घालून बांधकामाची रेषा तपासताना"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-014",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-014",
+      "public_name": "zep-site-layout-measurement",
+      "category": "about",
+      "project_group": "project-01",
+      "output_directory": "public/images/zep/about/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/about/zep-site-layout-measurement-480.webp",
+          "768": "/images/zep/about/zep-site-layout-measurement-768.webp",
+          "1280": "/images/zep/about/zep-site-layout-measurement-1280.webp",
+          "1920": "/images/zep/about/zep-site-layout-measurement-1920.webp"
+        },
+        "avif": {
+          "480": "/images/zep/about/zep-site-layout-measurement-480.avif",
+          "768": "/images/zep/about/zep-site-layout-measurement-768.avif",
+          "1280": "/images/zep/about/zep-site-layout-measurement-1280.avif",
+          "1920": "/images/zep/about/zep-site-layout-measurement-1920.avif"
+        }
+      },
+      "dimensions": {
+        "width": 3024,
+        "height": 4032
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQAgCdASoMABAAAsBMJagCdADMCMOmprYAAP6GoIsWEO5WuNfoJ1BkO39+obiJdJMludhkW39dO6cDs64mm7ms/f/Vyh/GCIzA59Ma88+BrJYOH83IIOd8CqbNBT9RfEKO7l9DqhltbzIswAA=",
+      "alt_text": {
+        "en": "Two ZEP Construction engineers verifying foundation grid dimensions with measuring tape",
+        "mr": "झेप कन्स्ट्रक्शनचे दोन अभियंते मोजपट्टीच्या साहाय्याने पायाची अचूक मापे तपासताना"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-018",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-018",
+      "public_name": "zep-supervision-vest-inspection",
+      "category": "process",
+      "project_group": "project-01",
+      "output_directory": "public/images/zep/process/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/process/zep-supervision-vest-inspection-480.webp",
+          "768": "/images/zep/process/zep-supervision-vest-inspection-768.webp",
+          "1280": "/images/zep/process/zep-supervision-vest-inspection-1280.webp",
+          "1920": "/images/zep/process/zep-supervision-vest-inspection-1920.webp"
+        },
+        "avif": {
+          "480": "/images/zep/process/zep-supervision-vest-inspection-480.avif",
+          "768": "/images/zep/process/zep-supervision-vest-inspection-768.avif",
+          "1280": "/images/zep/process/zep-supervision-vest-inspection-1280.avif",
+          "1920": "/images/zep/process/zep-supervision-vest-inspection-1920.avif"
+        }
+      },
+      "dimensions": {
+        "width": 3024,
+        "height": 4032
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAQCdASoMABAAAsBMJbACdADcHtz6AAD+5+z/BUQpf5lBdO6OoF2egcOuTVdstHcSeMqCNi+B8KawKdvNKmUvOERShDkuYkk/xqYGpoWy302jgHa641CWR5F8zt9o47ynbTzK3embadBfgj+C2NoAAAA=",
+      "alt_text": {
+        "en": "Back view of ZEP Construction engineer wearing orange branded safety vest and hard hat on site",
+        "mr": "झेप कन्स्ट्रक्शन लिहिलेले नारंगी सुरक्षा जॅकेट आणि हेल्मेट घातलेल्या अभियंत्याचे मागून घेतलेले छायाचित्र"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-019",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-019",
+      "public_name": "zep-site-team-walkthrough",
+      "category": "process",
+      "project_group": "project-01",
+      "output_directory": "public/images/zep/process/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/process/zep-site-team-walkthrough-480.webp",
+          "768": "/images/zep/process/zep-site-team-walkthrough-768.webp",
+          "1280": "/images/zep/process/zep-site-team-walkthrough-1280.webp",
+          "1920": "/images/zep/process/zep-site-team-walkthrough-1920.webp"
+        },
+        "avif": {
+          "480": "/images/zep/process/zep-site-team-walkthrough-480.avif",
+          "768": "/images/zep/process/zep-site-team-walkthrough-768.avif",
+          "1280": "/images/zep/process/zep-site-team-walkthrough-1280.avif",
+          "1920": "/images/zep/process/zep-site-team-walkthrough-1920.avif"
+        }
+      },
+      "dimensions": {
+        "width": 3024,
+        "height": 4032
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAQCdASoMABAAAsBMJbACdADY4rtzgAD9QtAje+Pxx+lcm/7micsLfxcM8SzN/HIRdAcYCfBMn/s96BvcV23EGmWQYvSl43PzwUibUA7c6HyARY0bglzzeq8ZV6KTRhacYpAA",
+      "alt_text": {
+        "en": "Two ZEP Construction engineers in branded safety vests walking across active site",
+        "mr": "प्रकल्प जागेवर सुरक्षा पोशाखात पाहणी करणारे झेप कन्स्ट्रक्शनचे दोन अभियंते"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-020",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-020",
+      "public_name": "project-02-bungalow-concept-render-01",
+      "category": "renders-concepts",
+      "project_group": "project-02",
+      "output_directory": "public/images/zep/projects/project-02/",
+      "is_architectural_render": true,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/projects/project-02/project-02-bungalow-concept-render-01-480.webp",
+          "768": "/images/zep/projects/project-02/project-02-bungalow-concept-render-01-768.webp",
+          "1280": "/images/zep/projects/project-02/project-02-bungalow-concept-render-01-1280.webp",
+          "1599": "/images/zep/projects/project-02/project-02-bungalow-concept-render-01-1599.webp"
+        },
+        "avif": {
+          "480": "/images/zep/projects/project-02/project-02-bungalow-concept-render-01-480.avif",
+          "768": "/images/zep/projects/project-02/project-02-bungalow-concept-render-01-768.avif",
+          "1280": "/images/zep/projects/project-02/project-02-bungalow-concept-render-01-1280.avif",
+          "1599": "/images/zep/projects/project-02/project-02-bungalow-concept-render-01-1599.avif"
+        }
+      },
+      "dimensions": {
+        "width": 1599,
+        "height": 899
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoMAAcAAsBMJagCdAD8JhQU0QAA/ryeiBvNY4jJ+AmIORujIzv0nXXIhJVbZSQjk1YF4z98MIL7g9SJHr3Qs/RAScQGDtBCAAA=",
+      "alt_text": {
+        "en": "3D Architectural Concept Render: Contemporary flat-roof neutral facade residence with upper pergola",
+        "mr": "त्रिमितीय (3D) स्थापत्य संकल्पना आराखडा: समकालीन सपाट छताचा आधुनिक बंगला"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-021",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-021",
+      "public_name": "project-02-bungalow-concept-render-02",
+      "category": "renders-concepts",
+      "project_group": "project-02",
+      "output_directory": "public/images/zep/projects/project-02/",
+      "is_architectural_render": true,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/projects/project-02/project-02-bungalow-concept-render-02-480.webp",
+          "768": "/images/zep/projects/project-02/project-02-bungalow-concept-render-02-768.webp",
+          "1280": "/images/zep/projects/project-02/project-02-bungalow-concept-render-02-1280.webp",
+          "1599": "/images/zep/projects/project-02/project-02-bungalow-concept-render-02-1599.webp"
+        },
+        "avif": {
+          "480": "/images/zep/projects/project-02/project-02-bungalow-concept-render-02-480.avif",
+          "768": "/images/zep/projects/project-02/project-02-bungalow-concept-render-02-768.avif",
+          "1280": "/images/zep/projects/project-02/project-02-bungalow-concept-render-02-1280.avif",
+          "1599": "/images/zep/projects/project-02/project-02-bungalow-concept-render-02-1599.avif"
+        }
+      },
+      "dimensions": {
+        "width": 1599,
+        "height": 899
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoMAAcAAsBMJQApgAfcWbwdQzfAAP5PJdLik782Bz1n/EKl6cM56alKgTP7onOCRUDBoWMq708+9zQYtFs4efkDwTEAAA==",
+      "alt_text": {
+        "en": "3D Architectural Concept Render: Front elevation view of flat-roof two-bay residence concept",
+        "mr": "त्रिमितीय (3D) स्थापत्य संकल्पना आराखडा: आधुनिक निवासी बंगल्याचा दर्शनी भाग"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-026",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-026",
+      "public_name": "project-04-brick-coping-wall",
+      "category": "construction-progress",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/projects/project-04/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/projects/project-04/project-04-brick-coping-wall-480.webp",
+          "768": "/images/zep/projects/project-04/project-04-brick-coping-wall-768.webp",
+          "1280": "/images/zep/projects/project-04/project-04-brick-coping-wall-1280.webp",
+          "1599": "/images/zep/projects/project-04/project-04-brick-coping-wall-1599.webp"
+        },
+        "avif": {
+          "480": "/images/zep/projects/project-04/project-04-brick-coping-wall-480.avif",
+          "768": "/images/zep/projects/project-04/project-04-brick-coping-wall-768.avif",
+          "1280": "/images/zep/projects/project-04/project-04-brick-coping-wall-1280.avif",
+          "1599": "/images/zep/projects/project-04/project-04-brick-coping-wall-1599.avif"
+        }
+      },
+      "dimensions": {
+        "width": 1599,
+        "height": 899
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoMAAcAAsBMJYwCdAEPQn7TtEAA/kOKaKCvxBHpyKvD5cU7Nx53Hk2rge0DiiOV4D3P0+ZObQAAAA==",
+      "alt_text": {
+        "en": "Structural clay-brick masonry wall crowned with concrete coping beam",
+        "mr": "विटांच्या भिंतीवर काँक्रीट कोपिंग बेल्टसह पूर्ण केलेले बांधकाम"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-027",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-027",
+      "public_name": "brickwork-column-shuttering-progress",
+      "category": "process",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/process/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/process/brickwork-column-shuttering-progress-480.webp",
+          "768": "/images/zep/process/brickwork-column-shuttering-progress-768.webp",
+          "1280": "/images/zep/process/brickwork-column-shuttering-progress-1280.webp",
+          "1599": "/images/zep/process/brickwork-column-shuttering-progress-1599.webp"
+        },
+        "avif": {
+          "480": "/images/zep/process/brickwork-column-shuttering-progress-480.avif",
+          "768": "/images/zep/process/brickwork-column-shuttering-progress-768.avif",
+          "1280": "/images/zep/process/brickwork-column-shuttering-progress-1280.avif",
+          "1599": "/images/zep/process/brickwork-column-shuttering-progress-1599.avif"
+        }
+      },
+      "dimensions": {
+        "width": 1599,
+        "height": 899
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoMAAcAAsBMJYwCdAEQ/A/toAD33qGEvjrzcl9XMRc/GHTqVDOW99vopZpQNdZkEac7gL3wAkK60wp/hUCL+AFygAA=",
+      "alt_text": {
+        "en": "Masons laying red brick wall adjoining concrete column and formwork",
+        "mr": "काँक्रीट कॉलम व शटरिंग शेजारी सुरू असलेले विटांचे बांधकाम"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-029",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-029",
+      "public_name": "complete-material-basalt-brick-masonry",
+      "category": "services-complete-with-material",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/services/complete-with-material/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/services/complete-with-material/complete-material-basalt-brick-masonry-480.webp",
+          "768": "/images/zep/services/complete-with-material/complete-material-basalt-brick-masonry-768.webp",
+          "1280": "/images/zep/services/complete-with-material/complete-material-basalt-brick-masonry-1280.webp",
+          "1599": "/images/zep/services/complete-with-material/complete-material-basalt-brick-masonry-1599.webp"
+        },
+        "avif": {
+          "480": "/images/zep/services/complete-with-material/complete-material-basalt-brick-masonry-480.avif",
+          "768": "/images/zep/services/complete-with-material/complete-material-basalt-brick-masonry-768.avif",
+          "1280": "/images/zep/services/complete-with-material/complete-material-basalt-brick-masonry-1280.avif",
+          "1599": "/images/zep/services/complete-with-material/complete-material-basalt-brick-masonry-1599.avif"
+        }
+      },
+      "dimensions": {
+        "width": 1599,
+        "height": 899
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoMAAcAAsBMJYwCdAD5g+5BM2YAAP5m3ukluAAVDdAt/eku+HPlILp5QaiGgKdgA/zMRL94+5D62Hmyr7g0Y1EQAAA=",
+      "alt_text": {
+        "en": "Dressed black basalt stone plinth masonry interlocked with clay brickwork",
+        "mr": "ताशीव काळ्या बेसाल्ट दगडाचे जोते आणि विटांच्या भिंतीचे जोडलेले बांधकाम"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-034",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-034",
+      "public_name": "project-07-dusk-facade-upangle",
+      "category": "completed-projects",
+      "project_group": "project-07",
+      "output_directory": "public/images/zep/projects/project-07/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/projects/project-07/project-07-dusk-facade-upangle-480.webp",
+          "768": "/images/zep/projects/project-07/project-07-dusk-facade-upangle-768.webp",
+          "960": "/images/zep/projects/project-07/project-07-dusk-facade-upangle-960.webp"
+        },
+        "avif": {
+          "480": "/images/zep/projects/project-07/project-07-dusk-facade-upangle-480.avif",
+          "768": "/images/zep/projects/project-07/project-07-dusk-facade-upangle-768.avif",
+          "960": "/images/zep/projects/project-07/project-07-dusk-facade-upangle-960.avif"
+        }
+      },
+      "dimensions": {
+        "width": 960,
+        "height": 1280
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoMABAAAsBMJbACdADMSp7nXAAA/sGtVzeW0Yotv4aqLyo7868zZCt1AP1w9bWT/hd/K4vY1jcQ7RJpkCzKNUgEEO7sTJKnjDs+dZD3bsSYbFzgctljpuAA",
+      "alt_text": {
+        "en": "Twilight upward architectural view of cantilevered grey textured facade with three narrow vertical windows",
+        "mr": "संध्याकाळच्या प्रकाशात तीन उभ्या खिडक्या असलेला समकालीन करड्या रंगाचा दर्शनी भाग"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-037",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-037",
+      "public_name": "residential-contemporary-dusk-exterior",
+      "category": "services-residential",
+      "project_group": "project-07",
+      "output_directory": "public/images/zep/services/residential/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/services/residential/residential-contemporary-dusk-exterior-480.webp",
+          "768": "/images/zep/services/residential/residential-contemporary-dusk-exterior-768.webp",
+          "1280": "/images/zep/services/residential/residential-contemporary-dusk-exterior-1280.webp"
+        },
+        "avif": {
+          "480": "/images/zep/services/residential/residential-contemporary-dusk-exterior-480.avif",
+          "768": "/images/zep/services/residential/residential-contemporary-dusk-exterior-768.avif",
+          "1280": "/images/zep/services/residential/residential-contemporary-dusk-exterior-1280.avif"
+        }
+      },
+      "dimensions": {
+        "width": 1280,
+        "height": 960
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoMAAkAAsBMJYgC7AEedWqTeFD0AP6i6kfEgZZDfggumjfFT30gXJUFFecAAGsNU/l0eZErdtnUnJ8bgAA=",
+      "alt_text": {
+        "en": "Completed contemporary two-story home at twilight with textured charcoal upper mass and illuminated staircase foyer",
+        "mr": "संध्याकाळच्या निळ्या प्रकाशात उजळलेला आधुनिक दुमजली निवास प्रकल्प व प्रवेशद्वार जिना"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-045",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-045",
+      "public_name": "structural-plinth-beam-steel",
+      "category": "services-structural",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/services/structural/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/services/structural/structural-plinth-beam-steel-480.webp",
+          "768": "/images/zep/services/structural/structural-plinth-beam-steel-768.webp",
+          "899": "/images/zep/services/structural/structural-plinth-beam-steel-899.webp"
+        },
+        "avif": {
+          "480": "/images/zep/services/structural/structural-plinth-beam-steel-480.avif",
+          "768": "/images/zep/services/structural/structural-plinth-beam-steel-768.avif",
+          "899": "/images/zep/services/structural/structural-plinth-beam-steel-899.avif"
+        }
+      },
+      "dimensions": {
+        "width": 899,
+        "height": 1599
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADwAwCdASoMABUAPtFUo0uoJKMhsAgBABoJYwCw7CIClrOc9fBwA3oAAP4llQrqYbH73sV844ksNhzJlmBGiN48OnF30R74xKftSjVX21TOrqCVdOVdXXEBYArsd774IKzfiSGZaz93c2O88mSD/Nsqlj1SSL3xEWXs939a+VIKApQTCaOAr4AA",
+      "alt_text": {
+        "en": "Plinth beam reinforcement cage inside braced timber formwork trench",
+        "mr": "लाकडी शटरिंगमधील प्लिंथ बीम लोखंडी जाळीचे अचूक बांधकाम"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-061",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-061",
+      "public_name": "rcc-column-radial-hacking",
+      "category": "process",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/process/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/process/rcc-column-radial-hacking-480.webp",
+          "768": "/images/zep/process/rcc-column-radial-hacking-768.webp",
+          "780": "/images/zep/process/rcc-column-radial-hacking-780.webp"
+        },
+        "avif": {
+          "480": "/images/zep/process/rcc-column-radial-hacking-480.avif",
+          "768": "/images/zep/process/rcc-column-radial-hacking-768.avif",
+          "780": "/images/zep/process/rcc-column-radial-hacking-780.avif"
+        }
+      },
+      "dimensions": {
+        "width": 780,
+        "height": 1040
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACQAQCdASoMABAAAsBMJZwAApc4hQAA/ao0dK/DSJy8VRo6SfM/6kTE5m7iX2duwxB9lrJnvjf92CHL0La732YiwHAL0YCGhR6DxOXgAAA=",
+      "alt_text": {
+        "en": "Cured structural concrete columns mechanically hacked in radial pattern to ensure plaster adhesion",
+        "mr": "प्लास्टर पक्के पकडण्यासाठी आरसीसी कॉलमवर केलेले तांत्रिक हॅकिंग काम"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-065",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-065",
+      "public_name": "hillside-brickwork-slab-formwork",
+      "category": "process",
+      "project_group": "project-10",
+      "output_directory": "public/images/zep/process/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/process/hillside-brickwork-slab-formwork-480.webp",
+          "768": "/images/zep/process/hillside-brickwork-slab-formwork-768.webp",
+          "1280": "/images/zep/process/hillside-brickwork-slab-formwork-1280.webp",
+          "1600": "/images/zep/process/hillside-brickwork-slab-formwork-1600.webp"
+        },
+        "avif": {
+          "480": "/images/zep/process/hillside-brickwork-slab-formwork-480.avif",
+          "768": "/images/zep/process/hillside-brickwork-slab-formwork-768.avif",
+          "1280": "/images/zep/process/hillside-brickwork-slab-formwork-1280.avif",
+          "1600": "/images/zep/process/hillside-brickwork-slab-formwork-1600.avif"
+        }
+      },
+      "dimensions": {
+        "width": 1600,
+        "height": 750
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoMAAYAAsBMJYgCdAEO432FcAAA/t4d/DLIL7I7XP4U3cOAV2cDXhLCX25FHff3Jox6bg5jUCntH89mYAA=",
+      "alt_text": {
+        "en": "Brick and concrete frame residence under construction beside green hills",
+        "mr": "हिरव्या टेकड्यांच्या पार्श्वभूमीवर बांधकाम सुरू असलेले विटा व काँक्रीटचे घर"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-072",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-072",
+      "public_name": "foundation-basalt-rubble-soling",
+      "category": "gallery",
+      "project_group": "project-14",
+      "output_directory": "public/images/zep/gallery/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/gallery/foundation-basalt-rubble-soling-480.webp",
+          "768": "/images/zep/gallery/foundation-basalt-rubble-soling-768.webp",
+          "1280": "/images/zep/gallery/foundation-basalt-rubble-soling-1280.webp"
+        },
+        "avif": {
+          "480": "/images/zep/gallery/foundation-basalt-rubble-soling-480.avif",
+          "768": "/images/zep/gallery/foundation-basalt-rubble-soling-768.avif",
+          "1280": "/images/zep/gallery/foundation-basalt-rubble-soling-1280.avif"
+        }
+      },
+      "dimensions": {
+        "width": 1280,
+        "height": 960
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoMAAkAAsBMJbACdADRTvqSgAD+iCsEyq/Hs1DWtqwtusD7eKMCwjBmmVtawxKTMG8xjM+ZrITGZ8j+bq/Dra0nVwAAAA==",
+      "alt_text": {
+        "en": "Excavated foundation pit compacted with crushed basalt boulder rubble soling layer",
+        "mr": "खोदलेल्या पायाच्या खड्ड्यात केलेली काळ्या बेसाल्ट दगडांची सोलिंग"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-073",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-073",
+      "public_name": "project-07-concept-render-elevation",
+      "category": "renders-concepts",
+      "project_group": "project-07",
+      "output_directory": "public/images/zep/projects/project-07/",
+      "is_architectural_render": true,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/projects/project-07/project-07-concept-render-elevation-480.webp",
+          "768": "/images/zep/projects/project-07/project-07-concept-render-elevation-768.webp",
+          "1280": "/images/zep/projects/project-07/project-07-concept-render-elevation-1280.webp"
+        },
+        "avif": {
+          "480": "/images/zep/projects/project-07/project-07-concept-render-elevation-480.avif",
+          "768": "/images/zep/projects/project-07/project-07-concept-render-elevation-768.avif",
+          "1280": "/images/zep/projects/project-07/project-07-concept-render-elevation-1280.avif"
+        }
+      },
+      "dimensions": {
+        "width": 1280,
+        "height": 720
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoMAAcAAsBMJQBOgBusaR8SgAD+iUpW+HiqR6cuvKPLFpkwY/LWrV6SevRYYPiDeYq+nHmcNk9EQcM7ifLJrqVm4K3IAA==",
+      "alt_text": {
+        "en": "3D Architectural Concept Render: Daytime exterior visualization of two-story residence later built under Project 07",
+        "mr": "त्रिमितीय (3D) स्थापत्य संकल्पना आराखडा: आधुनिक दुमजली निवास प्रकल्पाचे दिवसाचे संकल्पना दृश्य"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-080",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-080",
+      "public_name": "sustainable-clay-pot-filler-slab-grid",
+      "category": "gallery",
+      "project_group": "project-09",
+      "output_directory": "public/images/zep/gallery/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/gallery/sustainable-clay-pot-filler-slab-grid-480.webp",
+          "768": "/images/zep/gallery/sustainable-clay-pot-filler-slab-grid-768.webp",
+          "960": "/images/zep/gallery/sustainable-clay-pot-filler-slab-grid-960.webp"
+        },
+        "avif": {
+          "480": "/images/zep/gallery/sustainable-clay-pot-filler-slab-grid-480.avif",
+          "768": "/images/zep/gallery/sustainable-clay-pot-filler-slab-grid-768.avif",
+          "960": "/images/zep/gallery/sustainable-clay-pot-filler-slab-grid-960.avif"
+        }
+      },
+      "dimensions": {
+        "width": 960,
+        "height": 1280
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoMABAAAsBMJYwCdAD1aEpW5uAA/rQBof6HWTfFBpZb5vu8iI1H2cDg7G4Zd5pg53P1FzWVR1kBlFFGEeoAAA==",
+      "alt_text": {
+        "en": "Geometric arrangement of hollow terracotta clay pots placed within structural steel slab reinforcement for passive thermal cooling",
+        "mr": "नैसर्गिक उष्णता रोधनासाठी स्लॅबच्या लोखंडी जाळीत रचलेल्या मातीच्या मडक्यांची भूमितीय मांडणी"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-083",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-083",
+      "public_name": "project-04-basalt-stone-shell",
+      "category": "construction-progress",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/projects/project-04/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/projects/project-04/project-04-basalt-stone-shell-480.webp",
+          "768": "/images/zep/projects/project-04/project-04-basalt-stone-shell-768.webp",
+          "1280": "/images/zep/projects/project-04/project-04-basalt-stone-shell-1280.webp",
+          "1600": "/images/zep/projects/project-04/project-04-basalt-stone-shell-1600.webp"
+        },
+        "avif": {
+          "480": "/images/zep/projects/project-04/project-04-basalt-stone-shell-480.avif",
+          "768": "/images/zep/projects/project-04/project-04-basalt-stone-shell-768.avif",
+          "1280": "/images/zep/projects/project-04/project-04-basalt-stone-shell-1280.avif",
+          "1600": "/images/zep/projects/project-04/project-04-basalt-stone-shell-1600.avif"
+        }
+      },
+      "dimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAQCdASoMAAkAAsBMJQBOgCLUFTlAAPqfAjtcyZk9m9FOotky4KUs6e5vzYp40ECxNXdNzSMAgSbNw6f+2108mrvMoUzAAAA=",
+      "alt_text": {
+        "en": "Near-complete basalt stone facade residence framed between coconut palms prior to site landscape finishing",
+        "mr": "नारळाच्या झाडांमधील ताशीव काळ्या दगडाच्या भिंतींचा पूर्णत्वाकडे जाणारा निवासी प्रकल्प"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-084",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-084",
+      "public_name": "project-03-balcony-bedroom-interior",
+      "category": "interiors",
+      "project_group": "project-03",
+      "output_directory": "public/images/zep/projects/project-03/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/projects/project-03/project-03-balcony-bedroom-interior-480.webp",
+          "768": "/images/zep/projects/project-03/project-03-balcony-bedroom-interior-768.webp",
+          "1200": "/images/zep/projects/project-03/project-03-balcony-bedroom-interior-1200.webp"
+        },
+        "avif": {
+          "480": "/images/zep/projects/project-03/project-03-balcony-bedroom-interior-480.avif",
+          "768": "/images/zep/projects/project-03/project-03-balcony-bedroom-interior-768.avif",
+          "1200": "/images/zep/projects/project-03/project-03-balcony-bedroom-interior-1200.avif"
+        }
+      },
+      "dimensions": {
+        "width": 1200,
+        "height": 1600
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoMABAAAsBMJZwAAvafKJ2b5gAA/C1oqlR3OLQiPPb1YyTY1g+U+E2MGXIB74lWng0PINkkCCJZbBrL9v0ycEWQzkIAAA==",
+      "alt_text": {
+        "en": "Minimalist bedroom interior featuring marble-vein flooring and balcony door opening to lush greenery",
+        "mr": "संगमरवरी टाईल्स आणि हिरवाईकडे उघडणाऱ्या बाल्कनी दरवाजासह प्रशस्त शयनकक्ष"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-086",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-086",
+      "public_name": "architectural-concept-grey-bungalow-render",
+      "category": "renders-concepts",
+      "project_group": "project-17",
+      "output_directory": "public/images/zep/gallery/",
+      "is_architectural_render": true,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/gallery/architectural-concept-grey-bungalow-render-480.webp",
+          "768": "/images/zep/gallery/architectural-concept-grey-bungalow-render-768.webp",
+          "1280": "/images/zep/gallery/architectural-concept-grey-bungalow-render-1280.webp",
+          "1599": "/images/zep/gallery/architectural-concept-grey-bungalow-render-1599.webp"
+        },
+        "avif": {
+          "480": "/images/zep/gallery/architectural-concept-grey-bungalow-render-480.avif",
+          "768": "/images/zep/gallery/architectural-concept-grey-bungalow-render-768.avif",
+          "1280": "/images/zep/gallery/architectural-concept-grey-bungalow-render-1280.avif",
+          "1599": "/images/zep/gallery/architectural-concept-grey-bungalow-render-1599.avif"
+        }
+      },
+      "dimensions": {
+        "width": 1599,
+        "height": 899
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoMAAcAAsBMJYwCsAEfvVnj2rEAAP7KPpN8JotVFcDLjftkcyuHVGB08VqUxATPoLRPVEltM1LoQKI+DEdYAA==",
+      "alt_text": {
+        "en": "3D Architectural Concept Render: Compact flat-roof grey residence with black window frames and terrace planters",
+        "mr": "त्रिमितीय (3D) स्थापत्य संकल्पना आराखडा: काळ्या खिडक्या आणि गच्चीवरील बागेसह आधुनिक करड्या घराचे डिझाइन"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-103",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-103",
+      "public_name": "turnkey-floating-staircase-interior",
+      "category": "services-turnkey",
+      "project_group": "project-03",
+      "output_directory": "public/images/zep/services/turnkey/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/services/turnkey/turnkey-floating-staircase-interior-480.webp",
+          "768": "/images/zep/services/turnkey/turnkey-floating-staircase-interior-768.webp",
+          "1200": "/images/zep/services/turnkey/turnkey-floating-staircase-interior-1200.webp"
+        },
+        "avif": {
+          "480": "/images/zep/services/turnkey/turnkey-floating-staircase-interior-480.avif",
+          "768": "/images/zep/services/turnkey/turnkey-floating-staircase-interior-768.avif",
+          "1200": "/images/zep/services/turnkey/turnkey-floating-staircase-interior-1200.avif"
+        }
+      },
+      "dimensions": {
+        "width": 1200,
+        "height": 1600
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoMABAAAsBMJaACdADdIchr46AAAP7IaWEUU37cV3mU/u1r17318WNyFCJiKqRt0mhye27qL2g/D7WrTR/5ISGe5oN/PQFOLkugAA==",
+      "alt_text": {
+        "en": "Architectural interior framing of cantilevered timber-tread steel staircase lit with warm amber glow",
+        "mr": "उबदार सोनेरी प्रकाशात उजळलेला तरंगता लाकडी आणि पोलादी जिना"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-108",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-108",
+      "public_name": "zep-mobile-hero-stone-porch-dusk",
+      "category": "hero",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/hero/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/hero/zep-mobile-hero-stone-porch-dusk-480.webp",
+          "768": "/images/zep/hero/zep-mobile-hero-stone-porch-dusk-768.webp",
+          "1200": "/images/zep/hero/zep-mobile-hero-stone-porch-dusk-1200.webp"
+        },
+        "avif": {
+          "480": "/images/zep/hero/zep-mobile-hero-stone-porch-dusk-480.avif",
+          "768": "/images/zep/hero/zep-mobile-hero-stone-porch-dusk-768.avif",
+          "1200": "/images/zep/hero/zep-mobile-hero-stone-porch-dusk-1200.avif"
+        }
+      },
+      "dimensions": {
+        "width": 1200,
+        "height": 1600
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoMABAAAsBMJQBOgBtnwVn6FgAA/trXllWjwtb/6/esAnB07jY3dTljLeO5xKLhBsUaSmBSnIyAnoaTpeRT+jr+h9iubtsNGMVLbZD4gxl6QAAA",
+      "alt_text": {
+        "en": "Nighttime architectural lighting across dressed natural stone wall and exposed coffered porch ceiling",
+        "mr": "रात्रीच्या आकर्षक प्रकाशात ताशीव दगडी भिंत आणि मातीच्या मडक्यांच्या कॉफर छताचा व्हरांडा"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-109",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-109",
+      "public_name": "project-04-claypot-coffer-wall",
+      "category": "interiors",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/projects/project-04/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/projects/project-04/project-04-claypot-coffer-wall-480.webp",
+          "768": "/images/zep/projects/project-04/project-04-claypot-coffer-wall-768.webp",
+          "960": "/images/zep/projects/project-04/project-04-claypot-coffer-wall-960.webp"
+        },
+        "avif": {
+          "480": "/images/zep/projects/project-04/project-04-claypot-coffer-wall-480.avif",
+          "768": "/images/zep/projects/project-04/project-04-claypot-coffer-wall-768.avif",
+          "960": "/images/zep/projects/project-04/project-04-claypot-coffer-wall-960.avif"
+        }
+      },
+      "dimensions": {
+        "width": 960,
+        "height": 1280
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoMABAAAsBMJYgC7AEfk8OoDvNiAAD+14hwRrN2bbn9KvJCRmRxw0J/slBWZPhJVAFWYXXZKj1YaB1uFEA1N0MxrXWOX5TDdTAAAA==",
+      "alt_text": {
+        "en": "Exposed terracotta clay-pot coffered slab ceiling with textured earthy wall finish",
+        "mr": "मातीच्या भांड्यांच्या कॉफर डिझाइनचे छत आणि टेक्सचर केलेली भिंत"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-111",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-111",
+      "public_name": "project-04-claypot-coffer-ceiling",
+      "category": "interiors",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/projects/project-04/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/projects/project-04/project-04-claypot-coffer-ceiling-480.webp",
+          "768": "/images/zep/projects/project-04/project-04-claypot-coffer-ceiling-768.webp",
+          "1280": "/images/zep/projects/project-04/project-04-claypot-coffer-ceiling-1280.webp"
+        },
+        "avif": {
+          "480": "/images/zep/projects/project-04/project-04-claypot-coffer-ceiling-480.avif",
+          "768": "/images/zep/projects/project-04/project-04-claypot-coffer-ceiling-768.avif",
+          "1280": "/images/zep/projects/project-04/project-04-claypot-coffer-ceiling-1280.avif"
+        }
+      },
+      "dimensions": {
+        "width": 1280,
+        "height": 960
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoMAAkAAsBMJZQC7AEU+YKS6KAA/plmNX4MAPbvq0n+K2aD/z8lqm0JeLHFdUkMG6OF74AA",
+      "alt_text": {
+        "en": "Completed sustainable filler-slab ceiling revealing symmetric recessed terracotta clay pots with integrated LED lighting",
+        "mr": "एलईडी प्रकाशयोजनेसह सममितीय मातीच्या भांड्यांचे पर्यावरणपूरक कॉफर छत"
+      },
+      "privacy_status": "CLEAR"
+    },
+    {
+      "asset_id": "img-112",
+      "approval_status": "APPROVED",
+      "source_asset_reference": "img-112",
+      "public_name": "project-04-claypot-conduit-slab",
+      "category": "construction-progress",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/projects/project-04/",
+      "is_architectural_render": false,
+      "formats": {
+        "webp": {
+          "480": "/images/zep/projects/project-04/project-04-claypot-conduit-slab-480.webp",
+          "768": "/images/zep/projects/project-04/project-04-claypot-conduit-slab-768.webp",
+          "1200": "/images/zep/projects/project-04/project-04-claypot-conduit-slab-1200.webp"
+        },
+        "avif": {
+          "480": "/images/zep/projects/project-04/project-04-claypot-conduit-slab-480.avif",
+          "768": "/images/zep/projects/project-04/project-04-claypot-conduit-slab-768.avif",
+          "1200": "/images/zep/projects/project-04/project-04-claypot-conduit-slab-1200.avif"
+        }
+      },
+      "dimensions": {
+        "width": 1200,
+        "height": 1600
+      },
+      "blur_placeholder": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoMABAAAsBMJYgCdADbmKhl1ACIAAD+mT8foCmRS+pxQISya0FSN6t7jHrZBDtyhov05xGl4aUPpj4H2zcFEf/waLKBCuNols+ANl7SgZZExVpugr+rKwJrEgAAAA==",
+      "alt_text": {
+        "en": "Terracotta filler pots and concealed PVC electrical conduits tied inside roof slab formwork",
+        "mr": "स्लॅब शटरिंगमध्ये मातीच्या भांड्यांसह विद्युत पाईपची अचूक जोडणी"
+      },
+      "privacy_status": "CLEAR"
+    }
+  ],
+  "videos": []
+}

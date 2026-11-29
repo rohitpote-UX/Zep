@@ -1,0 +1,251 @@
+{
+  "approval_version": "1.0",
+  "approved_by": "user",
+  "approved_at": "2026-11-29T04:28:13+05:30",
+  "formats": ["webp", "avif"],
+  "crop_mode": "strict_uncropped",
+  "naming_mode": "audit_project_ids",
+  "assets": [
+    {
+      "asset_id": "img-008",
+      "public_name": "supervision-masonry-alignment-vest",
+      "category": "services-supervision",
+      "project_group": "project-01",
+      "output_directory": "public/images/zep/services/supervision/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-014",
+      "public_name": "zep-site-layout-measurement",
+      "category": "about",
+      "project_group": "project-01",
+      "output_directory": "public/images/zep/about/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-018",
+      "public_name": "zep-supervision-vest-inspection",
+      "category": "process",
+      "project_group": "project-01",
+      "output_directory": "public/images/zep/process/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-019",
+      "public_name": "zep-site-team-walkthrough",
+      "category": "process",
+      "project_group": "project-01",
+      "output_directory": "public/images/zep/process/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-020",
+      "public_name": "project-02-bungalow-concept-render-01",
+      "category": "renders-concepts",
+      "project_group": "project-02",
+      "output_directory": "public/images/zep/projects/project-02/",
+      "target_max_kb": 150,
+      "is_render": true,
+      "alt_override": {
+        "en": "3D Architectural Concept Render: Contemporary flat-roof neutral facade residence with upper pergola",
+        "mr": "त्रिमितीय (3D) स्थापत्य संकल्पना आराखडा: समकालीन सपाट छताचा आधुनिक बंगला"
+      }
+    },
+    {
+      "asset_id": "img-021",
+      "public_name": "project-02-bungalow-concept-render-02",
+      "category": "renders-concepts",
+      "project_group": "project-02",
+      "output_directory": "public/images/zep/projects/project-02/",
+      "target_max_kb": 150,
+      "is_render": true,
+      "alt_override": {
+        "en": "3D Architectural Concept Render: Front elevation view of flat-roof two-bay residence concept",
+        "mr": "त्रिमितीय (3D) स्थापत्य संकल्पना आराखडा: आधुनिक निवासी बंगल्याचा दर्शनी भाग"
+      }
+    },
+    {
+      "asset_id": "img-026",
+      "public_name": "project-04-brick-coping-wall",
+      "category": "construction-progress",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/projects/project-04/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-027",
+      "public_name": "brickwork-column-shuttering-progress",
+      "category": "process",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/process/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-029",
+      "public_name": "complete-material-basalt-brick-masonry",
+      "category": "services-complete-with-material",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/services/complete-with-material/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-034",
+      "public_name": "project-07-dusk-facade-upangle",
+      "category": "completed-projects",
+      "project_group": "project-07",
+      "output_directory": "public/images/zep/projects/project-07/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-037",
+      "public_name": "residential-contemporary-dusk-exterior",
+      "category": "services-residential",
+      "project_group": "project-07",
+      "output_directory": "public/images/zep/services/residential/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-045",
+      "public_name": "structural-plinth-beam-steel",
+      "category": "services-structural",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/services/structural/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-061",
+      "public_name": "rcc-column-radial-hacking",
+      "category": "process",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/process/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-065",
+      "public_name": "hillside-brickwork-slab-formwork",
+      "category": "process",
+      "project_group": "project-10",
+      "output_directory": "public/images/zep/process/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-072",
+      "public_name": "foundation-basalt-rubble-soling",
+      "category": "gallery",
+      "project_group": "project-14",
+      "output_directory": "public/images/zep/gallery/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-073",
+      "public_name": "project-07-concept-render-elevation",
+      "category": "renders-concepts",
+      "project_group": "project-07",
+      "output_directory": "public/images/zep/projects/project-07/",
+      "target_max_kb": 150,
+      "is_render": true,
+      "alt_override": {
+        "en": "3D Architectural Concept Render: Daytime exterior visualization of two-story residence later built under Project 07",
+        "mr": "त्रिमितीय (3D) स्थापत्य संकल्पना आराखडा: आधुनिक दुमजली निवास प्रकल्पाचे दिवसाचे संकल्पना दृश्य"
+      }
+    },
+    {
+      "asset_id": "img-080",
+      "public_name": "sustainable-clay-pot-filler-slab-grid",
+      "category": "gallery",
+      "project_group": "project-09",
+      "output_directory": "public/images/zep/gallery/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-083",
+      "public_name": "project-04-basalt-stone-shell",
+      "category": "construction-progress",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/projects/project-04/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-084",
+      "public_name": "project-03-balcony-bedroom-interior",
+      "category": "interiors",
+      "project_group": "project-03",
+      "output_directory": "public/images/zep/projects/project-03/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-086",
+      "public_name": "architectural-concept-grey-bungalow-render",
+      "category": "renders-concepts",
+      "project_group": "project-17",
+      "output_directory": "public/images/zep/gallery/",
+      "target_max_kb": 150,
+      "is_render": true,
+      "alt_override": {
+        "en": "3D Architectural Concept Render: Compact flat-roof grey residence with black window frames and terrace planters",
+        "mr": "त्रिमितीय (3D) स्थापत्य संकल्पना आराखडा: काळ्या खिडक्या आणि गच्चीवरील बागेसह आधुनिक करड्या घराचे डिझाइन"
+      }
+    },
+    {
+      "asset_id": "img-103",
+      "public_name": "turnkey-floating-staircase-interior",
+      "category": "services-turnkey",
+      "project_group": "project-03",
+      "output_directory": "public/images/zep/services/turnkey/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-108",
+      "public_name": "zep-mobile-hero-stone-porch-dusk",
+      "category": "hero",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/hero/",
+      "target_max_kb": 250,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-109",
+      "public_name": "project-04-claypot-coffer-wall",
+      "category": "interiors",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/projects/project-04/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-111",
+      "public_name": "project-04-claypot-coffer-ceiling",
+      "category": "interiors",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/projects/project-04/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-112",
+      "public_name": "project-04-claypot-conduit-slab",
+      "category": "construction-progress",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/projects/project-04/",
+      "target_max_kb": 150,
+      "is_render": false
+    }
+  ]
+}
