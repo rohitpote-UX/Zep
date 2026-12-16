@@ -6,6 +6,7 @@ import { ArrowUpRight } from "lucide-react";
 import { CULTURE_KEY_BY_ID } from "@/i18n/mappings";
 import { routing } from "@/i18n/routing";
 import { SITE_CONTENT } from "@/data/site-content";
+import { ZEP_MEDIA_BY_ID } from "@/data/zep-media";
 import {
   getLiveCareers,
   getLiveCompanySnapshot,
@@ -64,10 +65,11 @@ export default async function CareersPage({
   setRequestLocale(rawLocale);
   const routePrefix = rawLocale === "mr" ? "/mr" : "";
 
-  const [careersRes, companySnap, tNav, tCareers, tCommon] = await Promise.all([
+  const [careersRes, companySnap, tNav, tMedia, tCareers, tCommon] = await Promise.all([
     getLiveCareers(),
     getLiveCompanySnapshot(),
     getTranslations("navigation"),
+    getTranslations("media"),
     getTranslations("careers"),
     getTranslations("common"),
   ]);
@@ -129,9 +131,13 @@ export default async function CareersPage({
         title={tCareers("page.title")}
         description={tCareers("page.description", { brandName })}
         breadcrumbLabel={tNav("careers")}
+        backgroundImageSrc={ZEP_MEDIA_BY_ID["img-014"].src}
+        backgroundImageAlt={tMedia("altByAssetId.img-014")}
+        backgroundBlurDataURL={ZEP_MEDIA_BY_ID["img-014"].blurDataURL}
+        backgroundObjectPosition="50% 25%"
       />
 
-      <section className="pb-16 sm:pb-24">
+      <section className="section-space">
         <Container>
           <SectionHeading
             eyebrow={tCareers("culture.eyebrow")}

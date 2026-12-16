@@ -15,6 +15,7 @@ import {
   serializeCompanyConfig,
   type LaravelCompanyPayload,
 } from "./serializers";
+import { isPlaceholderValue } from "@/lib/utils";
 import type {
   BlogArticle,
   CertificationItem,
@@ -23,6 +24,7 @@ import type {
   GalleryItem,
   JobOpening,
   ProjectDetail,
+  ProjectSpecifications,
   ProjectSummary,
   ServiceDetail,
   TeamMember,
@@ -31,6 +33,7 @@ import type {
 } from "./types";
 
 const isDevelopment = process.env.NODE_ENV === "development";
+const canUseStaticCatalogFallback = () => isDevelopment || !getApiBaseUrl();
 
 export interface LiveCompanySnapshot {
   readonly source: "api" | "dev-fallback" | "unavailable";
@@ -62,6 +65,57 @@ async function fetchEnvelope<T>(
   }
 }
 
+/**
+ * Visitors must never see editorial tokens such as "[CONFIRM WITH CLIENT]".
+ * Placeholder text fields are blanked here so the UI simply hides them until
+ * the client supplies the real value.
+ */
+function publicText(value: string | undefined): string {
+  return value && !isPlaceholderValue(value) ? value : "";
+}
+
+function toPublicProject<T extends ProjectSummary>(project: T): T {
+  const next = {
+    ...project,
+    location: publicText(project.location),
+    year: publicText(project.year),
+    areaLabel: publicText(project.areaLabel),
+  };
+  const withSpecs = next as T & { specifications?: ProjectSpecifications };
+  if (withSpecs.specifications) {
+    const cleaned: Record<string, string> = {};
+    for (const [key, value] of Object.entries(withSpecs.specifications)) {
+      cleaned[key] = publicText(value);
+    }
+    return { ...next, specifications: cleaned as ProjectSpecifications };
+  }
+  return next;
+}
+
+function toPublicCompany(company: CompanyConfig): CompanyConfig {
+  return {
+    ...company,
+    registrationNumber: publicText(company.registrationNumber),
+    location: {
+      ...company.location,
+      city: publicText(company.location.city),
+      addressLine1: publicText(company.location.addressLine1),
+      addressLine2: publicText(company.location.addressLine2),
+      postalCode: publicText(company.location.postalCode),
+      mapEmbedUrl: publicText(company.location.mapEmbedUrl),
+      mapExternalUrl: publicText(company.location.mapExternalUrl),
+    },
+    contact: {
+      ...company.contact,
+      email: publicText(company.contact.email),
+      studioHours: publicText(company.contact.studioHours),
+    },
+    socials: company.socials.filter(
+      (social) => Boolean(social.href) && !isPlaceholderValue(social.href)
+    ),
+  };
+}
+
 export const getLiveCompanySnapshot = cache(
   async (): Promise<LiveCompanySnapshot> => {
     const envelope = await fetchEnvelope<LaravelCompanyPayload | null>(
@@ -72,23 +126,23 @@ export const getLiveCompanySnapshot = cache(
     if (envelope && envelope.data) {
       return {
         source: "api",
-        company: serializeCompanyConfig(envelope.data),
+        company: toPublicCompany(serializeCompanyConfig(envelope.data)),
         raw: envelope.data,
       };
     }
 
-    if (isDevelopment && !getApiBaseUrl()) {
+    if (!getApiBaseUrl() || isDevelopment) {
       return {
         source: "dev-fallback",
-        company: SITE_CONTENT.company,
+        company: toPublicCompany(SITE_CONTENT.company),
         raw: null,
       };
     }
 
-    // Never serve silent mock company data in production when API is unavailable
+    // Never serve silent mock company data when a configured production API fails
     return {
-      source: isDevelopment ? "dev-fallback" : "unavailable",
-      company: isDevelopment ? SITE_CONTENT.company : null,
+      source: "unavailable",
+      company: null,
       raw: null,
     };
   }
@@ -105,20 +159,20 @@ export async function getLiveFeaturedProjects(): Promise<
   if (envelope) {
     return {
       source: "api",
-      data: envelope.data.map(serializeApiProjectSummary),
+      data: envelope.data.map(serializeApiProjectSummary).map(toPublicProject),
     };
   }
 
-  if (isDevelopment && !getApiBaseUrl()) {
+  if (canUseStaticCatalogFallback()) {
     return {
       source: "dev-fallback",
-      data: SITE_CONTENT.projects.filter((p) => p.featured),
+      data: SITE_CONTENT.projects.filter((p) => p.featured).map(toPublicProject),
     };
   }
 
   return {
-    source: isDevelopment ? "dev-fallback" : "unavailable",
-    data: isDevelopment ? SITE_CONTENT.projects.filter((p) => p.featured) : [],
+    source: "unavailable",
+    data: [],
   };
 }
 
@@ -133,20 +187,20 @@ export async function getLiveProjects(): Promise<
   if (envelope) {
     return {
       source: "api",
-      data: envelope.data.map((item) => serializeApiProjectDetail(item)),
+      data: envelope.data.map((item) => toPublicProject(serializeApiProjectDetail(item))),
     };
   }
 
-  if (isDevelopment && !getApiBaseUrl()) {
+  if (canUseStaticCatalogFallback()) {
     return {
       source: "dev-fallback",
-      data: SITE_CONTENT.projects,
+      data: SITE_CONTENT.projects.map(toPublicProject),
     };
   }
 
   return {
-    source: isDevelopment ? "dev-fallback" : "unavailable",
-    data: isDevelopment ? SITE_CONTENT.projects : [],
+    source: "unavailable",
+    data: [],
   };
 }
 
@@ -162,9 +216,7 @@ export async function getLiveProjectCategories(): Promise<readonly string[]> {
       .filter((name) => name.length > 0);
   }
 
-  return isDevelopment && !getApiBaseUrl()
-    ? [...SITE_CONTENT.projectCategories]
-    : [];
+  return canUseStaticCatalogFallback() ? [...SITE_CONTENT.projectCategories] : [];
 }
 
 export async function getLiveProjectDetail(slug: string): Promise<{
@@ -182,21 +234,25 @@ export async function getLiveProjectDetail(slug: string): Promise<{
       const relatedRaw = response.data.meta?.related ?? [];
       return {
         source: "api",
-        project: serializeApiProjectDetail(response.data.data, relatedRaw),
-        related: relatedRaw.map(serializeApiProjectSummary),
+        project: toPublicProject(serializeApiProjectDetail(response.data.data, relatedRaw)),
+        related: relatedRaw.map(serializeApiProjectSummary).map(toPublicProject),
       };
     } catch {
       // Check fallback rules below
     }
   }
 
-  if (isDevelopment && !getApiBaseUrl()) {
+  if (canUseStaticCatalogFallback()) {
     const found =
       SITE_CONTENT.projects.find((p) => p.slug === slug) ?? null;
     const related = found
       ? SITE_CONTENT.projects.filter((p) => found.relatedSlugs.includes(p.slug))
       : [];
-    return { source: "dev-fallback", project: found, related };
+    return {
+      source: "dev-fallback",
+      project: found ? toPublicProject(found) : null,
+      related: related.map(toPublicProject),
+    };
   }
 
   return { source: "unavailable", project: null, related: [] };
@@ -217,7 +273,7 @@ export async function getLiveServices(): Promise<
     };
   }
 
-  if (isDevelopment && !getApiBaseUrl()) {
+  if (canUseStaticCatalogFallback()) {
     return {
       source: "dev-fallback",
       data: SITE_CONTENT.services,
@@ -225,8 +281,8 @@ export async function getLiveServices(): Promise<
   }
 
   return {
-    source: isDevelopment ? "dev-fallback" : "unavailable",
-    data: isDevelopment ? SITE_CONTENT.services : [],
+    source: "unavailable",
+    data: [],
   };
 }
 
@@ -246,8 +302,8 @@ export async function getLiveTeam(): Promise<
   }
 
   return {
-    source: isDevelopment ? "dev-fallback" : "unavailable",
-    data: isDevelopment && !getApiBaseUrl() ? SITE_CONTENT.team : [],
+    source: canUseStaticCatalogFallback() ? "dev-fallback" : "unavailable",
+    data: !getApiBaseUrl() || isDevelopment ? SITE_CONTENT.team : [],
   };
 }
 
@@ -267,9 +323,9 @@ export async function getLiveTestimonials(): Promise<
   }
 
   return {
-    source: isDevelopment ? "dev-fallback" : "unavailable",
+    source: canUseStaticCatalogFallback() ? "dev-fallback" : "unavailable",
     data:
-      isDevelopment && !getApiBaseUrl()
+      !getApiBaseUrl() || isDevelopment
         ? SITE_CONTENT.testimonials.filter((t) => t.approved)
         : [],
   };
@@ -291,9 +347,9 @@ export async function getLiveAchievements(): Promise<
   }
 
   return {
-    source: isDevelopment ? "dev-fallback" : "unavailable",
+    source: canUseStaticCatalogFallback() ? "dev-fallback" : "unavailable",
     data:
-      isDevelopment && !getApiBaseUrl()
+      !getApiBaseUrl() || isDevelopment
         ? SITE_CONTENT.achievements.filter((a) => a.verified)
         : [],
   };
@@ -315,8 +371,8 @@ export async function getLiveGallery(): Promise<
   }
 
   return {
-    source: isDevelopment ? "dev-fallback" : "unavailable",
-    data: isDevelopment && !getApiBaseUrl() ? SITE_CONTENT.gallery : [],
+    source: canUseStaticCatalogFallback() ? "dev-fallback" : "unavailable",
+    data: !getApiBaseUrl() || isDevelopment ? SITE_CONTENT.gallery : [],
   };
 }
 
@@ -336,9 +392,9 @@ export async function getLiveBlogPosts(): Promise<
   }
 
   return {
-    source: isDevelopment ? "dev-fallback" : "unavailable",
+    source: canUseStaticCatalogFallback() ? "dev-fallback" : "unavailable",
     data:
-      isDevelopment && !getApiBaseUrl()
+      !getApiBaseUrl() || isDevelopment
         ? SITE_CONTENT.blogArticles.filter((b) => b.approved)
         : [],
   };
@@ -364,7 +420,7 @@ export async function getLiveBlogDetail(slug: string): Promise<{
     }
   }
 
-  if (isDevelopment) {
+  if (canUseStaticCatalogFallback()) {
     const found =
       SITE_CONTENT.blogArticles.find((a) => a.slug === slug && a.approved) ??
       null;
@@ -406,7 +462,7 @@ export async function getLiveCareers(): Promise<{
     }
   }
 
-  if (isDevelopment && !getApiBaseUrl()) {
+  if (!getApiBaseUrl() || isDevelopment) {
     return {
       source: "dev-fallback",
       openings: SITE_CONTENT.careers.openings.filter((o) => o.active),
@@ -451,9 +507,9 @@ export function extractStrengthsAndCerts(
   }
 
   return {
-    strengths: isDevelopment && !getApiBaseUrl() ? SITE_CONTENT.strengths : [],
+    strengths: !getApiBaseUrl() || isDevelopment ? SITE_CONTENT.strengths : [],
     certifications:
-      isDevelopment && !getApiBaseUrl()
+      !getApiBaseUrl() || isDevelopment
         ? SITE_CONTENT.certifications.filter((c) => c.verified)
         : [],
   };

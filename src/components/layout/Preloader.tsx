@@ -14,6 +14,10 @@ import { COMPANY_CONFIG } from "@/data/mock/company";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { ensureGsapRegistered, MOTION_EASES } from "@/lib/motion";
 import { isPlaceholderValue } from "@/lib/utils";
+import {
+  PRELOADER_MAX_DURATION_MS,
+  PRELOADER_SESSION_KEY,
+} from "@/lib/constants";
 
 const PRELOADER_ICONS = [
   { Icon: Compass, label: "Planning" },
@@ -23,6 +27,28 @@ const PRELOADER_ICONS = [
   { Icon: HardHat, label: "Execution" },
   { Icon: ShieldCheck, label: "Quality" },
 ] as const;
+
+/**
+ * The intro plays once per browser session and only on the home page, so
+ * visitors opening an inner page (or returning) never wait on it.
+ */
+function shouldPlayPreloader(): boolean {
+  try {
+    const path = window.location.pathname.replace(/\/+$/, "");
+    const isHome = path === "" || path === "/mr";
+    return isHome && window.sessionStorage.getItem(PRELOADER_SESSION_KEY) !== "1";
+  } catch {
+    return false;
+  }
+}
+
+function markPreloaderSeen(): void {
+  try {
+    window.sessionStorage.setItem(PRELOADER_SESSION_KEY, "1");
+  } catch {
+    // Storage may be blocked (private mode); the intro simply won't repeat-guard.
+  }
+}
 
 function clearBootVeil(): void {
   if (typeof document !== "undefined") {
@@ -47,11 +73,12 @@ export function Preloader() {
     }
 
     const rafId = window.requestAnimationFrame(() => {
-      if (prefersReducedMotion) {
+      if (prefersReducedMotion || !shouldPlayPreloader()) {
         clearBootVeil();
         return;
       }
       hasStartedRef.current = true;
+      markPreloaderSeen();
       clearBootVeil();
       setVisible(true);
     });
@@ -77,11 +104,11 @@ export function Preloader() {
     const gsap = ensureGsapRegistered();
     const counter = { value: 1 };
 
-    // Safety failsafe slightly above 3s count + 0.7s curtain exit
+    // Safety failsafe: never hold visitors longer than the max intro time
     const safetyTimeout = window.setTimeout(() => {
       clearBootVeil();
       setVisible(false);
-    }, 4300);
+    }, PRELOADER_MAX_DURATION_MS);
 
     const ctx = gsap.context(() => {
       const vLines = overlay.querySelectorAll("[data-grid-v]");
@@ -156,18 +183,18 @@ export function Preloader() {
             opacity: 1,
             y: 0,
             scale: 1,
-            duration: 0.45,
-            stagger: 0.35,
+            duration: 0.35,
+            stagger: 0.12,
             ease: MOTION_EASES.out,
           },
           0.25
         )
-        // 3-second 1 to 100 counting sequence
+        // Short 1 to 100 counting sequence
         .to(
           counter,
           {
             value: 100,
-            duration: 3,
+            duration: 1.4,
             ease: "power2.inOut",
             onUpdate: () => {
               if (counterElRef.current) {
@@ -179,13 +206,13 @@ export function Preloader() {
           },
           0
         )
-        // Synced 3-second architectural progress line
+        // Synced architectural progress line
         .fromTo(
           bar,
           { scaleX: 0.01 },
           {
             scaleX: 1,
-            duration: 3,
+            duration: 1.4,
             ease: "power2.inOut",
           },
           0
@@ -195,10 +222,10 @@ export function Preloader() {
           overlay,
           {
             clipPath: "inset(0% 0% 100% 0%)",
-            duration: 0.72,
+            duration: 0.6,
             ease: MOTION_EASES.cinematic,
           },
-          3.05
+          1.45
         );
     }, overlayRef);
 

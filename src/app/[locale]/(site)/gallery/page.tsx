@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
+import { ZEP_MEDIA_BY_ID } from "@/data/zep-media";
 import { getLiveGallery } from "@/lib/api/content-service";
 import { SITE_ROUTES } from "@/lib/constants";
 import { buildBreadcrumbSchema } from "@/lib/seo/structured-data";
@@ -49,9 +50,10 @@ export default async function GalleryPage({
     : routing.defaultLocale;
   setRequestLocale(locale);
 
-  const [galleryRes, tGallery, tNav] = await Promise.all([
+  const [galleryRes, tGallery, tMedia, tNav] = await Promise.all([
     getLiveGallery(),
     getTranslations({ locale, namespace: "gallery" }),
+    getTranslations({ locale, namespace: "media" }),
     getTranslations({ locale, namespace: "navigation" }),
   ]);
 
@@ -69,9 +71,12 @@ export default async function GalleryPage({
         title={tGallery("page.title")}
         description={tGallery("page.description")}
         breadcrumbLabel={tNav("gallery")}
+        backgroundImageSrc={ZEP_MEDIA_BY_ID["img-111"].src}
+        backgroundImageAlt={tMedia("altByAssetId.img-111")}
+        backgroundBlurDataURL={ZEP_MEDIA_BY_ID["img-111"].blurDataURL}
       />
 
-      <section className="pb-[var(--section-space)]">
+      <section className="section-space">
         <Container>
           <GalleryDirectory
             items={galleryRes.data}

@@ -4,7 +4,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { VALUE_KEY_BY_ID } from "@/i18n/mappings";
 import { SITE_CONTENT } from "@/data/site-content";
-import { ZEP_MEDIA_SLOTS } from "@/data/zep-media";
+import { ZEP_MEDIA_BY_ID, ZEP_MEDIA_SLOTS } from "@/data/zep-media";
 import {
   extractStrengthsAndCerts,
   getLiveAchievements,
@@ -89,7 +89,13 @@ export default async function AboutPage({
       m.role.toLowerCase().includes("owner") ||
       m.role.toLowerCase().includes("managing")
   );
-  const regularTeam = teamRes.data.filter((m) => m.id !== ownerMember?.id);
+  // Only real, published team profiles are shown to visitors.
+  const regularTeam = teamRes.data.filter(
+    (m) =>
+      m.id !== ownerMember?.id &&
+      !m.isPlaceholderProfile &&
+      !isPlaceholderValue(m.name)
+  );
   const hasRealCity = Boolean(
     company?.location.city && !isPlaceholderValue(company.location.city)
   );
@@ -120,10 +126,14 @@ export default async function AboutPage({
             : tIntro("lead")
         }
         breadcrumbLabel={tNav("about")}
+        backgroundImageSrc={ZEP_MEDIA_BY_ID["img-019"].src}
+        backgroundImageAlt={tMedia("altByAssetId.img-019")}
+        backgroundBlurDataURL={ZEP_MEDIA_BY_ID["img-019"].blurDataURL}
+        backgroundObjectPosition="50% 35%"
       />
 
       {source === "unavailable" ? (
-        <section className="pb-14">
+        <section className="pt-14 pb-14">
           <Container>
             <ApiStatusNotice contextLabel={tAbout("overview.noticeContext")} />
           </Container>
@@ -131,7 +141,7 @@ export default async function AboutPage({
       ) : null}
 
       {/* Company Introduction & History */}
-      <section className="pb-[var(--section-space)]">
+      <section className="section-space">
         <Container>
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center lg:gap-16">
             <div className="space-y-6 lg:col-span-6">
@@ -253,7 +263,8 @@ export default async function AboutPage({
         founderQuote={locale === "en" ? ownerMember?.bio : undefined}
       />
 
-      {/* Leadership & Team */}
+      {/* Leadership & Team (hidden until real profiles are published) */}
+      {regularTeam.length > 0 ? (
       <section className="section-space">
         <Container>
           <SectionHeading
@@ -262,18 +273,7 @@ export default async function AboutPage({
             alignment="split"
           />
 
-          {teamRes.source === "unavailable" ? (
-            <div className="mt-10">
-              <ApiStatusNotice contextLabel={tAbout("team.noticeContext")} />
-            </div>
-          ) : regularTeam.length === 0 ? (
-            <Card variant="outlined" padding="lg" className="mt-10">
-              <p className="text-sm text-[var(--color-muted-ink)]">
-                {tAbout("team.empty")}
-              </p>
-            </Card>
-          ) : (
-            <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
+          <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
               {regularTeam.map((member) => {
                 const isDefaultMock = member.id === "zep-team-01";
                 const role = isDefaultMock
@@ -281,7 +281,7 @@ export default async function AboutPage({
                   : member.role;
                 const bio = isDefaultMock
                   ? tAbout("team.items.zep-team-01.bio", {
-                      city: company?.location.city || "[CITY, MAHARASHTRA]",
+                      city: company?.location.city ?? "",
                     })
                   : member.bio;
 
@@ -309,22 +309,21 @@ export default async function AboutPage({
                 );
               })}
             </div>
-          )}
         </Container>
       </section>
+      ) : null}
 
       <AchievementsSection metrics={achievementsRes.data} />
 
-      {/* Certifications & Awards (Only verified items) */}
-      <section className="pb-[var(--section-space)]">
-        <Container>
-          <SectionHeading
-            eyebrow={tAbout("credentials.eyebrow")}
-            title={tAbout("credentials.title")}
-            alignment="left"
-          />
-
-          {certifications.length > 0 ? (
+      {/* Certifications & Awards (shown only once verified items exist) */}
+      {certifications.length > 0 ? (
+        <section className="pb-[var(--section-space)]">
+          <Container>
+            <SectionHeading
+              eyebrow={tAbout("credentials.eyebrow")}
+              title={tAbout("credentials.title")}
+              alignment="left"
+            />
             <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
               {certifications.map((cert) => (
                 <Card key={cert.id} variant="elevated" padding="md">
@@ -342,18 +341,9 @@ export default async function AboutPage({
                 </Card>
               ))}
             </div>
-          ) : (
-            <Card variant="outlined" padding="lg" className="mt-10">
-              <p className="text-eyebrow text-[var(--color-accent-ink)]">
-                {tAbout("credentials.statutoryEyebrow")}
-              </p>
-              <p className="mt-3 text-base text-[var(--color-ink)]">
-                {tAbout("credentials.empty")}
-              </p>
-            </Card>
-          )}
-        </Container>
-      </section>
+          </Container>
+        </section>
+      ) : null}
 
       <FinalCtaSection locale={locale} />
     </>

@@ -42,10 +42,10 @@ export function FounderSection({
           {/* Architectural Framed Portrait */}
           <div className="lg:col-span-5">
             <div className="group relative mx-auto max-w-md lg:max-w-none">
-              {/* Offset architectural brass/stone backdrop frame */}
+              {/* Offset architectural terracotta frame */}
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute -right-3 -bottom-3 h-full w-full border border-[var(--color-accent-ink)]/35 transition-transform duration-700 ease-[var(--ease-out)] group-hover:translate-x-1 group-hover:translate-y-1 sm:-right-4 sm:-bottom-4"
+                className="pointer-events-none absolute -right-3 -bottom-3 h-full w-full border-2 border-[var(--color-terracotta)]/55 transition-transform duration-700 ease-[var(--ease-out)] group-hover:translate-x-1 group-hover:translate-y-1 sm:-right-4 sm:-bottom-4"
               />
 
               {/* Outer matted architectural frame */}
@@ -53,11 +53,11 @@ export function FounderSection({
                 {/* Corner architectural registration marks */}
                 <span
                   aria-hidden="true"
-                  className="pointer-events-none absolute top-1.5 left-1.5 h-2.5 w-2.5 border-t border-l border-[var(--color-accent-ink)]/60"
+                  className="pointer-events-none absolute top-1.5 left-1.5 h-2.5 w-2.5 border-t border-l border-[var(--color-terracotta)]"
                 />
                 <span
                   aria-hidden="true"
-                  className="pointer-events-none absolute right-1.5 bottom-1.5 h-2.5 w-2.5 border-r border-b border-[var(--color-accent-ink)]/60"
+                  className="pointer-events-none absolute right-1.5 bottom-1.5 h-2.5 w-2.5 border-r border-b border-[var(--color-terracotta)]"
                 />
 
                 <div className="relative overflow-hidden">

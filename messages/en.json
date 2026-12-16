@@ -12,8 +12,10 @@
     "contactStudio": "Contact Studio",
     "regionFallback": "Maharashtra, India",
     "preloaderTagline": "Architecture · Craft · Structure",
-    "preloaderStatus": "Initialising Atelier",
-    "industry": "Architectural Construction & Development"
+    "preloaderStatus": "Loading",
+    "industry": "Architectural Construction & Development",
+    "region": "Maharashtra",
+    "swipeHint": "Swipe to see more"
   },
   "navigation": {
     "home": "Home",
@@ -82,7 +84,8 @@
     "closeGalleryViewer": "Close gallery viewer",
     "previousImage": "Previous image",
     "nextImage": "Next image",
-    "officeMap": "{brandName} office location map"
+    "officeMap": "{brandName} office location map",
+    "bilingualPromptLabel": "Marathi language option"
   },
   "home": {
     "hero": {
@@ -93,7 +96,9 @@
       "primaryCta": "Discuss Your Project",
       "secondaryCta": "Explore Our Services",
       "caption": "ZEP Construction · Maharashtra, India",
-      "scroll": "Scroll"
+      "scroll": "Scroll",
+      "callNow": "Call {phone}",
+      "chatWhatsapp": "Chat on WhatsApp"
     },
     "heroStats": {
       "regionLabel": "ZEP Construction key highlights",
@@ -106,7 +111,7 @@
           "label": "Projects Completed"
         },
         "rating": {
-          "label": "Client Rating\u00A0/\u00A05"
+          "label": "Client Rating / 5"
         }
       }
     },
@@ -116,12 +121,13 @@
       "headingLine2": "Delivering with Trust.",
       "lead": "ZEP Construction focuses on delivering dependable construction solutions through quality materials, skilled manpower and modern building practices. Our approach is built around careful planning, transparent dealings and a commitment to customer satisfaction.",
       "body": "We work closely with homeowners and business owners across residential, commercial, structural, renovation, and turnkey mandates.",
-      "cta": "About ZEP"
+      "cta": "About ZEP",
+      "collageBadge": "Verified ZEP Field Work"
     },
     "achievements": {
-      "eyebrow": "Verified Practice Metrics",
-      "heading": "Audited delivery records managed in Filament",
-      "emptyDescription": "Verified experience counters publish here automatically once audited metrics are marked verified in the Achievements admin panel. Unverified metrics are omitted.",
+      "eyebrow": "ZEP at a glance",
+      "heading": "Our work in numbers",
+      "emptyDescription": "",
       "labels": {
         "completed": "Projects Completed",
         "years": "Years of Experience",
@@ -144,9 +150,9 @@
       "eyebrow": "Client Perspective",
       "title": "Trusted by homeowners, architects, and institutional partners.",
       "descriptionPublished": "Verified remarks from commissioned clients and collaborating architectural practices.",
-      "descriptionPending": "Client endorsements publish here only after explicit client sign-off.",
+      "descriptionPending": "Real words from the families and businesses we build for.",
       "emptyEyebrow": "Client References",
-      "emptyBody": "Verified client testimonials publish once approved in Filament Admin. Direct private references can be requested during initial project consultation.",
+      "emptyBody": "Ask us for references from homeowners we have built for. We will happily share them during your consultation.",
       "requestReferences": "Request References"
     },
     "finalCta": {
@@ -154,70 +160,130 @@
       "heading": "Planning Your Next Project?",
       "description": "Let's discuss your construction requirements and explore the right approach for your project.",
       "primaryButton": "Contact Us",
-      "whatsappButton": "WhatsApp Enquiry"
+      "whatsappButton": "WhatsApp Enquiry",
+      "callButton": "Call {phone}"
     },
     "catalanVault": {
-      "eyebrow": "STRUCTURAL INNOVATION • HANDS-ON WORKSHOP",
-      "title": "Catalan Vault & Sustainable Masonry.",
-      "description": "Combining herringbone brick vaulting, funicular catenary geometry, and natural terracotta mud pots to engineer self-supporting, thermally cool architectural shells.",
-      "cta": "Explore Our Craft",
-      "platePrefix": "PLATE",
-      "inspectHint": "Inspect Plate",
-      "closeViewer": "Close plate viewer",
-      "previousPlate": "Previous plate",
-      "nextPlate": "Next plate",
+      "eyebrow": "SUSTAINABLE ENGINEERING • ZEP FIELD CRAFT",
+      "title": "Clay-Pot Filler Slabs & Basalt Masonry.",
+      "description": "Placing hollow terracotta clay pots inside RCC roof slab reinforcement reduces slab heat indoors and optimizes concrete mass, paired with hand-dressed black basalt stone plinth work across Maharashtra.",
+      "cta": "Explore Building Craft",
+      "platePrefix": "PHOTO",
+      "inspectHint": "View photo",
+      "closeViewer": "Close photo viewer",
+      "previousPlate": "Previous photo",
+      "nextPlate": "Next photo",
       "filters": {
-        "all": "All Plates",
-        "geometry": "Formwork & Geometry",
-        "shell": "Vault Shell & Materials",
-        "workshop": "Workshop & Craft"
+        "all": "All Photos",
+        "geometry": "Slab & Steel Grid",
+        "shell": "Roof & Stone Finishes",
+        "workshop": "Masonry Craft"
       },
       "plates": {
         "p1": {
-          "title": "Catenary Herringbone Vault",
-          "caption": "Self-supporting brick Catalan vault demonstrated with live funicular chain geometry.",
-          "tag": "Shell Geometry"
+          "title": "Clay-Pot Ceiling with Lights",
+          "caption": "Symmetric 49-pot terracotta ceiling recesses finished neatly with concealed LED downlights.",
+          "tag": "Finished Roof"
         },
         "p2": {
-          "title": "Vault & Terracotta Samples",
-          "caption": "Completed double-curved brick shell paired with mud-pot and bamboo material studies.",
-          "tag": "Completed Shell"
+          "title": "Clay Pots Placed in the Roof Steel",
+          "caption": "Hollow terracotta pots spaced evenly inside tied RCC rebar before concrete slab casting.",
+          "tag": "Thermal Cooling"
         },
         "p3": {
-          "title": "Natural Material Palette",
-          "caption": "Terracotta filler pots, clay tiles, woven bamboo mats, wire mesh, and basalt stone.",
-          "tag": "Materials"
+          "title": "Clay-Pot Ceiling & Terracotta Wall",
+          "caption": "Exposed clay-pot slab soffit paired harmoniously with earthy textured interior plaster.",
+          "tag": "Interior Finish"
         },
         "p4": {
-          "title": "Funicular Wire Model",
-          "caption": "Physical structural scale model mapping pure compression ribs before full-scale build.",
-          "tag": "Structural Study"
+          "title": "Wiring Pipes Laid Before the Slab",
+          "caption": "Electrical pipes are laid neatly between the clay pots before the slab is poured.",
+          "tag": "Slab Prep"
         },
         "p5": {
-          "title": "Hands-On Workshop Seminar",
-          "caption": "Architects and engineers gathered for the Catalan Vault with Mud Pots field workshop.",
-          "tag": "Knowledge Share"
+          "title": "Dressed Basalt Plinth & Brick Bond",
+          "caption": "Cut black basalt stonework interlocked seamlessly with red clay brick walls.",
+          "tag": "Stone & Brick"
         },
         "p6": {
-          "title": "Bamboo Centering Framework",
-          "caption": "Precision bamboo scaffolding and arched edge guides erected for the shell profile.",
-          "tag": "Formwork"
+          "title": "Evening Lit Stone Entrance Porch",
+          "caption": "Warm wall lights on natural stone, under the clay-pot porch ceiling.",
+          "tag": "Completed Porch"
         },
         "p7": {
-          "title": "Woven Mat Formwork",
-          "caption": "Flexible bamboo mat centering supporting the initial masonry rib and mortar bed.",
-          "tag": "Centering"
+          "title": "Strong Stone Base for the Foundation",
+          "caption": "Crushed black basalt boulder rubble compacted cleanly across excavated footing trenches.",
+          "tag": "Foundation"
         },
         "p8": {
-          "title": "Vaulted Pavilion Session",
-          "caption": "Technical presentation hosted directly beneath the acoustically calm brick vault.",
-          "tag": "Field Session"
+          "title": "Basalt-Clad Residential Shell",
+          "caption": "A stone-clad home almost ready, between coconut trees.",
+          "tag": "Stone Exterior"
         },
         "p9": {
-          "title": "Craft & Certification",
-          "caption": "Workshop completion and recognition beneath the finished Catalan brick arch.",
-          "tag": "Recognition"
+          "title": "Column Grooves for Strong Plaster",
+          "caption": "Cured RCC concrete columns radially keyed to ensure lasting plaster grip.",
+          "tag": "RCC Prep"
         }
+      }
+    },
+    "trustStrip": {
+      "regionLabel": "ZEP Construction key strengths and service assurances",
+      "items": {
+        "services": {
+          "title": "7 Construction Services",
+          "subtitle": "Homes, commercial buildings & turnkey delivery"
+        },
+        "strengths": {
+          "title": "5 Core Standards",
+          "subtitle": "Material quality, scheduling & transparent dealings"
+        },
+        "supervision": {
+          "title": "Direct Engineer Visits",
+          "subtitle": "On-site layout checks and slab supervision"
+        },
+        "languages": {
+          "title": "English & मराठी Support",
+          "subtitle": "Easy consultation by phone or WhatsApp"
+        }
+      }
+    },
+    "siteFilms": {
+      "eyebrow": "Our work in motion",
+      "title": "See Real ZEP Sites on Video",
+      "description": "Short clips from our own sites — masonry, plastering and finished homes. Watch more films and client stories on our Films page.",
+      "cta": "Watch All Films",
+      "items": {
+        "r7": {
+          "tag": "Site work",
+          "title": "Column & Masonry Work on Site"
+        },
+        "r9": {
+          "tag": "Finished interior",
+          "title": "Ceiling & Lighting Walkthrough"
+        },
+        "r4": {
+          "tag": "Project reel",
+          "title": "Inside a ZEP Project"
+        }
+      }
+    },
+    "photoRibbon": {
+      "eyebrow": "Live from our sites",
+      "title": "Real Sites. Real Progress.",
+      "description": "Every photo here is from a ZEP site — from the first column steel to the finished home. Scroll to speed it up, hover to slow it down.",
+      "cta": "Open full gallery",
+      "hint": "Scroll · Hover · Tap a photo to see the gallery",
+      "marquee": "Foundation|Masonry|Slab|Finishing|Handover",
+      "labels": {
+        "foundation": "Foundation",
+        "structure": "RCC structure",
+        "masonry": "Masonry",
+        "stone": "Stone work",
+        "slab": "Filler slab",
+        "interior": "Interior",
+        "finished": "Finished home",
+        "supervision": "Site supervision"
       }
     }
   },
@@ -336,7 +402,7 @@
       "teamHeading": "Meet the architects and engineers steering every detail."
     },
     "team": {
-      "empty": "No team member profiles have been published yet. Add verified profiles and authentic photos under Team Members in Filament Admin.",
+      "empty": "Team profiles will be added soon.",
       "noticeContext": "Team profiles",
       "items": {
         "zep-team-01": {
@@ -349,7 +415,7 @@
       "eyebrow": "Credentials & Governance",
       "title": "Registrations, safety compliance, and verified accreditations.",
       "statutoryEyebrow": "Statutory Notice",
-      "empty": "Verified certifications and accreditations publish here only once explicitly verified in Company Settings inside Filament Admin."
+      "empty": "Registration details will be added soon."
     }
   },
   "services": {
@@ -461,9 +527,9 @@
       "description": "Explore verified residential and commercial construction works by ZEP Construction."
     },
     "dossiers": {
-      "eyebrow": "ARCHITECTURAL DOSSIERS • DESIGN DRAWINGS",
+      "eyebrow": "HOUSE PLANS • 3D DESIGNS",
       "title": "Working Drawings & Design Models.",
-      "description": "Inspect our architectural elevations, 3D concept presentations, and project design sheets directly in your browser or open the full PDF.",
+      "description": "See our house plans, front views and 3D designs right here, or open the full PDF.",
       "folioPrefix": "FOLIO",
       "fileBadge": "PDF DESIGN",
       "viewDrawing": "View Design",
@@ -514,7 +580,7 @@
     },
     "card": {
       "defaultTitle": "Architectural Commission",
-      "defaultLocation": "[CITY, MAHARASHTRA]"
+      "defaultLocation": "Maharashtra"
     },
     "categories": {
       "residential": "Residential Construction",
@@ -571,7 +637,7 @@
       "logEyebrow": "Construction Log",
       "logTitle": "Phased execution timeline.",
       "galleryEyebrow": "Project Gallery",
-      "galleryTitle": "Architectural plates & site details.",
+      "galleryTitle": "Photos from the site.",
       "filmEyebrow": "Site Film",
       "filmTitle": "Motion & walkthrough documentation.",
       "relatedEyebrow": "Related Commissions",
@@ -592,7 +658,7 @@
         "executionApproach": "Detailed structural sequence spanning braced plinth beam reinforcement, machine-hacked RCC columns for plaster bonding, and precision clay-pot coffered slab formwork."
       },
       "zep-proj-03": {
-        "title": "Project 03 — Turnkey Interior & Cantilevered Staircase",
+        "title": "Project 03 — Finished Interior & Floating Staircase",
         "summary": "Turnkey interior finishing featuring a cantilevered timber-tread staircase with warm ambient backlighting and seamless marble-vein stone suites.",
         "overview": "Finished residential interiors uniting precision metal-and-timber staircase detailing, warm amber concealed wall washing, large-format marble flooring, and garden-facing bedroom openings.",
         "executionApproach": "Coordinated interior carpentry, concealed lighting integration, stone laying, and glazing delivery under single-point turnkey supervision."
@@ -604,6 +670,36 @@
         "executionApproach": "Systematic RCC column casting, plumbed brick masonry execution, and active formwork staging inspected for structural accuracy.",
         "currentStage": "Superstructure brickwork & slab formwork"
       }
+    },
+    "designVsBuilt": {
+      "beforeLabel": "3D Concept Design",
+      "afterLabel": "Built Real Home",
+      "caption": "Drag or use arrow keys to compare the 3D Concept Design with the real home completed by ZEP Construction."
+    },
+    "concepts": {
+      "eyebrow": "ARCHITECTURAL VISUALIZATION • 3D CONCEPT DESIGNS",
+      "title": "From 3D Concept Design to Finished Construction.",
+      "description": "Every elevation below is clearly tagged as a 3D Concept Design study showing how proportions and finishes are planned before building on site.",
+      "comparisonEyebrow": "DESIGN TO REALITY",
+      "comparisonTitle": "Two-Storey Home — 3D Design vs. Finished House",
+      "beforeLabel": "3D Concept Design",
+      "afterLabel": "Built Real Home",
+      "comparisonCaption": "Matching vertical triple window bays, terracotta horizontal slats, and open staircase entry built exactly on site.",
+      "badge": "3D Concept Design",
+      "items": {
+        "c1": {
+          "title": "Contemporary Pergola Residence (Concept)",
+          "caption": "3D Concept Design: Two-bay flat roof villa study with shaded upper pergola."
+        },
+        "c2": {
+          "title": "Front View (3D Design)",
+          "caption": "3D Concept Design: Direct symmetrical front elevation showing slab overhangs and balcony."
+        },
+        "c3": {
+          "title": "Compact Veranda Residence (Concept)",
+          "caption": "3D Concept Design: Modern grey volume paired with black steel frames and upper garden boxes."
+        }
+      }
     }
   },
   "gallery": {
@@ -611,7 +707,7 @@
     "curated": {
       "eyebrow": "CURATED FIELD FOLIO • STUDIO & SITE",
       "title": "Architectural Light & Structural Craft.",
-      "description": "A closer editorial look at our residential elevations, commercial landmarks, and active site engineering across Maharashtra.",
+      "description": "A closer look at homes we have built and our everyday work on site across Maharashtra.",
       "platePrefix": "ARCHIVE",
       "inspectHint": "Inspect Full Frame",
       "closeViewer": "Close image viewer",
@@ -619,34 +715,34 @@
       "nextPlate": "Next frame",
       "items": {
         "a1": {
-          "title": "Contemporary RCC Residence",
-          "caption": "Stilt-level structural columns paired with recessed architectural louvers and cantilevered balcony.",
-          "tag": "Residential Design"
+          "title": "Finished Two-Storey Home",
+          "caption": "A ZEP-built home in the evening, with warm lights at the entrance and stairs.",
+          "tag": "Finished Home"
         },
         "a2": {
-          "title": "Yadav Dairy Commercial Hub",
-          "caption": "Brick-framed glazing bays and clean geometric massing for high-visibility commercial operations.",
-          "tag": "Commercial Facade"
+          "title": "Stone Porch at Night",
+          "caption": "Natural stone wall with soft lights under a clay-pot porch ceiling.",
+          "tag": "Finished Porch"
         },
         "a3": {
-          "title": "Commercial Pavilion Elevation",
-          "caption": "Integrated loading forecourt, stepped entry plinth, and disciplined exterior symmetry.",
-          "tag": "Commercial Build"
+          "title": "Floating Wooden Staircase",
+          "caption": "Wooden steps on a steel frame, with warm lighting along the wall.",
+          "tag": "Interior Finish"
         },
         "a4": {
-          "title": "Foundation Grid Calibration",
-          "caption": "ZEP Construction site engineers verifying footing line markings and chalk grid tolerances.",
-          "tag": "Site Engineering"
+          "title": "Marking the Foundation",
+          "caption": "ZEP engineers checking the foundation layout with a measuring tape.",
+          "tag": "Site Work"
         },
         "a5": {
-          "title": "Terracotta Filler-Slab Matrix",
-          "caption": "Clay pots arranged symmetrically inside steel slab reinforcement for passive thermal cooling.",
-          "tag": "Sustainable Craft"
+          "title": "Clay Pots in the Roof Slab",
+          "caption": "Clay pots placed in the roof steel keep the house cooler and use less concrete.",
+          "tag": "Cool Roof"
         },
         "a6": {
-          "title": "Masonry & Plumb Inspection",
-          "caption": "On-site alignment verification ensuring structural plumb accuracy during active brickwork.",
-          "tag": "Field Supervision"
+          "title": "Engineers on Site",
+          "caption": "ZEP team in safety vests checking the work during construction.",
+          "tag": "Supervision"
         }
       }
     },
@@ -654,10 +750,10 @@
       "title": "Built light, formwork stages, and finished architecture.",
       "description": "Filter across completed works, active structural stages, interiors, and site reels. Select any frame for full-screen inspection.",
       "previewTitle": "Photography from active formwork through completed spaces.",
-      "previewDescription": "Curated architectural compositions, interior finishes, construction methodology, and video-ready project records.",
+      "previewDescription": "Real photos of the homes we build: from foundation and brickwork to finished rooms.",
       "openFullGallery": "Open Full Gallery",
       "noticeContext": "Visual archive",
-      "emptyState": "No visual items match this category yet. Upload project media marked \"Include in Public Gallery\" in Filament Admin.",
+      "emptyState": "More photos for this category are coming soon. Please check the other categories.",
       "videoAwaiting": "Video slot awaiting asset"
     },
     "filters": {
@@ -674,13 +770,13 @@
         "title": "Marble-Vein Suite & Balcony Opening (Project 03)"
       },
       "gal-zep-02": {
-        "title": "Cantilevered Twilight Elevation (Project 01)"
+        "title": "Finished Home in the Evening (Project 01)"
       },
       "gal-zep-03": {
         "title": "Basalt Masonry & Shell Finishing Stage (Project 02)"
       },
       "gal-zep-04": {
-        "title": "Compacted Basalt Boulder Foundation Soling"
+        "title": "Stone Base for the Foundation"
       },
       "gal-zep-05": {
         "title": "Site Engineering Walkthrough & Supervision"
@@ -689,19 +785,19 @@
         "title": "Dusk Stone Porch Illumination (Project 02)"
       },
       "gal-zep-07": {
-        "title": "Cantilevered Timber Staircase (Project 03)"
+        "title": "Floating Wooden Staircase (Project 03)"
       },
       "gal-zep-08": {
         "title": "Illuminated Filler-Slab Ceiling (Project 02)"
       },
       "gal-zep-09": {
-        "title": "Terracotta Clay-Pot Coffered Ceiling (Project 02)"
+        "title": "Clay-Pot Ceiling (Project 02)"
       },
       "gal-zep-10": {
         "title": "Contemporary Dusk Residence (Project 01)"
       },
       "gal-zep-11": {
-        "title": "Hillside Brick & Slab Shuttering (Project 04)"
+        "title": "Brick Walls & Slab Work on the Hillside (Project 04)"
       },
       "gal-zep-12": {
         "title": "Filler-Slab Clay Pots & Steel Reinforcement"
@@ -713,7 +809,7 @@
         "title": "Basalt Plinth & Clay Brickwork Bond (Project 02)"
       },
       "gal-zep-15": {
-        "title": "Brickwork Adjoining Column Shuttering (Project 02)"
+        "title": "Brick Walls & Column Work (Project 02)"
       },
       "gal-zep-16": {
         "title": "Clay-Brick Masonry & Concrete Coping (Project 02)"
@@ -722,7 +818,7 @@
         "title": "Plinth Beam Reinforcement Inside Trench Formwork"
       },
       "gal-zep-18": {
-        "title": "Radial RCC Column Hacking for Plaster Key"
+        "title": "Column Grooves for Strong Plaster"
       },
       "gal-zep-19": {
         "title": "Field Masonry Alignment & Level Inspection"
@@ -737,7 +833,7 @@
         "title": "3D Architectural Concept Render — Contemporary Pergola Residence"
       },
       "gal-zep-23": {
-        "title": "3D Architectural Concept Render — Front Elevation Study"
+        "title": "3D Design — Front View"
       },
       "gal-zep-24": {
         "title": "3D Architectural Concept Render — Daytime Study (Project 01)",
@@ -777,20 +873,47 @@
       "gal-08": {
         "title": "Site Construction Reel (Slot Ready)",
         "caption": "Video playback activates once verified footage is uploaded under /public/videos/."
+      },
+      "gal-zep-26": {
+        "title": "Column Steel Grid Across the Plot"
+      },
+      "gal-zep-27": {
+        "title": "Footing Steel Ready for Concrete"
+      },
+      "gal-zep-28": {
+        "title": "RCC Columns & Plinth Formwork"
+      },
+      "gal-zep-29": {
+        "title": "Brickwork Tied to an RCC Column"
+      },
+      "gal-zep-30": {
+        "title": "Brick Boundary Wall in Progress"
+      },
+      "gal-zep-31": {
+        "title": "Basalt Stone Tree Planter"
+      },
+      "gal-zep-32": {
+        "title": "Finished Home at Dusk — Front View"
+      },
+      "gal-zep-33": {
+        "title": "Staircase Landing with Tall Window"
+      },
+      "gal-zep-34": {
+        "title": "Finished Room Ready for Handover"
       }
     }
   },
   "blog": {
     "page": {
-      "eyebrow": "Journal & Monographs",
+      "eyebrow": "Articles & Tips",
       "title": "Field notes on materials, tolerances, and structural execution.",
-      "description": "Company-approved editorial perspectives on engineering methodology and architectural build craft."
+      "description": "Simple, useful guides on building your home, choosing materials and how we work on site."
     },
     "directory": {
       "noticeContext": "Journal articles",
       "emptyBadge": "Editorial Archive",
       "emptyTitle": "No published journal articles yet.",
-      "emptyBody": "Published articles and field monographs appear here once created and marked published inside Filament Admin.",
+      "emptyBody": "New articles on home building, materials and site tips are coming soon. Meanwhile, see the homes we have built.",
       "emptyCta": "Explore Portfolio Instead",
       "featuredBadge": "Featured",
       "minRead": "{minutes} min read",
@@ -896,7 +1019,11 @@
       "successDefaultMessage": "Thank you. Your inquiry has been saved and routed to our team.",
       "sendAnother": "Send Another Inquiry",
       "deliveryError": "We could not confirm delivery of your inquiry. Please reach our studio directly.",
-      "networkError": "Network error while sending your inquiry. Please retry or contact us directly."
+      "networkError": "Network error while sending your inquiry. Please retry or contact us directly.",
+      "quickBarTitle": "Prefer talking directly with our team?",
+      "quickBarSubtitle": "Call or message on WhatsApp to discuss your plot, estimate, or house plans right away.",
+      "quickWhatsapp": "Chat on WhatsApp",
+      "quickCall": "Call {phone}"
     },
     "careers": {
       "nameLabel": "Full Name",
@@ -910,7 +1037,7 @@
       "successEyebrow": "Application Recorded",
       "successBody": "Your resume has been encrypted and stored privately for review by the hiring team.",
       "submitAnother": "Submit Another Application",
-      "notConfigured": "Career application endpoint is not configured yet (NEXT_PUBLIC_API_URL missing).",
+      "notConfigured": "Online applications are not available right now. Please call or WhatsApp us to apply.",
       "resumeRequired": "Please attach your resume in PDF, DOC, or DOCX format.",
       "submitError": "Unable to submit application. Please verify fields and resume format.",
       "networkError": "Network error submitting application. Please try again."
@@ -929,7 +1056,7 @@
       "invalidJson": "Request body must be valid JSON.",
       "validationError": "Please review the highlighted fields and try again.",
       "backendUnreachable": "Unable to reach the inquiry backend right now. Please contact our office directly.",
-      "notConfigured": "Online inquiry routing is not connected yet (NEXT_PUBLIC_API_URL is not configured). Please use the direct contact details listed on this page."
+      "notConfigured": "Online enquiries are not available right now. Please call or WhatsApp us on the numbers on this page."
     }
   },
   "footer": {
@@ -938,7 +1065,7 @@
     "ctaButton": "Start a Conversation",
     "headOffice": "Head Office",
     "contactHeading": "Contact",
-    "contactUnavailable": "Contact details will populate once connected to the CMS.",
+    "contactUnavailable": "Call or WhatsApp us on the numbers above.",
     "exploreHeading": "Explore",
     "channelsHeading": "Channels",
     "studioLabel": "Studio",
@@ -970,7 +1097,8 @@
       "s2Body": "All photographs, drawings, descriptions, and brand marks remain the intellectual property of {brandName} or respective project collaborators.",
       "s3Heading": "3. Approved Contractual Terms",
       "s3Body": "Formal governing law, dispute jurisdiction ({city}, {country}), and entity disclosures ({registrationNumber}) await final legal review."
-    }
+    },
+    "registrationOnRequest": "registration details available on request"
   },
   "errors": {
     "apiUnavailableTitle": "{contextLabel} are temporarily unavailable from the content server.",
@@ -1146,7 +1274,22 @@
       "img-108": "Nighttime architectural lighting across dressed natural stone wall and exposed coffered porch ceiling",
       "img-109": "Exposed terracotta clay-pot coffered slab ceiling with textured earthy wall finish",
       "img-111": "Completed sustainable filler-slab ceiling revealing symmetric recessed terracotta clay pots with integrated LED lighting",
-      "img-112": "Terracotta filler pots and concealed PVC electrical conduits tied inside roof slab formwork"
+      "img-112": "Terracotta filler pots and concealed PVC electrical conduits tied inside roof slab formwork",
+      "img-063": "Structural steel column grid installed across excavated rural site",
+      "img-059": "Overview of foundation column steel reinforcement cages across rural construction site",
+      "img-074": "Reinforced concrete columns and beam shuttering with hills in background",
+      "img-033": "Freshly laid clay brick wall bonded against hacked concrete column",
+      "img-035": "Red clay brick parapet wall overlooking green rural landscape",
+      "img-025": "Circular dressed basalt stone landscape planter bed on project site",
+      "img-036": "Completed two-story contemporary residence illuminated at dusk with glass balcony and warm stairwell",
+      "img-085": "Double-height stairwell window overlooking rural greenery",
+      "img-093": "Minimalist secondary room with neutral marble flooring and tall window"
     }
+  },
+  "bilingualPrompt": {
+    "title": "मराठीत पहा? / View in Marathi?",
+    "subtitle": "Switch to simple, everyday Marathi anytime.",
+    "switchCta": "मराठीत पहा",
+    "dismiss": "Dismiss language prompt"
   }
 }

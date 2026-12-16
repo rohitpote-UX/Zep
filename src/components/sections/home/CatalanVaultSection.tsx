@@ -4,9 +4,11 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import Image from "next/image";
 import { ArrowLeft, ArrowRight, ArrowUpRight, Expand, X } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { ZEP_MEDIA_BY_ID } from "@/data/zep-media";
 import { SITE_ROUTES } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 import { Button, Container, RevealText } from "@/components/ui";
+import { SwipeHint } from "@/components/ui/SwipeHint";
 
 type VaultCategory = "all" | "geometry" | "shell" | "workshop";
 
@@ -22,65 +24,65 @@ const VAULT_PLATES: readonly VaultPlate[] = [
   {
     id: "p1",
     number: "01",
-    src: "/images/catalan-vault/cal-04.jpg",
+    src: ZEP_MEDIA_BY_ID["img-111"].src,
     category: "shell",
-    objectPosition: "50% 25%",
+    objectPosition: "50% 45%",
   },
   {
     id: "p2",
     number: "02",
-    src: "/images/catalan-vault/cal-05.jpg",
-    category: "shell",
-    objectPosition: "50% 40%",
+    src: ZEP_MEDIA_BY_ID["img-080"].src,
+    category: "geometry",
+    objectPosition: "50% 45%",
   },
   {
     id: "p3",
     number: "03",
-    src: "/images/catalan-vault/cal-09.jpg",
+    src: ZEP_MEDIA_BY_ID["img-109"].src,
     category: "shell",
-    objectPosition: "50% 50%",
+    objectPosition: "50% 45%",
   },
   {
     id: "p4",
     number: "04",
-    src: "/images/catalan-vault/cal-07.jpg",
+    src: ZEP_MEDIA_BY_ID["img-112"].src,
     category: "geometry",
     objectPosition: "50% 45%",
   },
   {
     id: "p5",
     number: "05",
-    src: "/images/catalan-vault/cal-08.jpg",
+    src: ZEP_MEDIA_BY_ID["img-029"].src,
     category: "workshop",
-    objectPosition: "50% 35%",
+    objectPosition: "50% 45%",
   },
   {
     id: "p6",
     number: "06",
-    src: "/images/catalan-vault/cal-01.jpg",
-    category: "geometry",
-    objectPosition: "50% 45%",
+    src: ZEP_MEDIA_BY_ID["img-108"].src,
+    category: "shell",
+    objectPosition: "50% 40%",
   },
   {
     id: "p7",
     number: "07",
-    src: "/images/catalan-vault/cal-03.jpg",
+    src: ZEP_MEDIA_BY_ID["img-072"].src,
     category: "geometry",
-    objectPosition: "50% 45%",
+    objectPosition: "50% 50%",
   },
   {
     id: "p8",
     number: "08",
-    src: "/images/catalan-vault/cal-06.jpg",
+    src: ZEP_MEDIA_BY_ID["img-083"].src,
     category: "workshop",
-    objectPosition: "50% 35%",
+    objectPosition: "50% 45%",
   },
   {
     id: "p9",
     number: "09",
-    src: "/images/catalan-vault/cal-02.jpg",
+    src: ZEP_MEDIA_BY_ID["img-061"].src,
     category: "workshop",
-    objectPosition: "50% 18%",
+    objectPosition: "50% 35%",
   },
 ];
 
@@ -115,7 +117,7 @@ function PlateFrame({
   return (
     <article
       className={cn(
-        "group relative flex flex-col border border-[var(--color-line)] bg-[var(--color-paper)] p-2.5 transition-all duration-500 ease-[var(--ease-out)] hover:-translate-y-0.5 hover:border-[var(--color-accent-ink)]/55 hover:shadow-[0_22px_48px_-24px_rgba(32,33,31,0.22)] sm:p-3",
+        "group relative flex flex-col border border-[var(--color-line)] bg-[var(--color-surface)] p-2.5 transition-all duration-500 ease-[var(--ease-out)] hover:-translate-y-0.5 hover:border-[var(--color-marigold)]/65 hover:shadow-[0_22px_48px_-24px_rgba(32,33,31,0.35)] sm:p-3",
         className
       )}
     >
@@ -267,7 +269,10 @@ export function CatalanVaultSection() {
   const lowerStripPlates = visiblePlates.slice(5);
 
   return (
-    <section className="section-space relative overflow-hidden border-t border-[var(--color-line)] bg-[var(--color-surface)]/45">
+    <section
+      data-theme="earth"
+      className="section-space relative overflow-hidden bg-[var(--color-basalt-green)] text-[#F4F1EA]"
+    >
       <Container>
         {/* Editorial Section Header */}
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end">
@@ -276,16 +281,16 @@ export function CatalanVaultSection() {
               <div className="mb-4 flex items-center gap-3">
                 <span
                   aria-hidden="true"
-                  className="h-px w-8 bg-[var(--color-accent-ink)]"
+                  className="h-px w-8 bg-[var(--color-marigold)]"
                 />
-                <p className="text-eyebrow text-[var(--color-accent-ink)]">
+                <p className="text-eyebrow text-[var(--color-marigold-ink)]">
                   {tVault("eyebrow")}
                 </p>
               </div>
             </RevealText>
 
             <RevealText delay={0.05} y={24}>
-              <h2 className="text-h1 text-[var(--color-ink)]">
+              <h2 className="text-h1 text-[#F4F1EA]">
                 {tVault("title")}
               </h2>
             </RevealText>
@@ -293,7 +298,7 @@ export function CatalanVaultSection() {
 
           <div className="space-y-5 lg:col-span-5">
             <RevealText delay={0.1} y={16}>
-              <p className="text-sm leading-relaxed text-[var(--color-muted-ink)] sm:text-base">
+              <p className="text-sm leading-relaxed text-[#DCE8DE] sm:text-base">
                 {tVault("description")}
               </p>
             </RevealText>
@@ -304,6 +309,7 @@ export function CatalanVaultSection() {
                 variant="outline"
                 size="sm"
                 icon={<ArrowUpRight className="h-3.5 w-3.5" strokeWidth={1.5} />}
+                className="border-[#F4F1EA]/45 text-[#F4F1EA] hover:border-[var(--color-marigold)] hover:bg-[var(--color-marigold)] hover:text-[#20211F]"
               >
                 {tVault("cta")}
               </Button>
@@ -337,8 +343,8 @@ export function CatalanVaultSection() {
                 className={cn(
                   "inline-flex items-center gap-2 border px-4 py-2 text-xs font-medium uppercase tracking-[0.14em] transition-colors duration-200",
                   isSelected
-                    ? "border-[var(--color-ink)] bg-[var(--color-ink)] text-[var(--color-paper)]"
-                    : "border-[var(--color-line)] bg-[var(--color-paper)] text-[var(--color-muted-ink)] hover:border-[var(--color-ink)] hover:text-[var(--color-ink)]"
+                    ? "border-[var(--color-marigold)] bg-[var(--color-marigold)] text-[#20211F] font-semibold"
+                    : "border-[var(--color-line)] bg-[var(--color-surface)] text-[#DCE8DE] hover:border-[#F4F1EA] hover:text-[#F4F1EA]"
                 )}
               >
                 <span>{tVault(`filters.${key}`)}</span>
@@ -346,8 +352,8 @@ export function CatalanVaultSection() {
                   className={cn(
                     "font-mono text-[10px]",
                     isSelected
-                      ? "text-[#C7A982]"
-                      : "text-[var(--color-muted-ink)]/75"
+                      ? "text-[#20211F]/80"
+                      : "text-[#C2D4C7]"
                   )}
                 >
                   {String(count).padStart(2, "0")}
@@ -357,7 +363,26 @@ export function CatalanVaultSection() {
           })}
         </div>
 
-        {/* Asymmetric Architectural Plate Showcase */}
+        {/* Phones: one swipeable row instead of nine stacked photos */}
+        <SwipeHint tone="dark" className="mt-8 sm:hidden" />
+        <div className="-mx-[var(--page-gutter)] mt-4 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-[var(--page-gutter)] px-[var(--page-gutter)] pb-4 [scrollbar-width:none] sm:hidden [&::-webkit-scrollbar]:hidden">
+          {visiblePlates.map((plate, idx) => (
+            <div key={plate.id} className="w-[78vw] shrink-0 snap-start">
+              <PlateFrame
+                plate={plate}
+                title={tVault(`plates.${plate.id}.title`)}
+                caption={tVault(`plates.${plate.id}.caption`)}
+                tag={tVault(`plates.${plate.id}.tag`)}
+                platePrefix={tVault("platePrefix")}
+                inspectHint={tVault("inspectHint")}
+                onSelect={() => setLightboxIndex(idx)}
+              />
+            </div>
+          ))}
+        </div>
+
+        {/* Asymmetric Architectural Plate Showcase (tablet & desktop) */}
+        <div className="hidden sm:block">
         {isEditorialBento && featuredPlate ? (
           <div className="mt-10 space-y-5">
             {/* Top Bento: 1 Tall Hero Plate + 4 Asymmetric Cluster Plates */}
@@ -424,6 +449,7 @@ export function CatalanVaultSection() {
             ))}
           </div>
         )}
+        </div>
       </Container>
 
       {/* Editorial Plate Lightbox */}

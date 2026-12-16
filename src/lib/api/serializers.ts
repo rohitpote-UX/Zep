@@ -214,7 +214,7 @@ export function serializeApiProjectSummary(
     image: {
       src: asString(
         cover.url,
-        "/images/completed/zep-limestone-courtyard.jpg"
+        "/images/zep/services/residential/residential-contemporary-dusk-exterior-1280.webp"
       ),
       alt: asString(cover.alt, asString(raw.title, "ZEP Construction project")),
       width: 1600,
@@ -313,7 +313,7 @@ export function serializeApiService(
     overview: asString(raw.overview, asString(raw.description, "")),
     deliverables,
     image: {
-      src: asString(raw.image, "/images/company/zep-company-practice.jpg"),
+      src: asString(raw.image, "/images/zep/about/zep-site-layout-measurement-1280.webp"),
       alt: asString(raw.title, "ZEP Construction service"),
       width: 1600,
       height: 1120,
@@ -334,7 +334,7 @@ export function serializeApiTeamMember(raw: Record<string, unknown>): TeamMember
     role: asString(raw.designation),
     bio: asString(raw.biography, ""),
     portrait: {
-      src: asString(raw.profile_image, "/images/company/zep-studio-detail.jpg"),
+      src: asString(raw.profile_image, "/images/zep/process/zep-supervision-vest-inspection-1280.webp"),
       alt: asString(raw.name, "Team member"),
       width: 1200,
       height: 1500,
@@ -397,8 +397,14 @@ export function serializeApiGalleryItem(
     mediaType,
     src:
       mediaType === "video"
-        ? asString(raw.thumbnail_url, "/images/hero/zep-hero-desktop.jpg")
-        : asString(raw.url, "/images/completed/zep-limestone-courtyard.jpg"),
+        ? asString(
+            raw.thumbnail_url,
+            "/images/zep/services/residential/residential-contemporary-dusk-exterior-1280.webp"
+          )
+        : asString(
+            raw.url,
+            "/images/zep/projects/project-03/project-03-balcony-bedroom-interior-1200.webp"
+          ),
     videoSrc: mediaType === "video" ? asNullableString(raw.url) ?? null : undefined,
     width: 1600,
     height: 1120,
@@ -422,7 +428,10 @@ export function serializeApiBlogPost(raw: Record<string, unknown>): BlogArticle 
     category: asString(raw.category, "Journal"),
     excerpt: asString(raw.excerpt, ""),
     coverImage: {
-      src: asString(raw.featured_image, "/images/company/zep-company-practice.jpg"),
+      src: asString(
+        raw.featured_image,
+        "/images/zep/about/zep-site-layout-measurement-1280.webp"
+      ),
       alt: asString(raw.title),
       width: 1600,
       height: 1000,

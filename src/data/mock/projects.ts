@@ -1,4 +1,3 @@
-import { ASSET_MANIFEST } from "@/data/asset-manifest";
 import { zepContact } from "@/data/zep";
 import { ZEP_MEDIA_BY_ID } from "@/data/zep-media";
 import type { ProjectDetail, ProjectSummary } from "@/lib/api/types";
@@ -26,8 +25,8 @@ export const ZEP_PROJECT_PLACEHOLDER_TEMPLATE: ProjectDetail = {
   areaLabel: "[XX] Sq. Ft.",
   // [SAMPLE] Replace with verified project description.
   summary: "Verified project description to be supplied by ZEP Construction.",
-  image: ASSET_MANIFEST.courtyardResidence,
-  coverImage: ASSET_MANIFEST.courtyardResidence,
+  image: ZEP_MEDIA_BY_ID["img-037"],
+  coverImage: ZEP_MEDIA_BY_ID["img-037"],
   featured: false,
   isVerifiedCompanyProject: false,
   verifiedProgress: false,
@@ -38,7 +37,7 @@ export const ZEP_PROJECT_PLACEHOLDER_TEMPLATE: ProjectDetail = {
     location: zepContact.city,
   },
   executionApproach: "",
-  gallery: [ASSET_MANIFEST.courtyardResidence],
+  gallery: [ZEP_MEDIA_BY_ID["img-037"]],
   videos: [],
   relatedSlugs: [],
 };
@@ -71,6 +70,7 @@ export const MOCK_PROJECT_DETAILS: readonly ProjectDetail[] = [
     gallery: [
       ZEP_MEDIA_BY_ID["img-037"],
       ZEP_MEDIA_BY_ID["img-034"],
+      ZEP_MEDIA_BY_ID["img-036"],
       {
         ...ZEP_MEDIA_BY_ID["img-073"],
         alt: "3D Architectural Concept Render: Daytime exterior visualization prepared for Project 01",
@@ -114,6 +114,11 @@ export const MOCK_PROJECT_DETAILS: readonly ProjectDetail[] = [
       ZEP_MEDIA_BY_ID["img-112"],
       ZEP_MEDIA_BY_ID["img-061"],
       ZEP_MEDIA_BY_ID["img-045"],
+      ZEP_MEDIA_BY_ID["img-063"],
+      ZEP_MEDIA_BY_ID["img-059"],
+      ZEP_MEDIA_BY_ID["img-033"],
+      ZEP_MEDIA_BY_ID["img-035"],
+      ZEP_MEDIA_BY_ID["img-025"],
     ],
     videos: [],
     relatedSlugs: ["project-01", "project-03"],
@@ -142,7 +147,12 @@ export const MOCK_PROJECT_DETAILS: readonly ProjectDetail[] = [
     },
     executionApproach:
       "Coordinated interior carpentry, concealed lighting integration, stone laying, and glazing delivery under single-point turnkey supervision.",
-    gallery: [ZEP_MEDIA_BY_ID["img-103"], ZEP_MEDIA_BY_ID["img-084"]],
+    gallery: [
+      ZEP_MEDIA_BY_ID["img-103"],
+      ZEP_MEDIA_BY_ID["img-084"],
+      ZEP_MEDIA_BY_ID["img-085"],
+      ZEP_MEDIA_BY_ID["img-093"],
+    ],
     videos: [],
     relatedSlugs: ["project-01", "project-02"],
   },
@@ -157,18 +167,8 @@ export const MOCK_PROJECT_DETAILS: readonly ProjectDetail[] = [
     areaLabel: "[CONFIRM WITH CLIENT]",
     summary:
       "Active superstructure execution combining reinforced concrete framing, multi-level clay brickwork, and timber slab shuttering beside surrounding green hills.",
-    image: {
-      ...ZEP_MEDIA_BY_ID["img-065"],
-      src: "/images/projects/project-04-pawar.jpg",
-      fallbackSrc: "/images/projects/project-04-pawar.jpg",
-      alt: "Modern RCC frame residence architectural view with stilt columns and louvered facade",
-    },
-    coverImage: {
-      ...ZEP_MEDIA_BY_ID["img-065"],
-      src: "/images/projects/project-04-pawar.jpg",
-      fallbackSrc: "/images/projects/project-04-pawar.jpg",
-      alt: "Modern RCC frame residence architectural view with stilt columns and louvered facade",
-    },
+    image: ZEP_MEDIA_BY_ID["img-065"],
+    coverImage: ZEP_MEDIA_BY_ID["img-065"],
     featured: false,
     isVerifiedCompanyProject: true,
     verifiedProgress: false,
@@ -181,7 +181,13 @@ export const MOCK_PROJECT_DETAILS: readonly ProjectDetail[] = [
     },
     executionApproach:
       "Systematic RCC column casting, plumbed brick masonry execution, and active formwork staging inspected for structural accuracy.",
-    gallery: [ZEP_MEDIA_BY_ID["img-065"]],
+    gallery: [
+      ZEP_MEDIA_BY_ID["img-065"],
+      ZEP_MEDIA_BY_ID["img-027"],
+      ZEP_MEDIA_BY_ID["img-026"],
+      ZEP_MEDIA_BY_ID["img-083"],
+      ZEP_MEDIA_BY_ID["img-074"],
+    ],
     videos: [],
     relatedSlugs: ["project-01", "project-02"],
   },

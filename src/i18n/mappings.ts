@@ -73,6 +73,15 @@ export const ZEP_SERVICE_SLUGS = new Set<string>([
 ]);
 
 export type GalleryItemTitleKey =
+  | "gal-zep-26"
+  | "gal-zep-27"
+  | "gal-zep-28"
+  | "gal-zep-29"
+  | "gal-zep-30"
+  | "gal-zep-31"
+  | "gal-zep-32"
+  | "gal-zep-33"
+  | "gal-zep-34"
   | "gal-zep-01"
   | "gal-zep-02"
   | "gal-zep-03"
@@ -108,6 +117,15 @@ export type GalleryItemTitleKey =
   | "gal-08";
 
 export const GALLERY_TITLE_IDS = new Set<string>([
+  "gal-zep-26",
+  "gal-zep-27",
+  "gal-zep-28",
+  "gal-zep-29",
+  "gal-zep-30",
+  "gal-zep-31",
+  "gal-zep-32",
+  "gal-zep-33",
+  "gal-zep-34",
   "gal-zep-01",
   "gal-zep-02",
   "gal-zep-03",
@@ -189,7 +207,16 @@ export type ZepAssetKey =
   | "img-108"
   | "img-109"
   | "img-111"
-  | "img-112";
+  | "img-112"
+  | "img-063"
+  | "img-059"
+  | "img-074"
+  | "img-033"
+  | "img-035"
+  | "img-025"
+  | "img-036"
+  | "img-085"
+  | "img-093";
 
 export const GALLERY_ASSET_BY_ID: Record<string, ZepAssetKey> = {
   "gal-zep-01": "img-084",
@@ -216,6 +243,15 @@ export const GALLERY_ASSET_BY_ID: Record<string, ZepAssetKey> = {
   "gal-zep-22": "img-020",
   "gal-zep-23": "img-021",
   "gal-zep-25": "img-086",
+  "gal-zep-26": "img-063",
+  "gal-zep-27": "img-059",
+  "gal-zep-28": "img-074",
+  "gal-zep-29": "img-033",
+  "gal-zep-30": "img-035",
+  "gal-zep-31": "img-025",
+  "gal-zep-32": "img-036",
+  "gal-zep-33": "img-085",
+  "gal-zep-34": "img-093",
 };
 
 export const ASSET_KEY_BY_SRC: Record<string, ZepAssetKey> = {
@@ -236,14 +272,26 @@ export const ASSET_KEY_BY_SRC: Record<string, ZepAssetKey> = {
   "/images/zep/gallery/foundation-basalt-rubble-soling-1280.webp": "img-072",
   "/images/zep/projects/project-07/project-07-concept-render-elevation-1280.webp": "img-073",
   "/images/zep/gallery/sustainable-clay-pot-filler-slab-grid-960.webp": "img-080",
+  "/images/zep/gallery/sustainable-clay-pot-filler-slab-clean-960.webp": "img-080",
   "/images/zep/projects/project-04/project-04-basalt-stone-shell-1280.webp": "img-083",
   "/images/zep/projects/project-03/project-03-balcony-bedroom-interior-1200.webp": "img-084",
   "/images/zep/gallery/architectural-concept-grey-bungalow-render-1280.webp": "img-086",
   "/images/zep/services/turnkey/turnkey-floating-staircase-interior-1200.webp": "img-103",
   "/images/zep/hero/zep-mobile-hero-stone-porch-dusk-768.webp": "img-108",
+  "/images/zep/hero/zep-mobile-hero-stone-porch-clean-768.webp": "img-108",
   "/images/zep/projects/project-04/project-04-claypot-coffer-wall-960.webp": "img-109",
+  "/images/zep/projects/project-04/project-04-claypot-coffer-wall-clean-787.webp": "img-109",
   "/images/zep/projects/project-04/project-04-claypot-coffer-ceiling-1280.webp": "img-111",
   "/images/zep/projects/project-04/project-04-claypot-conduit-slab-1200.webp": "img-112",
+  "/images/zep/gallery/site/site-column-rebar-grid-panorama-1280.webp": "img-063",
+  "/images/zep/gallery/site/site-footing-rebar-grid-wide-1280.webp": "img-059",
+  "/images/zep/gallery/site/site-rcc-columns-plinth-formwork-1280.webp": "img-074",
+  "/images/zep/gallery/site/site-brickwork-rcc-column-junction-1280.webp": "img-033",
+  "/images/zep/gallery/site/site-brick-boundary-wall-1280.webp": "img-035",
+  "/images/zep/gallery/site/site-basalt-stone-tree-planter-1280.webp": "img-025",
+  "/images/zep/gallery/completed/project-07-dusk-elevation-vertical-960.webp": "img-036",
+  "/images/zep/gallery/interiors/project-03-staircase-landing-window-1200.webp": "img-085",
+  "/images/zep/gallery/interiors/project-03-finished-room-doorway-1280.webp": "img-093",
 };
 
 export const STRENGTH_KEY_BY_ID: Record<

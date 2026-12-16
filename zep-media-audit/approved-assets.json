@@ -2,7 +2,10 @@
   "approval_version": "1.0",
   "approved_by": "user",
   "approved_at": "2026-11-29T04:28:13+05:30",
-  "formats": ["webp", "avif"],
+  "formats": [
+    "webp",
+    "avif"
+  ],
   "crop_mode": "strict_uncropped",
   "naming_mode": "audit_project_ids",
   "assets": [
@@ -244,6 +247,87 @@
       "category": "construction-progress",
       "project_group": "project-04",
       "output_directory": "public/images/zep/projects/project-04/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-063",
+      "public_name": "site-column-rebar-grid-panorama",
+      "category": "construction-progress",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/gallery/site/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-059",
+      "public_name": "site-footing-rebar-grid-wide",
+      "category": "construction-progress",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/gallery/site/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-074",
+      "public_name": "site-rcc-columns-plinth-formwork",
+      "category": "construction-progress",
+      "project_group": "project-10",
+      "output_directory": "public/images/zep/gallery/site/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-033",
+      "public_name": "site-brickwork-rcc-column-junction",
+      "category": "construction-progress",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/gallery/site/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-035",
+      "public_name": "site-brick-boundary-wall",
+      "category": "construction-progress",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/gallery/site/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-025",
+      "public_name": "site-basalt-stone-tree-planter",
+      "category": "construction-progress",
+      "project_group": "project-04",
+      "output_directory": "public/images/zep/gallery/site/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-036",
+      "public_name": "project-07-dusk-elevation-vertical",
+      "category": "completed-projects",
+      "project_group": "project-07",
+      "output_directory": "public/images/zep/gallery/completed/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-085",
+      "public_name": "project-03-staircase-landing-window",
+      "category": "interiors",
+      "project_group": "project-03",
+      "output_directory": "public/images/zep/gallery/interiors/",
+      "target_max_kb": 150,
+      "is_render": false
+    },
+    {
+      "asset_id": "img-093",
+      "public_name": "project-03-finished-room-doorway",
+      "category": "interiors",
+      "project_group": "project-03",
+      "output_directory": "public/images/zep/gallery/interiors/",
       "target_max_kb": 150,
       "is_render": false
     }

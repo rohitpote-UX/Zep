@@ -2,7 +2,18 @@
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
-import { ArrowUpRight, X } from "lucide-react";
+import {
+  ArrowUpRight,
+  BookOpen,
+  Building2,
+  Film,
+  Hammer,
+  Home,
+  Images,
+  Info,
+  PhoneCall,
+  X,
+} from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
 import { zepContact } from "@/data/zep";
 import { ZEP_MEDIA_BY_ID } from "@/data/zep-media";
@@ -18,6 +29,7 @@ import {
   buildSafeMailtoHref,
   buildSafeTelHref,
   cn,
+  isPlaceholderValue,
   isRouteActive,
 } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
@@ -60,8 +72,8 @@ interface RouteMediaPreview {
 
 const PREVIEW_MEDIA_BY_KEY: Record<NavKey, RouteMediaPreview> = {
   home: {
-    src: "/images/hero/zep-hero-desktop.jpg",
-    alt: "Architectural residence crafted in warm limestone and structural concrete",
+    src: ZEP_MEDIA_BY_ID["img-037"].src,
+    alt: ZEP_MEDIA_BY_ID["img-037"].alt,
   },
   about: {
     src: ZEP_MEDIA_BY_ID["img-014"].src,
@@ -92,6 +104,17 @@ const PREVIEW_MEDIA_BY_KEY: Record<NavKey, RouteMediaPreview> = {
     alt: ZEP_MEDIA_BY_ID["img-019"].alt,
   },
 };
+
+const NAV_ICON_BY_KEY = {
+  home: Home,
+  about: Info,
+  projects: Building2,
+  services: Hammer,
+  gallery: Images,
+  videos: Film,
+  blog: BookOpen,
+  contact: PhoneCall,
+} as const;
 
 const SHUTTER_PILLAR_COUNT = 5;
 
@@ -335,10 +358,12 @@ export function MobileMenu({ isOpen, onClose, company }: MobileMenuProps) {
   }
 
   const companyName = company?.name ?? tCommon("brandName");
-  const city = company?.location.city ?? zepContact.city;
+  const rawCity = company?.location.city || zepContact.city;
+  const city = isPlaceholderValue(rawCity) ? tCommon("region") : rawCity;
   const country = company?.location.country ?? zepContact.country;
-  const mailtoHref = buildSafeMailtoHref(company?.contact.email);
-  const emailDisplay = company?.contact.email ?? zepContact.email;
+  const rawEmail = company?.contact.email || zepContact.email;
+  const emailDisplay = isPlaceholderValue(rawEmail) ? "" : rawEmail;
+  const mailtoHref = emailDisplay ? buildSafeMailtoHref(emailDisplay) : null;
   const phoneEntries =
     company?.contact.phones && company.contact.phones.length > 0
       ? company.contact.phones
@@ -492,6 +517,7 @@ export function MobileMenu({ isOpen, onClose, company }: MobileMenuProps) {
               <ul className="flex flex-col divide-y divide-[rgba(244,241,234,0.09)] border-y border-[rgba(244,241,234,0.09)]">
                 {PRIMARY_NAV_ITEMS.map((item, index) => {
                   const navKey = NAV_KEY_BY_HREF[item.href] ?? "home";
+                  const NavIcon = NAV_ICON_BY_KEY[navKey];
                   const active = isRouteActive(pathname, item.href);
                   const isFocusedOrHovered = hoveredHref === item.href;
                   const isDimmed = hoveredHref !== null && !isFocusedOrHovered;
@@ -513,26 +539,45 @@ export function MobileMenu({ isOpen, onClose, company }: MobileMenuProps) {
                           isDimmed ? "opacity-50" : "opacity-100"
                         )}
                       >
-                        <span className="flex items-baseline gap-4 sm:gap-6">
+                        <span className="flex items-center gap-3.5 sm:gap-5">
                           <span
                             className={cn(
                               "font-body text-xs font-medium tracking-[0.16em] tabular-nums transition-colors duration-[var(--duration-fast)]",
                               active || isFocusedOrHovered
-                                ? "text-[#D5A15F]"
-                                : "text-[#9B9D96] group-hover:text-[#D5A15F]"
+                                ? "text-[var(--color-marigold)]"
+                                : "text-[#9B9D96] group-hover:text-[var(--color-marigold)]"
                             )}
                           >
                             {numLabel}
                           </span>
-                          <span
+                          <NavIcon
+                            aria-hidden="true"
                             className={cn(
-                              "font-display text-3xl tracking-[-0.02em] transition-transform duration-[var(--duration-fast)] ease-[var(--ease-out)] sm:text-4xl lg:text-[clamp(2rem,3.3vw,3.15rem)] lg:leading-[1.06] group-hover:translate-x-1.5",
+                              "h-4.5 w-4.5 shrink-0 transition-colors duration-[var(--duration-fast)]",
                               active
-                                ? "text-[#D5A15F]"
-                                : "text-[#F4F1EA] group-hover:text-[#F4F1EA]"
+                                ? "text-[var(--color-marigold)]"
+                                : "text-[#B9B1A3] group-hover:text-[var(--color-marigold)]"
                             )}
-                          >
-                            {label}
+                            strokeWidth={1.65}
+                          />
+                          <span className="relative">
+                            <span
+                              className={cn(
+                                "font-display inline-block text-3xl tracking-[-0.02em] transition-transform duration-[var(--duration-fast)] ease-[var(--ease-out)] sm:text-4xl lg:text-[clamp(2rem,3.3vw,3.15rem)] lg:leading-[1.06] group-hover:translate-x-1.5",
+                                active
+                                  ? "text-[var(--color-marigold)]"
+                                  : "text-[#F4F1EA] group-hover:text-[#F4F1EA]"
+                              )}
+                            >
+                              {label}
+                            </span>
+                            {active ? (
+                              <span
+                                aria-hidden="true"
+                                style={{ background: "var(--gradient-warm)" }}
+                                className="mt-1 block h-[2px] w-full"
+                              />
+                            ) : null}
                           </span>
                         </span>
 

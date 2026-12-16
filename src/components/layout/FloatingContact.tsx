@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { MessageCircle, Phone } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
@@ -13,8 +14,9 @@ export interface FloatingContactProps {
 }
 
 /**
- * Mobile floating contact actions driven strictly from centralized / live CompanyConfig.
- * Respects safe-area insets and preserves the exact two-button layout.
+ * Floating WhatsApp / Call actions driven from centralized / live CompanyConfig.
+ * Always visible on phones; on tablet/desktop they fade in once the hero
+ * (which has its own call buttons) has scrolled away. Respects safe-area insets.
  */
 export function FloatingContact({ company }: FloatingContactProps) {
   const pathname = usePathname();
@@ -22,6 +24,14 @@ export function FloatingContact({ company }: FloatingContactProps) {
   const tCommon = useTranslations("common");
   const tContact = useTranslations("contact");
   const tNav = useTranslations("navigation");
+  const [pastHero, setPastHero] = useState<boolean>(false);
+
+  useEffect(() => {
+    const update = () => setPastHero(window.scrollY > window.innerHeight * 0.75);
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    return () => window.removeEventListener("scroll", update);
+  }, []);
 
   if (pathname === SITE_ROUTES.contact) {
     return null;
@@ -41,7 +51,11 @@ export function FloatingContact({ company }: FloatingContactProps) {
   return (
     <aside
       aria-label={tAcc("quickMobileContact")}
-      className="fixed right-[max(1rem,env(safe-area-inset-right))] bottom-[max(1rem,env(safe-area-inset-bottom))] z-[var(--z-floating)] flex items-center gap-2.5 md:hidden"
+      className={`fixed right-[max(1rem,env(safe-area-inset-right))] bottom-[max(1rem,env(safe-area-inset-bottom))] z-[var(--z-floating)] flex items-center gap-2.5 md:right-6 md:bottom-6 md:flex-col md:items-end md:transition-[opacity,transform,visibility] md:duration-500 ${
+        pastHero
+          ? "md:visible md:translate-y-0 md:opacity-100"
+          : "md:invisible md:translate-y-4 md:opacity-0"
+      }`}
     >
       {whatsappHref ? (
         <a
@@ -52,17 +66,19 @@ export function FloatingContact({ company }: FloatingContactProps) {
             brandName,
             phone: resolvedWhatsappDisplay,
           })}
-          className="inline-flex h-12 w-12 items-center justify-center border border-[#997C59]/60 bg-[#20211F]/95 text-[#F4F1EA] shadow-lg backdrop-blur-sm transition-colors active:bg-[#997C59] active:text-[#20211F]"
+          className="inline-flex min-h-12 min-w-12 items-center gap-2 rounded-full border border-[#1EA851] bg-[var(--color-whatsapp)] px-4 text-xs font-bold uppercase tracking-[0.1em] text-[#20211F] shadow-xl transition-transform hover:-translate-y-0.5 active:scale-95"
         >
-          <MessageCircle className="h-5 w-5" strokeWidth={1.6} />
+          <MessageCircle className="h-4.5 w-4.5 shrink-0" strokeWidth={2} />
+          <span>{tCommon("whatsapp")}</span>
         </a>
       ) : (
         <Link
           href={SITE_ROUTES.contact}
           aria-label={tAcc("openContactPage")}
-          className="inline-flex h-12 w-12 items-center justify-center border border-[#997C59]/60 bg-[#20211F]/95 text-[#F4F1EA] shadow-lg backdrop-blur-sm transition-colors active:bg-[#997C59] active:text-[#20211F]"
+          className="inline-flex min-h-12 min-w-12 items-center gap-2 rounded-full border border-[#1EA851] bg-[var(--color-whatsapp)] px-4 text-xs font-bold uppercase tracking-[0.1em] text-[#20211F] shadow-xl transition-transform hover:-translate-y-0.5 active:scale-95"
         >
-          <MessageCircle className="h-5 w-5" strokeWidth={1.6} />
+          <MessageCircle className="h-4.5 w-4.5 shrink-0" strokeWidth={2} />
+          <span>{tCommon("whatsapp")}</span>
         </Link>
       )}
 
@@ -73,18 +89,18 @@ export function FloatingContact({ company }: FloatingContactProps) {
             brandName,
             phone: resolvedPhoneDisplay,
           })}
-          className="inline-flex h-12 items-center gap-2 border border-[#997C59] bg-[#F4F1EA] px-4 text-xs font-semibold uppercase tracking-[0.14em] text-[#20211F] shadow-lg transition-colors active:bg-[#C4A57B]"
+          className="inline-flex min-h-12 min-w-12 items-center gap-2 rounded-full border border-[#7D351A] bg-[var(--color-terracotta-ink)] px-4 text-xs font-bold uppercase tracking-[0.1em] text-[#F4F1EA] shadow-xl transition-transform hover:-translate-y-0.5 active:scale-95"
         >
-          <Phone className="h-4 w-4" strokeWidth={1.7} />
+          <Phone className="h-4.5 w-4.5 shrink-0" strokeWidth={2} />
           <span>{tCommon("call")}</span>
         </a>
       ) : (
         <Link
           href={SITE_ROUTES.contact}
           aria-label={tAcc("contactBrand", { brandName })}
-          className="inline-flex h-12 items-center gap-2 border border-[#997C59] bg-[#F4F1EA] px-4 text-xs font-semibold uppercase tracking-[0.14em] text-[#20211F] shadow-lg transition-colors active:bg-[#C4A57B]"
+          className="inline-flex min-h-12 min-w-12 items-center gap-2 rounded-full border border-[#7D351A] bg-[var(--color-terracotta-ink)] px-4 text-xs font-bold uppercase tracking-[0.1em] text-[#F4F1EA] shadow-xl transition-transform hover:-translate-y-0.5 active:scale-95"
         >
-          <Phone className="h-4 w-4" strokeWidth={1.7} />
+          <Phone className="h-4.5 w-4.5 shrink-0" strokeWidth={2} />
           <span>{tNav("contact")}</span>
         </Link>
       )}

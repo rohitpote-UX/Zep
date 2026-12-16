@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
+import { ZEP_MEDIA_BY_ID } from "@/data/zep-media";
 import {
   getLiveBlogPosts,
   getLiveCompanySnapshot,
@@ -51,10 +52,11 @@ export default async function BlogPage({
   setRequestLocale(rawLocale);
   const routePrefix = rawLocale === "mr" ? "/mr" : "";
 
-  const [blogRes, companySnap, tNav, tBlog] = await Promise.all([
+  const [blogRes, companySnap, tNav, tMedia, tBlog] = await Promise.all([
     getLiveBlogPosts(),
     getLiveCompanySnapshot(),
     getTranslations("navigation"),
+    getTranslations("media"),
     getTranslations("blog"),
   ]);
 
@@ -78,9 +80,13 @@ export default async function BlogPage({
         title={tBlog("page.title")}
         description={tBlog("page.description")}
         breadcrumbLabel={tNav("blog")}
+        backgroundImageSrc={ZEP_MEDIA_BY_ID["img-080"].src}
+        backgroundImageAlt={tMedia("altByAssetId.img-080")}
+        backgroundBlurDataURL={ZEP_MEDIA_BY_ID["img-080"].blurDataURL}
+        backgroundObjectPosition="50% 45%"
       />
 
-      <section className="pb-[var(--section-space)]">
+      <section className="section-space">
         <Container>
           <BlogDirectory
             articles={blogRes.data}

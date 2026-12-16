@@ -11,6 +11,7 @@ import {
   type ZepProjectKey,
   type ZepServiceKey,
 } from "@/i18n/mappings";
+import { ZEP_MEDIA_BY_ID } from "@/data/zep-media";
 import {
   getLiveProjects,
   getLiveServices,
@@ -127,9 +128,12 @@ export default async function ServicesPage({
         title={tServices("section.title")}
         description={tServices("section.description")}
         breadcrumbLabel={tNav("services")}
+        backgroundImageSrc={ZEP_MEDIA_BY_ID["img-029"].src}
+        backgroundImageAlt={tMedia("altByAssetId.img-029")}
+        backgroundBlurDataURL={ZEP_MEDIA_BY_ID["img-029"].blurDataURL}
       />
 
-      <section className="pb-[var(--section-space)]">
+      <section className="section-space">
         <Container>
           {servicesRes.source === "unavailable" ? (
             <ApiStatusNotice contextLabel={tServices("section.pageNoticeContext")} />

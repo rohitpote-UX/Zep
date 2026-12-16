@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
+import { ZEP_MEDIA_BY_ID } from "@/data/zep-media";
 import { SITE_ROUTES } from "@/lib/constants";
 import { buildBreadcrumbSchema } from "@/lib/seo/structured-data";
 import { buildPageMetadata } from "@/lib/utils";
@@ -47,8 +48,9 @@ export default async function VideosPage({
     : routing.defaultLocale;
   setRequestLocale(locale);
 
-  const [tVideos, tNav] = await Promise.all([
+  const [tVideos, tMedia, tNav] = await Promise.all([
     getTranslations({ locale, namespace: "videos" }),
+    getTranslations({ locale, namespace: "media" }),
     getTranslations({ locale, namespace: "navigation" }),
   ]);
 
@@ -66,6 +68,10 @@ export default async function VideosPage({
         title={tVideos("banner.title")}
         description={tVideos("banner.description")}
         breadcrumbLabel={tNav("videos")}
+        backgroundImageSrc={ZEP_MEDIA_BY_ID["img-034"].src}
+        backgroundImageAlt={tMedia("altByAssetId.img-034")}
+        backgroundBlurDataURL={ZEP_MEDIA_BY_ID["img-034"].blurDataURL}
+        backgroundObjectPosition="50% 35%"
       />
 
       <VideoShowcaseSection />

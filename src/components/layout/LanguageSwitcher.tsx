@@ -10,6 +10,7 @@ const KNOWN_APP_PREFIXES = [
   "/projects",
   "/services",
   "/gallery",
+  "/videos",
   "/blog",
   "/contact",
   "/careers",
@@ -91,7 +92,7 @@ export function LanguageSwitcher({ className }: LanguageSwitcherProps) {
       role="group"
       aria-label={tAcc("languageSwitcher")}
       className={cn(
-        "inline-flex shrink-0 items-center gap-1.5 text-xs font-medium tracking-[0.12em]",
+        "inline-flex shrink-0 items-center gap-1 rounded-full border border-[var(--color-line)] bg-[var(--color-paper-translucent)] p-1 text-xs font-semibold tracking-[0.08em] shadow-sm backdrop-blur-sm",
         className
       )}
     >
@@ -102,10 +103,10 @@ export function LanguageSwitcher({ className }: LanguageSwitcherProps) {
         aria-label={tAcc("switchToEnglish")}
         data-cursor="button"
         className={cn(
-          "min-h-9 px-1 py-1 uppercase transition-colors duration-[var(--duration-fast)]",
+          "min-h-8 rounded-full px-2.5 py-1 uppercase transition-colors duration-[var(--duration-fast)]",
           activeLocale === "en"
-            ? "font-semibold text-[var(--color-ink)] underline decoration-[var(--color-accent)] underline-offset-4"
-            : "text-[var(--color-muted-ink)] hover:text-[var(--color-ink)]"
+            ? "bg-[var(--color-terracotta-ink)] text-[#F4F1EA]"
+            : "text-[var(--color-ink)] hover:text-[var(--color-terracotta-ink)]"
         )}
       >
         EN
@@ -120,10 +121,10 @@ export function LanguageSwitcher({ className }: LanguageSwitcherProps) {
         aria-label={tAcc("switchToMarathi")}
         data-cursor="button"
         className={cn(
-          "min-h-9 px-1 py-1 transition-colors duration-[var(--duration-fast)]",
+          "min-h-8 rounded-full px-2.5 py-1 transition-colors duration-[var(--duration-fast)]",
           activeLocale === "mr"
-            ? "font-semibold text-[var(--color-ink)] underline decoration-[var(--color-accent)] underline-offset-4"
-            : "text-[var(--color-muted-ink)] hover:text-[var(--color-ink)]"
+            ? "bg-[var(--color-terracotta-ink)] text-[#F4F1EA]"
+            : "text-[var(--color-ink)] hover:text-[var(--color-terracotta-ink)]"
         )}
       >
         मराठी

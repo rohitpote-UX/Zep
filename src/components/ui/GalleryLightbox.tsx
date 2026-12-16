@@ -219,6 +219,7 @@ export function GalleryLightbox({
                   controls
                   playsInline
                   poster={currentItem.src}
+                  preload="metadata"
                   className="max-h-[68dvh] w-full object-contain"
                 >
                   <source src={currentItem.videoSrc} type="video/mp4" />

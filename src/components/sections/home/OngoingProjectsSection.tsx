@@ -1,6 +1,7 @@
 import { ArrowUpRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { ZEP_MEDIA_BY_ID } from "@/data/zep-media";
 import {
   ASSET_KEY_BY_SRC,
   ZEP_PROJECT_IDS,
@@ -34,8 +35,8 @@ export function OngoingProjectsSection({ projects }: OngoingProjectsSectionProps
 
   return (
     <section
-      data-theme="dark"
-      className="section-space bg-[#20211F] text-[#F4F1EA]"
+      data-theme="dusk"
+      className="section-space bg-[var(--color-dusk)] text-[#F4F1EA]"
     >
       <Container>
         <SectionHeading
@@ -89,7 +90,7 @@ export function OngoingProjectsSection({ projects }: OngoingProjectsSectionProps
                       blurDataURL={project.coverImage.blurDataURL}
                       fallbackSrc={
                         project.coverImage.fallbackSrc ??
-                        "/images/ongoing/zep-atrium-headquarters.jpg"
+                        ZEP_MEDIA_BY_ID["img-065"].fallbackSrc
                       }
                       sizes="(max-width: 1023px) 100vw, 48vw"
                     />
@@ -98,23 +99,25 @@ export function OngoingProjectsSection({ projects }: OngoingProjectsSectionProps
 
                 <div className="flex flex-col gap-6 lg:col-span-6">
                   <div className="flex flex-wrap items-center gap-3">
-                    <Badge variant="accent">{tProjects("status.ongoing")}</Badge>
-                    <span className="text-eyebrow text-[#B9B1A3]">
-                      {project.location}
-                    </span>
+                    <Badge tone="marigold">{tProjects("status.ongoing")}</Badge>
+                    {project.location ? (
+                      <span className="text-eyebrow text-[#D5DBF0]">
+                        {project.location}
+                      </span>
+                    ) : null}
                   </div>
 
                   <h3 className="text-h2 text-[#F4F1EA]">
                     <Link
                       href={`${SITE_ROUTES.projects}/${project.slug}`}
                       data-cursor="link"
-                      className="transition-colors hover:text-[#C7A982]"
+                      className="transition-colors hover:text-[var(--color-marigold)]"
                     >
                       {resolvedTitle}
                     </Link>
                   </h3>
 
-                  <p className="text-sm leading-relaxed text-[#B9B1A3]">
+                  <p className="text-sm leading-relaxed text-[#D5DBF0]">
                     {resolvedSummary}
                   </p>
 
@@ -122,7 +125,7 @@ export function OngoingProjectsSection({ projects }: OngoingProjectsSectionProps
 
                   <dl className="grid grid-cols-1 gap-4 sm:grid-cols-3">
                     <div>
-                      <dt className="text-xs uppercase tracking-[0.14em] text-[#9B9D96]">
+                      <dt className="text-xs uppercase tracking-[0.14em] text-[#B5BDD6]">
                         {tProjects("labels.currentStage")}
                       </dt>
                       <dd className="mt-1.5 text-sm font-medium text-[#F4F1EA]">
@@ -132,19 +135,30 @@ export function OngoingProjectsSection({ projects }: OngoingProjectsSectionProps
 
                     {project.verifiedProgress &&
                     typeof project.progressPercent === "number" ? (
-                      <div>
-                        <dt className="text-xs uppercase tracking-[0.14em] text-[#9B9D96]">
-                          {tProjects("labels.verifiedProgress")}
-                        </dt>
-                        <dd className="mt-1.5 font-mono text-sm font-semibold text-[#C7A982]">
-                          {project.progressPercent}%
-                        </dd>
+                      <div className="sm:col-span-2">
+                        <div className="flex items-center justify-between">
+                          <dt className="text-xs uppercase tracking-[0.14em] text-[#B5BDD6]">
+                            {tProjects("labels.verifiedProgress")}
+                          </dt>
+                          <dd className="font-mono text-sm font-semibold text-[var(--color-marigold)]">
+                            {project.progressPercent}%
+                          </dd>
+                        </div>
+                        <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-[#F4F1EA]/15">
+                          <div
+                            style={{
+                              width: `${Math.min(100, Math.max(4, project.progressPercent))}%`,
+                              background: "var(--gradient-warm)",
+                            }}
+                            className="h-full rounded-full"
+                          />
+                        </div>
                       </div>
                     ) : null}
 
                     {project.lastUpdateDate ? (
                       <div>
-                        <dt className="text-xs uppercase tracking-[0.14em] text-[#9B9D96]">
+                        <dt className="text-xs uppercase tracking-[0.14em] text-[#B5BDD6]">
                           {tProjects("labels.lastUpdate")}
                         </dt>
                         <dd className="mt-1.5 text-sm text-[#F4F1EA]">
@@ -154,13 +168,18 @@ export function OngoingProjectsSection({ projects }: OngoingProjectsSectionProps
                     ) : null}
                   </dl>
 
+                  <div
+                    aria-hidden="true"
+                    style={{ background: "var(--gradient-warm)" }}
+                    className="h-[2px] w-24 opacity-85"
+                  />
+
                   <div>
                     <Button
                       href={`${SITE_ROUTES.projects}/${project.slug}`}
-                      variant="secondary"
+                      variant="accent"
                       size="md"
                       icon={<ArrowUpRight className="h-4 w-4" strokeWidth={1.5} />}
-                      className="bg-[#F4F1EA] text-[#20211F] hover:border-[#997C59] hover:bg-[#997C59]"
                     >
                       {tProjects("actions.viewProject")}
                     </Button>

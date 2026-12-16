@@ -126,7 +126,7 @@ export function ImageReveal({
               }
             }}
             style={{ objectPosition }}
-            className="object-cover transition-transform duration-700 ease-[var(--ease-out)] group-hover:scale-[1.03]"
+            className="object-cover transition-transform duration-700 ease-[var(--ease-out)] group-hover:scale-[1.04]"
           />
         </div>
       </div>

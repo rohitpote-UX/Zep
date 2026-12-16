@@ -2,7 +2,13 @@ import { Link } from "@/i18n/navigation";
 import type { AnchorHTMLAttributes, ButtonHTMLAttributes, ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
-export type ButtonVariant = "primary" | "secondary" | "outline" | "text";
+export type ButtonVariant =
+  | "primary"
+  | "secondary"
+  | "accent"
+  | "whatsapp"
+  | "outline"
+  | "text";
 export type ButtonSize = "sm" | "md" | "lg";
 
 interface ButtonBaseProps {
@@ -30,10 +36,14 @@ const VARIANT_CLASSES: Record<ButtonVariant, string> = {
     "bg-[var(--color-ink)] text-[var(--color-paper)] border border-[var(--color-ink)] hover:bg-[var(--color-accent)] hover:border-[var(--color-accent)] hover:text-[#20211F]",
   secondary:
     "bg-[var(--color-surface)] text-[var(--color-ink)] border border-[var(--color-line)] hover:border-[var(--color-ink)]",
+  accent:
+    "bg-[var(--color-terracotta-ink)] text-[#F4F1EA] border border-[var(--color-terracotta-ink)] hover:bg-[#7D351A] hover:border-[#7D351A] hover:text-[#F4F1EA]",
+  whatsapp:
+    "bg-[var(--color-whatsapp)] text-[#20211F] border border-[var(--color-whatsapp)] font-semibold hover:bg-[#20BD5A] hover:border-[#20BD5A] hover:text-[#20211F]",
   outline:
     "bg-transparent text-[var(--color-ink)] border border-[var(--color-ink)]/35 hover:bg-[var(--color-ink)] hover:text-[var(--color-paper)] hover:border-[var(--color-ink)]",
   text:
-    "bg-transparent text-[var(--color-ink)] border-b border-[var(--color-ink)]/40 hover:border-[var(--color-accent)] hover:text-[var(--color-accent-ink)] px-0 rounded-none",
+    "bg-transparent text-[var(--color-ink)] border-b border-[var(--color-ink)]/40 hover:border-[var(--color-terracotta)] hover:text-[var(--color-terracotta-ink)] px-0 rounded-none",
 };
 
 const SIZE_CLASSES: Record<ButtonSize, string> = {

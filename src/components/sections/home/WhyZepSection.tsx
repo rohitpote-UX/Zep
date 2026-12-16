@@ -1,3 +1,4 @@
+import { CheckCircle2 } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { STRENGTH_KEY_BY_ID } from "@/i18n/mappings";
 import type { ZepLocale } from "@/data/zep";
@@ -29,7 +30,7 @@ export function WhyZepSection({
   }
 
   return (
-    <section className="section-space">
+    <section className="section-space border-y border-[var(--color-terracotta)]/15 bg-[var(--color-terracotta-tint)] text-[#20211F]">
       <Container>
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-start lg:gap-16">
           <div className="lg:sticky lg:top-28 lg:col-span-5">
@@ -39,7 +40,8 @@ export function WhyZepSection({
               description={tStrengths("section.description")}
             />
 
-            <div className="mt-10">
+            {/* Photo hidden on phones to keep the page short; the same team appears in the intro */}
+            <div className="mt-10 hidden border border-[var(--color-terracotta)]/25 bg-[var(--color-paper)] p-2.5 shadow-sm sm:block">
               <ImageReveal
                 src={imageSrc}
                 alt={imageAlt}
@@ -53,7 +55,7 @@ export function WhyZepSection({
             </div>
           </div>
 
-          <div className="divide-y divide-[var(--color-line)] border-y border-[var(--color-line)] lg:col-span-7">
+          <div className="divide-y divide-[var(--color-terracotta)]/20 border-y border-[var(--color-terracotta)]/25 lg:col-span-7">
             {strengths.map((strength, idx) => {
               const key = STRENGTH_KEY_BY_ID[strength.id];
               const resolvedTitle = key
@@ -68,17 +70,26 @@ export function WhyZepSection({
                   key={strength.id}
                   delay={idx * 0.06}
                   y={20}
-                  className="py-8 sm:py-10"
+                  className="py-8 sm:py-9"
                 >
-                  <div className="grid grid-cols-1 gap-4 sm:grid-cols-12 sm:items-baseline">
-                    <span className="font-mono text-xs font-semibold tracking-[0.18em] text-[var(--color-accent-ink)] sm:col-span-2">
-                      {strength.code}
-                    </span>
-                    <div className="sm:col-span-10">
-                      <h3 className="text-h3 text-[var(--color-ink)]">
+                  <div className="flex items-start gap-4 sm:gap-5">
+                    <div className="flex shrink-0 flex-col items-center gap-2 pt-1">
+                      <span
+                        aria-hidden="true"
+                        className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[var(--color-basalt-green)] text-[#F4F1EA]"
+                      >
+                        <CheckCircle2 className="h-5 w-5" strokeWidth={1.8} />
+                      </span>
+                      <span className="font-mono text-xs font-semibold tracking-[0.14em] text-[var(--color-terracotta-ink)]">
+                        {strength.code}
+                      </span>
+                    </div>
+
+                    <div>
+                      <h3 className="text-h3 text-[#20211F]">
                         {resolvedTitle}
                       </h3>
-                      <p className="mt-3 text-[var(--color-muted-ink)]">
+                      <p className="mt-2.5 text-[#464842]">
                         {resolvedDescription}
                       </p>
                     </div>

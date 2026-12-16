@@ -95,7 +95,9 @@ export function buildPageMetadata(options: {
   image?: string | null;
   robots?: string;
 }): Metadata {
-  const ogImage = options.image || "/images/hero/zep-hero-desktop.jpg";
+  const ogImage =
+    options.image ||
+    "/images/zep/services/residential/residential-contemporary-dusk-exterior-1280.webp";
   const hasBrandSuffix = options.title.includes("ZEP Construction");
   const fullTitle = hasBrandSuffix
     ? options.title

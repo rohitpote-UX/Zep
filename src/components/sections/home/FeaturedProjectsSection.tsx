@@ -1,6 +1,7 @@
 import { ArrowUpRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { ZEP_MEDIA_BY_ID } from "@/data/zep-media";
 import {
   ASSET_KEY_BY_SRC,
   PROJECT_CATEGORY_KEY_MAP,
@@ -15,6 +16,7 @@ import { cn } from "@/lib/utils";
 import {
   ApiStatusNotice,
   Badge,
+  BeforeAfterSlider,
   Button,
   Container,
   ImageReveal,
@@ -37,7 +39,7 @@ export function FeaturedProjectsSection({
   const tMedia = useTranslations("media");
 
   return (
-    <section className="section-space bg-[var(--color-surface)]/55">
+    <section className="section-space bg-[var(--color-sage-tint)]">
       <Container>
         <SectionHeading
           eyebrow={tSection("eyebrow")}
@@ -81,15 +83,25 @@ export function FeaturedProjectsSection({
                 const resolvedStatus = statusKey
                   ? tProjects(`status.${statusKey}`)
                   : project.status;
+                const statusTone =
+                  statusKey === "completed"
+                    ? "green"
+                    : statusKey === "ongoing"
+                      ? "marigold"
+                      : "dusk";
                 const assetKey = ASSET_KEY_BY_SRC[project.image.src];
                 const resolvedAlt = assetKey
                   ? tMedia(`altByAssetId.${assetKey}`)
                   : project.image.alt;
 
+                const showDesignVsBuilt = project.id === "zep-proj-01";
+                const conceptRender = ZEP_MEDIA_BY_ID["img-073"];
+                const builtPhoto = ZEP_MEDIA_BY_ID["img-037"];
+
                 return (
                   <article
                     key={project.id}
-                    className="group grid grid-cols-12 items-center gap-10 border-t border-[var(--color-line)] pt-12"
+                    className="group relative grid grid-cols-12 items-center gap-10 border-t border-[var(--color-line)] pt-12 pb-2"
                   >
                     <div
                       className={cn(
@@ -97,25 +109,39 @@ export function FeaturedProjectsSection({
                         isReversed && "order-2"
                       )}
                     >
-                      <Link
-                        href={`${SITE_ROUTES.projects}/${project.slug}`}
-                        data-cursor="view"
-                        className="block"
-                      >
-                        <ImageReveal
-                          src={project.image.src}
-                          alt={resolvedAlt}
-                          aspectRatio={aspectRatio}
-                          revealDirection={isReversed ? "right" : "left"}
-                          interactiveCursor
-                          blurDataURL={project.image.blurDataURL}
-                          fallbackSrc={
-                            project.image.fallbackSrc ??
-                            "/images/completed/zep-limestone-courtyard.jpg"
-                          }
-                          sizes="(max-width: 1023px) 60vw, 55vw"
+                      {showDesignVsBuilt ? (
+                        <BeforeAfterSlider
+                          beforeSrc={conceptRender.src}
+                          beforeAlt={tMedia("altByAssetId.img-073")}
+                          beforeLabel={tProjects("designVsBuilt.beforeLabel")}
+                          beforeBlurDataURL={conceptRender.blurDataURL}
+                          afterSrc={builtPhoto.src}
+                          afterAlt={tMedia("altByAssetId.img-037")}
+                          afterLabel={tProjects("designVsBuilt.afterLabel")}
+                          afterBlurDataURL={builtPhoto.blurDataURL}
+                          caption={tProjects("designVsBuilt.caption")}
                         />
-                      </Link>
+                      ) : (
+                        <Link
+                          href={`${SITE_ROUTES.projects}/${project.slug}`}
+                          data-cursor="view"
+                          className="block"
+                        >
+                          <ImageReveal
+                            src={project.image.src}
+                            alt={resolvedAlt}
+                            aspectRatio={aspectRatio}
+                            revealDirection={isReversed ? "right" : "left"}
+                            interactiveCursor
+                            blurDataURL={project.image.blurDataURL}
+                            fallbackSrc={
+                              project.image.fallbackSrc ??
+                              ZEP_MEDIA_BY_ID["img-037"].fallbackSrc
+                            }
+                            sizes="(max-width: 1023px) 60vw, 55vw"
+                          />
+                        </Link>
+                      )}
                     </div>
 
                     <div
@@ -125,17 +151,17 @@ export function FeaturedProjectsSection({
                       )}
                     >
                       <div className="flex flex-wrap items-center gap-3">
-                        <span className="text-eyebrow text-[var(--color-accent-ink)]">
+                        <span className="text-eyebrow text-[var(--color-terracotta-ink)]">
                           {resolvedCategory}
                         </span>
-                        <Badge variant="outline">{resolvedStatus}</Badge>
+                        <Badge tone={statusTone}>{resolvedStatus}</Badge>
                       </div>
 
                       <h3 className="text-h2 mt-4 text-[var(--color-ink)]">
                         <Link
                           href={`${SITE_ROUTES.projects}/${project.slug}`}
                           data-cursor="link"
-                          className="transition-colors hover:text-[var(--color-accent-ink)]"
+                          className="transition-colors hover:text-[var(--color-terracotta-ink)]"
                         >
                           {resolvedTitle}
                         </Link>
@@ -145,15 +171,18 @@ export function FeaturedProjectsSection({
                         {resolvedSummary}
                       </p>
 
+                      {project.location || project.year ? (
                       <dl className="mt-7 grid grid-cols-2 gap-4 border-y border-[var(--color-line)] py-4 text-xs uppercase tracking-[0.12em]">
-                        <div>
-                          <dt className="text-[var(--color-muted-ink)]">
-                            {tProjects("labels.location")}
-                          </dt>
-                          <dd className="mt-1 font-semibold text-[var(--color-ink)]">
-                            {project.location}
-                          </dd>
-                        </div>
+                        {project.location ? (
+                          <div>
+                            <dt className="text-[var(--color-muted-ink)]">
+                              {tProjects("labels.location")}
+                            </dt>
+                            <dd className="mt-1 font-semibold text-[var(--color-ink)]">
+                              {project.location}
+                            </dd>
+                          </div>
+                        ) : null}
                         {project.year ? (
                           <div>
                             <dt className="text-[var(--color-muted-ink)]">
@@ -165,6 +194,7 @@ export function FeaturedProjectsSection({
                           </div>
                         ) : null}
                       </dl>
+                      ) : null}
 
                       <div className="mt-7">
                         <Button
@@ -184,8 +214,23 @@ export function FeaturedProjectsSection({
 
             {/* Mobile Vertical Project Cards */}
             <div className="mt-10 grid grid-cols-1 gap-10 md:hidden">
-              {projects.map((project) => (
-                <ProjectCard key={project.id} project={project} />
+              {projects.map((project, index) => (
+                <div key={project.id} className="space-y-4">
+                  {index === 0 ? (
+                    <BeforeAfterSlider
+                      beforeSrc={ZEP_MEDIA_BY_ID["img-073"].src}
+                      beforeAlt={tMedia("altByAssetId.img-073")}
+                      beforeLabel={tProjects("designVsBuilt.beforeLabel")}
+                      beforeBlurDataURL={ZEP_MEDIA_BY_ID["img-073"].blurDataURL}
+                      afterSrc={ZEP_MEDIA_BY_ID["img-037"].src}
+                      afterAlt={tMedia("altByAssetId.img-037")}
+                      afterLabel={tProjects("designVsBuilt.afterLabel")}
+                      afterBlurDataURL={ZEP_MEDIA_BY_ID["img-037"].blurDataURL}
+                      caption={tProjects("designVsBuilt.caption")}
+                    />
+                  ) : null}
+                  <ProjectCard project={project} />
+                </div>
               ))}
             </div>
           </>
@@ -194,7 +239,7 @@ export function FeaturedProjectsSection({
         <div className="mt-14 flex justify-start sm:justify-end">
           <Button
             href={SITE_ROUTES.projects}
-            variant="primary"
+            variant="accent"
             size="lg"
             icon={<ArrowUpRight className="h-4 w-4" strokeWidth={1.5} />}
           >

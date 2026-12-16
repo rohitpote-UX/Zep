@@ -47,7 +47,7 @@ export function SectionHeading({
       <div className={cn(isSplit && "lg:col-span-7")}>
         {eyebrow ? (
           <RevealText y={14}>
-            <p className="text-eyebrow mb-4 text-[var(--color-accent-ink)]">
+            <p className="text-eyebrow mb-4 text-[var(--color-terracotta-ink)]">
               {eyebrow}
             </p>
           </RevealText>

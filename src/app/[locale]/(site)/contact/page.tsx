@@ -6,6 +6,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ArrowUpRight, MapPin } from "lucide-react";
 import { routing } from "@/i18n/routing";
 import { zepContact } from "@/data/zep";
+import { ZEP_MEDIA_BY_ID } from "@/data/zep-media";
 import {
   getLiveCompanySnapshot,
   getLiveServices,
@@ -62,11 +63,12 @@ export default async function ContactPage({
   setRequestLocale(rawLocale);
   const routePrefix = rawLocale === "mr" ? "/mr" : "";
 
-  const [companySnap, servicesRes, tNav, tContact, tCommon, tAcc] =
+  const [companySnap, servicesRes, tNav, tMedia, tContact, tCommon, tAcc] =
     await Promise.all([
       getLiveCompanySnapshot(),
       getLiveServices(),
       getTranslations("navigation"),
+      getTranslations("media"),
       getTranslations("contact"),
       getTranslations("common"),
       getTranslations("accessibility"),
@@ -78,10 +80,16 @@ export default async function ContactPage({
     company?.contact.phones && company.contact.phones.length > 0
       ? company.contact.phones
       : zepContact.phones;
-  const emailDisplay = company?.contact.email || zepContact.email;
-  const mailtoHref = buildSafeMailtoHref(emailDisplay);
-  const addressLine1 = company?.location.addressLine1 || zepContact.address;
-  const city = company?.location.city || zepContact.city;
+  const publicOrEmpty = (value: string | undefined) =>
+    value && !isPlaceholderValue(value) ? value : "";
+  const emailDisplay = publicOrEmpty(company?.contact.email || zepContact.email);
+  const mailtoHref = emailDisplay ? buildSafeMailtoHref(emailDisplay) : null;
+  const addressLine1 = publicOrEmpty(
+    company?.location.addressLine1 || zepContact.address
+  );
+  const city =
+    publicOrEmpty(company?.location.city || zepContact.city) ||
+    tCommon("region");
   const country = company?.location.country || zepContact.country;
   const hasMapEmbed = Boolean(
     company?.location.mapEmbedUrl &&
@@ -120,9 +128,13 @@ export default async function ContactPage({
         title={tContact("page.title")}
         description={tContact("page.description", { brandName })}
         breadcrumbLabel={tNav("contact")}
+        backgroundImageSrc={ZEP_MEDIA_BY_ID["img-108"].src}
+        backgroundImageAlt={tMedia("altByAssetId.img-108")}
+        backgroundBlurDataURL={ZEP_MEDIA_BY_ID["img-108"].blurDataURL}
+        backgroundObjectPosition="50% 42%"
       />
 
-      <section id="inquiry" className="pb-[var(--section-space)]">
+      <section id="inquiry" className="section-space">
         <Container>
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
             <div className="space-y-6 lg:col-span-4">

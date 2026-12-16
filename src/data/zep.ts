@@ -1,4 +1,3 @@
-import { ASSET_MANIFEST } from "@/data/asset-manifest";
 import { ZEP_MEDIA_SLOTS } from "@/data/zep-media";
 import type { MediaAsset } from "@/lib/api/types";
 
@@ -163,7 +162,7 @@ export const zepServices: readonly ZepServiceRecord[] = [
     // [SAMPLE] Replace with company-approved FAQ answer.
     faqAnswerMr:
       "होय, ZEP Construction मार्फत व्यावसायिक बांधकाम सेवा दिल्या जातात. तुमच्या प्रोजेक्टची रूपरेषा सांगण्यासाठी फोन किंवा WhatsApp द्वारे संपर्क साधा.",
-    image: ASSET_MANIFEST.atriumHeadquarters,
+    image: ZEP_MEDIA_SLOTS.serviceCommercial,
     sortOrder: 2,
     isSampleDescription: true,
   },
@@ -249,7 +248,7 @@ export const zepServices: readonly ZepServiceRecord[] = [
     // [SAMPLE] Replace with company-approved FAQ answer.
     faqAnswerMr:
       "होय, घराची उपयुक्तता, रचना आणि देखावा सुधारण्यासाठी आम्ही घराच्या नूतनीकरणाची कामे करतो.",
-    image: ASSET_MANIFEST.interiorLimestone,
+    image: ZEP_MEDIA_SLOTS.serviceRenovation,
     sortOrder: 4,
     isSampleDescription: true,
   },

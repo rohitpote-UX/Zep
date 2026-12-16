@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { ArrowLeft, ArrowRight, Expand, X } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { ZEP_MEDIA_BY_ID } from "@/data/zep-media";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 import {
   ensureGsapRegistered,
@@ -27,7 +28,7 @@ const CURATED_FRAMES: readonly CuratedFrame[] = [
   {
     id: "a1",
     number: "01",
-    src: "/images/gallery/archive-01.jpg",
+    src: ZEP_MEDIA_BY_ID["img-037"].src,
     spanClass: "md:col-span-7",
     aspectClass: "aspect-[16/10]",
     parallaxDir: -1,
@@ -36,7 +37,7 @@ const CURATED_FRAMES: readonly CuratedFrame[] = [
   {
     id: "a2",
     number: "02",
-    src: "/images/gallery/archive-02.jpg",
+    src: ZEP_MEDIA_BY_ID["img-108"].src,
     spanClass: "md:col-span-5 md:mt-14",
     aspectClass: "aspect-[4/3]",
     parallaxDir: 1,
@@ -45,16 +46,16 @@ const CURATED_FRAMES: readonly CuratedFrame[] = [
   {
     id: "a3",
     number: "03",
-    src: "/images/gallery/archive-03.jpg",
+    src: ZEP_MEDIA_BY_ID["img-103"].src,
     spanClass: "md:col-span-5",
     aspectClass: "aspect-[4/3]",
     parallaxDir: -1,
-    objectPosition: "50% 45%",
+    objectPosition: "50% 50%",
   },
   {
     id: "a4",
     number: "04",
-    src: "/images/gallery/archive-04.jpg",
+    src: ZEP_MEDIA_BY_ID["img-014"].src,
     spanClass: "md:col-span-7 md:mt-10",
     aspectClass: "aspect-[4/3] sm:aspect-[16/10]",
     parallaxDir: 1,
@@ -63,7 +64,7 @@ const CURATED_FRAMES: readonly CuratedFrame[] = [
   {
     id: "a5",
     number: "05",
-    src: "/images/gallery/archive-05.jpg",
+    src: ZEP_MEDIA_BY_ID["img-080"].src,
     spanClass: "md:col-span-7",
     aspectClass: "aspect-[16/10]",
     parallaxDir: -1,
@@ -72,7 +73,7 @@ const CURATED_FRAMES: readonly CuratedFrame[] = [
   {
     id: "a6",
     number: "06",
-    src: "/images/gallery/archive-06.jpg",
+    src: ZEP_MEDIA_BY_ID["img-019"].src,
     spanClass: "md:col-span-5 md:mt-12",
     aspectClass: "aspect-[4/3]",
     parallaxDir: 1,

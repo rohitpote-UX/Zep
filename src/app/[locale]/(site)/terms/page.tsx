@@ -8,7 +8,7 @@ import { zepContact } from "@/data/zep";
 import { getLiveCompanySnapshot } from "@/lib/api/content-service";
 import { SITE_ROUTES } from "@/lib/constants";
 import { buildBreadcrumbSchema } from "@/lib/seo/structured-data";
-import { buildPageMetadata } from "@/lib/utils";
+import { buildPageMetadata, isPlaceholderValue } from "@/lib/utils";
 import { PageBanner } from "@/components/sections/PageBanner";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Badge, Container } from "@/components/ui";
@@ -57,10 +57,13 @@ export default async function TermsPage({
   ]);
 
   const brandName = company?.name ?? tCommon("brandName");
-  const city = company?.location.city ?? zepContact.city;
+  const rawCity = company?.location.city || zepContact.city;
+  const city = isPlaceholderValue(rawCity) ? tCommon("region") : rawCity;
   const country = company?.location.country ?? zepContact.country;
-  const registrationNumber =
-    company?.registrationNumber ?? "[ZEP_REGISTRATION_NO]";
+  const rawRegistration = company?.registrationNumber ?? "";
+  const registrationNumber = isPlaceholderValue(rawRegistration)
+    ? tLegal("registrationOnRequest")
+    : rawRegistration;
   const { terms } = SITE_CONTENT.legal;
 
   const sections = [

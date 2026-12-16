@@ -17,6 +17,18 @@ export interface HeaderProps {
   readonly company?: CompanyConfig | null;
 }
 
+const DARK_TOP_ROUTES = new Set<string>([
+  SITE_ROUTES.home,
+  SITE_ROUTES.about,
+  SITE_ROUTES.projects,
+  SITE_ROUTES.services,
+  SITE_ROUTES.gallery,
+  SITE_ROUTES.videos,
+  SITE_ROUTES.blog,
+  SITE_ROUTES.contact,
+  SITE_ROUTES.careers,
+]);
+
 export function Header({ company }: HeaderProps) {
   const pathname = usePathname();
   const tNav = useTranslations("navigation");
@@ -44,11 +56,13 @@ export function Header({ company }: HeaderProps) {
     !hasKeyboardFocus &&
     !isMobileMenuOpen;
 
+  const isDarkHeroTop = !isScrolled && DARK_TOP_ROUTES.has(pathname);
   const brandName = company?.name ?? tCommon("brandName");
 
   return (
     <>
       <header
+        data-theme={isDarkHeroTop ? "dark" : undefined}
         onFocusCapture={() => setHasKeyboardFocus(true)}
         onBlurCapture={(event) => {
           if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
@@ -59,7 +73,9 @@ export function Header({ company }: HeaderProps) {
           "fixed top-0 right-0 left-0 z-[var(--z-header)] transition-all duration-[var(--duration-normal)] ease-[var(--ease-out)]",
           isScrolled
             ? "border-b border-[var(--color-line)] bg-[var(--color-paper-translucent)] backdrop-blur-md"
-            : "border-b border-transparent bg-transparent",
+            : isDarkHeroTop
+              ? "border-b border-transparent bg-gradient-to-b from-[#20211F]/65 to-transparent"
+              : "border-b border-transparent bg-transparent",
           shouldHideHeader ? "-translate-y-full" : "translate-y-0"
         )}
       >
@@ -109,7 +125,7 @@ export function Header({ company }: HeaderProps) {
             <div className="hidden lg:block">
               <Button
                 href={SITE_ROUTES.contact}
-                variant="outline"
+                variant="accent"
                 size="sm"
                 icon={<ArrowUpRight className="h-3.5 w-3.5" strokeWidth={1.5} />}
               >
@@ -124,7 +140,7 @@ export function Header({ company }: HeaderProps) {
               aria-controls="zep-mobile-menu"
               aria-label={tAcc("openMenu")}
               data-cursor="button"
-              className="group inline-flex h-11 w-11 items-center justify-center border border-[var(--color-ink)]/35 bg-transparent text-[var(--color-ink)] transition-colors duration-[var(--duration-fast)] ease-[var(--ease-out)] hover:border-[var(--color-ink)] hover:bg-[var(--color-ink)] hover:text-[var(--color-paper)] lg:h-10 lg:w-10"
+              className="group inline-flex h-11 w-11 items-center justify-center border border-[var(--color-ink)]/40 bg-transparent text-[var(--color-ink)] transition-colors duration-[var(--duration-fast)] ease-[var(--ease-out)] hover:border-[var(--color-terracotta-ink)] hover:bg-[var(--color-terracotta-ink)] hover:text-[#F4F1EA] lg:h-10 lg:w-10"
             >
               <svg
                 width="18"

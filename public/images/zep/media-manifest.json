@@ -551,21 +551,21 @@
       "is_architectural_render": false,
       "formats": {
         "webp": {
-          "480": "/images/zep/gallery/sustainable-clay-pot-filler-slab-grid-480.webp",
-          "768": "/images/zep/gallery/sustainable-clay-pot-filler-slab-grid-768.webp",
-          "960": "/images/zep/gallery/sustainable-clay-pot-filler-slab-grid-960.webp"
+          "480": "/images/zep/gallery/sustainable-clay-pot-filler-slab-clean-480.webp",
+          "768": "/images/zep/gallery/sustainable-clay-pot-filler-slab-clean-768.webp",
+          "960": "/images/zep/gallery/sustainable-clay-pot-filler-slab-clean-960.webp"
         },
         "avif": {
-          "480": "/images/zep/gallery/sustainable-clay-pot-filler-slab-grid-480.avif",
-          "768": "/images/zep/gallery/sustainable-clay-pot-filler-slab-grid-768.avif",
-          "960": "/images/zep/gallery/sustainable-clay-pot-filler-slab-grid-960.avif"
+          "480": "/images/zep/gallery/sustainable-clay-pot-filler-slab-clean-480.avif",
+          "768": "/images/zep/gallery/sustainable-clay-pot-filler-slab-clean-768.avif",
+          "960": "/images/zep/gallery/sustainable-clay-pot-filler-slab-clean-960.avif"
         }
       },
       "dimensions": {
         "width": 960,
-        "height": 1280
+        "height": 1165
       },
-      "blur_placeholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoMABAAAsBMJYwCdAD1aEpW5uAA/rQBof6HWTfFBpZb5vu8iI1H2cDg7G4Zd5pg53P1FzWVR1kBlFFGEeoAAA==",
+      "blur_placeholder": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoMAA8AAwBSJYwCdADQ5QgGAAD+s7D623S79X4BeEJvvyfViGQD3LKBU8pzg19Pj+30qkm7WWuAAA==",
       "alt_text": {
         "en": "Geometric arrangement of hollow terracotta clay pots placed within structural steel slab reinforcement for passive thermal cooling",
         "mr": "नैसर्गिक उष्णता रोधनासाठी स्लॅबच्या लोखंडी जाळीत रचलेल्या मातीच्या मडक्यांची भूमितीय मांडणी"
@@ -715,21 +715,21 @@
       "is_architectural_render": false,
       "formats": {
         "webp": {
-          "480": "/images/zep/hero/zep-mobile-hero-stone-porch-dusk-480.webp",
-          "768": "/images/zep/hero/zep-mobile-hero-stone-porch-dusk-768.webp",
-          "1200": "/images/zep/hero/zep-mobile-hero-stone-porch-dusk-1200.webp"
+          "480": "/images/zep/hero/zep-mobile-hero-stone-porch-clean-480.webp",
+          "768": "/images/zep/hero/zep-mobile-hero-stone-porch-clean-768.webp",
+          "936": "/images/zep/hero/zep-mobile-hero-stone-porch-clean-936.webp"
         },
         "avif": {
-          "480": "/images/zep/hero/zep-mobile-hero-stone-porch-dusk-480.avif",
-          "768": "/images/zep/hero/zep-mobile-hero-stone-porch-dusk-768.avif",
-          "1200": "/images/zep/hero/zep-mobile-hero-stone-porch-dusk-1200.avif"
+          "480": "/images/zep/hero/zep-mobile-hero-stone-porch-clean-480.avif",
+          "768": "/images/zep/hero/zep-mobile-hero-stone-porch-clean-768.avif",
+          "936": "/images/zep/hero/zep-mobile-hero-stone-porch-clean-936.avif"
         }
       },
       "dimensions": {
-        "width": 1200,
-        "height": 1600
+        "width": 936,
+        "height": 1424
       },
-      "blur_placeholder": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoMABAAAsBMJQBOgBtnwVn6FgAA/trXllWjwtb/6/esAnB07jY3dTljLeO5xKLhBsUaSmBSnIyAnoaTpeRT+jr+h9iubtsNGMVLbZD4gxl6QAAA",
+      "blur_placeholder": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADQAwCdASoMABIAPt1apkyopSOiMAgBEBuJQBOgBAx0gMeUpr+4JAAA/s4AvUHNBFsPOWteuDiqVHzCTJFhsO+TkOGtXFOr288ekYwUl5b21N1ptxuvX7KmXC7Eo5TY9ilxzg/ZfE71kLiQXJxZIAAA",
       "alt_text": {
         "en": "Nighttime architectural lighting across dressed natural stone wall and exposed coffered porch ceiling",
         "mr": "रात्रीच्या आकर्षक प्रकाशात ताशीव दगडी भिंत आणि मातीच्या मडक्यांच्या कॉफर छताचा व्हरांडा"
@@ -747,21 +747,19 @@
       "is_architectural_render": false,
       "formats": {
         "webp": {
-          "480": "/images/zep/projects/project-04/project-04-claypot-coffer-wall-480.webp",
-          "768": "/images/zep/projects/project-04/project-04-claypot-coffer-wall-768.webp",
-          "960": "/images/zep/projects/project-04/project-04-claypot-coffer-wall-960.webp"
+          "480": "/images/zep/projects/project-04/project-04-claypot-coffer-wall-clean-480.webp",
+          "787": "/images/zep/projects/project-04/project-04-claypot-coffer-wall-clean-787.webp"
         },
         "avif": {
-          "480": "/images/zep/projects/project-04/project-04-claypot-coffer-wall-480.avif",
-          "768": "/images/zep/projects/project-04/project-04-claypot-coffer-wall-768.avif",
-          "960": "/images/zep/projects/project-04/project-04-claypot-coffer-wall-960.avif"
+          "480": "/images/zep/projects/project-04/project-04-claypot-coffer-wall-clean-480.avif",
+          "787": "/images/zep/projects/project-04/project-04-claypot-coffer-wall-clean-787.avif"
         }
       },
       "dimensions": {
-        "width": 960,
-        "height": 1280
+        "width": 787,
+        "height": 1088
       },
-      "blur_placeholder": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoMABAAAsBMJYgC7AEfk8OoDvNiAAD+14hwRrN2bbn9KvJCRmRxw0J/slBWZPhJVAFWYXXZKj1YaB1uFEA1N0MxrXWOX5TDdTAAAA==",
+      "blur_placeholder": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABwAwCdASoMABEAPt1cp0yopSOiMAgBEBuJQAALUMttMQRfkgAA/rN2hOwIjzPleg+X5GeavQC27qd34cFhbl0rLEI5c/vQvRj1Ye0F/OREbWKx3sKibUU4msmQgAAA",
       "alt_text": {
         "en": "Exposed terracotta clay-pot coffered slab ceiling with textured earthy wall finish",
         "mr": "मातीच्या भांड्यांच्या कॉफर डिझाइनचे छत आणि टेक्सचर केलेली भिंत"

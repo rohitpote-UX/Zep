@@ -17,13 +17,14 @@ import { BackToTop } from "./BackToTop";
 
 const NAV_KEY_BY_HREF: Record<
   string,
-  "home" | "about" | "projects" | "services" | "gallery" | "blog" | "contact"
+  "home" | "about" | "projects" | "services" | "gallery" | "videos" | "blog" | "contact"
 > = {
   [SITE_ROUTES.home]: "home",
   [SITE_ROUTES.about]: "about",
   [SITE_ROUTES.projects]: "projects",
   [SITE_ROUTES.services]: "services",
   [SITE_ROUTES.gallery]: "gallery",
+  [SITE_ROUTES.videos]: "videos",
   [SITE_ROUTES.blog]: "blog",
   [SITE_ROUTES.contact]: "contact",
 };
@@ -70,19 +71,29 @@ export function Footer({ company }: FooterProps) {
           ]
         : zepContact.phones;
 
-  const mailtoHref = buildSafeMailtoHref(company?.contact.email ?? zepContact.email);
-  const emailDisplay = company?.contact.email || zepContact.email;
+  const rawEmail = company?.contact.email || zepContact.email;
+  const emailDisplay = isPlaceholderValue(rawEmail) ? "" : rawEmail;
+  const mailtoHref = emailDisplay ? buildSafeMailtoHref(emailDisplay) : null;
+  const socialLinks = (company?.socials ?? []).filter(
+    (social) => !isPlaceholderValue(social.href)
+  );
+  const officeCity = company?.location.city || "";
 
   return (
     <footer
       data-theme="dark"
-      className="bg-[#20211F] pt-[var(--section-space)] pb-24 text-[#F4F1EA] md:pb-12"
+      className="relative bg-[#20211F] pt-[var(--section-space)] pb-24 text-[#F4F1EA] md:pb-36"
     >
+      <div
+        aria-hidden="true"
+        style={{ background: "var(--gradient-warm)" }}
+        className="absolute inset-x-0 top-0 h-1"
+      />
       <Container>
         {/* Closing Editorial CTA */}
         <div className="grid grid-cols-1 gap-8 pb-16 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
-            <p className="text-eyebrow mb-4 text-[#C7A982]">
+            <p className="text-eyebrow mb-4 text-[var(--color-marigold)]">
               {tFooter("ctaEyebrow")}
             </p>
             <h2 className="text-h1 text-[#F4F1EA]">
@@ -96,10 +107,9 @@ export function Footer({ company }: FooterProps) {
             </p>
             <Button
               href={SITE_ROUTES.contact}
-              variant="secondary"
+              variant="accent"
               size="lg"
               icon={<ArrowUpRight className="h-4 w-4" strokeWidth={1.5} />}
-              className="bg-[#F4F1EA] text-[#20211F] hover:border-[#997C59] hover:bg-[#997C59]"
             >
               {tFooter("ctaButton")}
             </Button>
@@ -156,14 +166,12 @@ export function Footer({ company }: FooterProps) {
                 {company.location.addressLine2 ? (
                   <p>{company.location.addressLine2}</p>
                 ) : null}
-                {company.location.city || company.location.country ? (
-                  <p>
-                    {[company.location.city, company.location.country]
-                      .filter(Boolean)
-                      .join(", ")}{" "}
-                    {company.location.postalCode}
-                  </p>
-                ) : null}
+                <p className={company.location.addressLine1 ? undefined : "mt-2"}>
+                  {[officeCity || tCommon("region"), company.location.country]
+                    .filter(Boolean)
+                    .join(", ")}
+                  {company.location.postalCode ? ` ${company.location.postalCode}` : ""}
+                </p>
               </address>
             ) : null}
           </div>
@@ -187,7 +195,7 @@ export function Footer({ company }: FooterProps) {
                           <a
                             key={`tel-${entry.display}`}
                             href={entryTelHref}
-                            className="text-[#F4F1EA] transition-colors hover:text-[#997C59]"
+                            className="text-[#F4F1EA] transition-colors hover:text-[var(--color-marigold)]"
                             data-cursor="link"
                           >
                             {entry.display}
@@ -243,7 +251,7 @@ export function Footer({ company }: FooterProps) {
                             href={entryWaHref}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="text-[#F4F1EA] transition-colors hover:text-[#997C59]"
+                            className="text-[#F4F1EA] transition-colors hover:text-[var(--color-marigold)]"
                             data-cursor="link"
                           >
                             {entry.display}
@@ -291,36 +299,29 @@ export function Footer({ company }: FooterProps) {
 
           {/* Socials & Back to Top */}
           <div className="flex flex-col justify-between gap-8 lg:col-span-2 lg:items-end">
+            {socialLinks.length > 0 ? (
             <div className="flex flex-col gap-4 lg:items-end">
               <h3 className="text-eyebrow text-[#C7A982]">
                 {tFooter("channelsHeading")}
               </h3>
               <ul className="flex flex-col gap-2.5 text-sm lg:items-end">
-                {(company?.socials ?? []).map((social) => {
-                  const isPlaceholder = isPlaceholderValue(social.href);
-                  return (
+                {socialLinks.map((social) => (
                     <li key={social.label}>
-                      {isPlaceholder ? (
-                        <span title={social.href} className="text-[#B9B1A3]">
-                          {social.label}
-                        </span>
-                      ) : (
                         <a
                           href={social.href}
                           target="_blank"
                           rel="noopener noreferrer"
                           data-cursor="link"
-                          className="inline-flex items-center gap-1.5 text-[#B9B1A3] transition-colors hover:text-[#F4F1EA]"
+                          className="inline-flex items-center gap-1.5 text-[#B9B1A3] transition-colors hover:text-[var(--color-marigold)]"
                         >
                           <span>{social.label}</span>
                           <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={1.5} />
                         </a>
-                      )}
                     </li>
-                  );
-                })}
+                ))}
               </ul>
             </div>
+            ) : null}
 
             <BackToTop />
           </div>

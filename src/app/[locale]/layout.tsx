@@ -11,13 +11,16 @@ import {
   buildWebSiteSchema,
 } from "@/lib/seo/structured-data";
 import { CustomCursor } from "@/components/layout/CustomCursor";
+import { BilingualPrompt } from "@/components/layout/BilingualPrompt";
 import { FloatingContact } from "@/components/layout/FloatingContact";
+import { ScrollProgress } from "@/components/layout/ScrollProgress";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { PageTransition } from "@/components/layout/PageTransition";
 import { Preloader } from "@/components/layout/Preloader";
 import { SmoothScrollProvider } from "@/components/motion/SmoothScrollProvider";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { PRELOADER_MAX_DURATION_MS, PRELOADER_SESSION_KEY } from "@/lib/constants";
 import "../globals.css";
 
 const instrumentSerif = Instrument_Serif({
@@ -88,7 +91,9 @@ export async function generateMetadata({
       description,
       images: [
         {
-          url: raw?.seo?.image || "/images/hero/zep-hero-desktop.jpg",
+          url:
+            raw?.seo?.image ||
+            "/images/zep/services/residential/residential-contemporary-dusk-exterior-1280.webp",
           alt: brandName,
         },
       ],
@@ -107,7 +112,8 @@ export const viewport: Viewport = {
   themeColor: "#F4F1EA",
 };
 
-const PRELOADER_BOOT_SCRIPT = `(function(){try{if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.documentElement.dataset.zepPreloader='active';window.setTimeout(function(){delete document.documentElement.dataset.zepPreloader;},4200);}catch(e){}})();`;
+// Veil only for the first home-page visit of a session (matches Preloader.tsx).
+const PRELOADER_BOOT_SCRIPT = `(function(){try{if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var p=window.location.pathname.replace(/\\/+$/,'');if(p!==''&&p!=='/mr')return;if(window.sessionStorage.getItem('${PRELOADER_SESSION_KEY}')==='1')return;document.documentElement.dataset.zepPreloader='active';window.setTimeout(function(){delete document.documentElement.dataset.zepPreloader;},${PRELOADER_MAX_DURATION_MS});}catch(e){}})();`;
 
 export default async function LocaleLayout({
   children,
@@ -153,11 +159,13 @@ export default async function LocaleLayout({
           <SmoothScrollProvider>
             <Preloader />
             <CustomCursor />
+            <ScrollProgress />
             <Header company={company} />
             <main id="main-content" tabIndex={-1} className="min-h-dvh outline-none">
               <PageTransition>{children}</PageTransition>
             </main>
             <Footer company={company} />
+            <BilingualPrompt />
             <FloatingContact company={company} />
           </SmoothScrollProvider>
         </NextIntlClientProvider>

@@ -1,0 +1,84 @@
+============================================================
+ZEP CONSTRUCTION — WEBSITE LAUNCH CHECKLIST (CLIENT DETAILS)
+============================================================
+
+Hi Team,
+
+The website design, pages, images, videos, and PDF viewers are ready.
+To make sure no section is left empty or with placeholder text before
+final launch, please share the following details:
+
+------------------------------------------------------------
+1. OFFICE & CONTACT DETAILS (Footer & Contact Page)
+------------------------------------------------------------
+- Full Office Address (Shop/Building, Road, Area, City, Pin Code):
+- Google Maps Location Link (for the Contact page map):
+- Official Business Email ID (to receive inquiry form emails):
+- Confirm Phone & WhatsApp Numbers (currently: 7057897434 / 9763799777):
+- Office Working Hours (e.g., Mon - Sat, 9:30 AM to 6:30 PM):
+- Social Media Links (Instagram / Facebook / YouTube / LinkedIn, if any):
+
+------------------------------------------------------------
+2. FOUNDER & TEAM DETAILS (About Page)
+------------------------------------------------------------
+- Founder's Full Name:
+- Founder's Title (e.g., Founder & Managing Director):
+- Founder's Quote / Message (optional - we have a draft ready):
+- Other Team Members to feature (if any):
+  * Name, Role/Designation, Photo, and 1-2 line intro
+
+------------------------------------------------------------
+3. COMPANY NUMBERS & RATINGS (Home Page)
+------------------------------------------------------------
+Please confirm these exact numbers:
+- Years of Experience (currently shown as 8+):
+- Total Projects Completed (currently shown as 15+):
+- Satisfied Clients Count:
+- Client Rating (currently shown as 4.5 / 5):
+  * Where is this rating from (e.g., Google Reviews) and how many reviews?
+
+------------------------------------------------------------
+4. PROJECT DETAILS (Projects Page)
+------------------------------------------------------------
+Right now, Projects 01 to 04 have missing Location, Year, and Area.
+Please share for each project:
+- Project 01 (Completed): Name, City/Location, Year, Area (sq. ft.)
+- Project 02 (Completed): Name, City/Location, Year, Area (sq. ft.)
+- Project 03 (Completed): Name, City/Location, Year, Area (sq. ft.)
+- Project 04 (Ongoing - Mr. Pawar): Project Name, City/Location, Expected Year, Area (sq. ft.)
+- Design PDFs (Model Rev 2, Mr. Omkar Saheb, Mr. Saurabh Sir):
+  * Confirm if these exact names are okay to display publicly.
+
+------------------------------------------------------------
+5. FILMS & REVIEWS (/videos Page)
+------------------------------------------------------------
+We added all 9 videos to the new "Films & Reviews" page.
+Please confirm:
+- Which videos are Customer Reviews (and the customer/project name if you want it shown)?
+- Which videos are Site Work / Project Walkthroughs (and their location/project name)?
+
+------------------------------------------------------------
+6. WRITTEN CLIENT TESTIMONIALS (Home Page)
+------------------------------------------------------------
+- Please share 2 to 4 short client reviews (with Client Name, City/Project,
+  and permission to publish them on the website).
+
+------------------------------------------------------------
+7. REGISTRATIONS, CERTIFICATES & CAREERS (About & Careers Pages)
+------------------------------------------------------------
+- Any official registration / license / ISO / award details you want displayed
+  (e.g., GST / Builder Association / Engineering license):
+- Any current job openings for the Careers page (Role, Experience, Location),
+  or should we keep general hiring open?
+
+------------------------------------------------------------
+8. DOMAIN & LAUNCH (For Going Live)
+------------------------------------------------------------
+- Your preferred website domain name (e.g., zepconstruction.in / .com)
+- Domain registrar access (GoDaddy / Hostinger / Namecheap) when ready
+  to connect to Vercel.
+
+============================================================
+Note: You can simply reply point-by-point on WhatsApp or fill
+this file and send it back. Thank you!
+============================================================

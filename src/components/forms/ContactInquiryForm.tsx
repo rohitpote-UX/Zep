@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { useForm, type FieldErrors, type Resolver } from "react-hook-form";
-import { AlertCircle, ArrowUpRight, CheckCircle2, Loader2 } from "lucide-react";
+import { AlertCircle, ArrowUpRight, CheckCircle2, Loader2, MessageCircle, Phone } from "lucide-react";
 import { usePathname } from "@/i18n/navigation";
 import { ZEP_SERVICE_SLUGS, type ZepServiceKey } from "@/i18n/mappings";
 import { zepContact, zepServices } from "@/data/zep";
@@ -14,7 +14,12 @@ import {
   createContactInquirySchema,
   type ContactInquiryInput,
 } from "@/lib/validation/contact";
-import { cn, isPlaceholderValue } from "@/lib/utils";
+import {
+  buildSafeTelHref,
+  buildSafeWhatsAppHref,
+  cn,
+  isPlaceholderValue,
+} from "@/lib/utils";
 import { Button, Card } from "@/components/ui";
 
 interface SubmissionFeedback {
@@ -262,10 +267,41 @@ export function ContactInquiryForm({
   }
 
   const fieldInputClass =
-    "w-full border-b border-[var(--color-line)] bg-transparent py-3 text-base text-[var(--color-ink)] placeholder:text-[var(--color-muted-ink)]/70 transition-colors focus:border-[var(--color-ink)] focus:outline-none disabled:opacity-50";
+    "w-full border-b border-[var(--color-line)] bg-transparent py-3 text-base text-[var(--color-ink)] placeholder:text-[var(--color-muted-ink)]/70 transition-colors focus:border-[var(--color-terracotta)] focus:outline-none disabled:opacity-50";
+
+  const quickPhone = zepContact.phones[0];
+  const quickTelHref = buildSafeTelHref(quickPhone.tel) ?? `tel:${quickPhone.tel}`;
+  const quickWhatsappHref =
+    buildSafeWhatsAppHref(quickPhone.whatsappDigits) ?? quickPhone.whatsapp;
 
   return (
-    <Card variant="elevated" padding="lg">
+    <Card variant="elevated" padding="lg" className="space-y-7">
+      <div className="flex flex-col justify-between gap-4 border border-[var(--color-marigold)]/45 bg-[var(--color-marigold-tint)] p-4 text-[#20211F] sm:flex-row sm:items-center">
+        <div>
+          <p className="text-sm font-semibold">{tContactForm("quickBarTitle")}</p>
+          <p className="text-xs text-[#464842]">{tContactForm("quickBarSubtitle")}</p>
+        </div>
+        <div className="flex shrink-0 flex-wrap gap-2.5">
+          <Button
+            href={quickWhatsappHref}
+            external
+            variant="whatsapp"
+            size="sm"
+            icon={<MessageCircle className="h-4 w-4" strokeWidth={1.8} />}
+          >
+            {tContactForm("quickWhatsapp")}
+          </Button>
+          <Button
+            href={quickTelHref}
+            variant="accent"
+            size="sm"
+            icon={<Phone className="h-4 w-4" strokeWidth={1.8} />}
+          >
+            {tContactForm("quickCall", { phone: quickPhone.display })}
+          </Button>
+        </div>
+      </div>
+
       <form onSubmit={handleSubmit(onSubmit)} noValidate className="space-y-7">
         {/* Anti-spam honeypot field hidden from legitimate users */}
         <div aria-hidden="true" className="hidden">
@@ -503,7 +539,7 @@ export function ContactInquiryForm({
           )}
           <Button
             type="submit"
-            variant="primary"
+            variant="accent"
             size="lg"
             disabled={isSubmitting}
             icon={

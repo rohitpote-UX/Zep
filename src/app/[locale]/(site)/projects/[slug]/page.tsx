@@ -241,7 +241,7 @@ export default async function ProjectDetailPage({
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-8">
               <p className="text-eyebrow mb-4 text-[var(--color-accent-ink)]">
-                {project.location}
+                {project.location || tProjects("card.defaultLocation")}
               </p>
               <h1 className="text-h1 text-[var(--color-ink)]">
                 {resolvedTitle}
@@ -262,7 +262,7 @@ export default async function ProjectDetailPage({
               blurDataURL={project.coverImage.blurDataURL}
               fallbackSrc={
                 project.coverImage.fallbackSrc ??
-                "/images/completed/zep-limestone-courtyard.jpg"
+                "/images/zep/services/residential/residential-contemporary-dusk-exterior-768.webp"
               }
               sizes="100vw"
             />
@@ -438,6 +438,7 @@ export default async function ProjectDetailPage({
                       controls
                       playsInline
                       poster={video.posterSrc}
+                      preload="metadata"
                       className="aspect-video w-full bg-[#20211F] object-cover"
                     >
                       <source src={video.src} type="video/mp4" />

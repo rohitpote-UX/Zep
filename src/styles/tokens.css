@@ -1,7 +1,9 @@
 /* ==========================================================================
    ZEP CONSTRUCTION — DESIGN SYSTEM TOKENS
-   Palette: Charcoal (#20211F), Ivory (#F4F1EA), Stone (#B9B1A3),
-            Bronze (#997C59), Neutral Grey (#777A73)
+   Base Identity: Charcoal (#20211F), Ivory (#F4F1EA), Stone (#B9B1A3),
+                  Bronze (#997C59), Neutral Grey (#777A73)
+   Maharashtra Earth & Dusk Accents: Terracotta (#B5562F), Marigold (#E0A12B),
+                  Basalt Green (#2F5D50), Dusk (#2B3557)
    Spacing unit: 8px grid
    ========================================================================== */
 
@@ -18,8 +20,30 @@
   /* AA Accessible Text Extensions */
   --color-muted-ink: #575952;
   --color-accent-ink: #72593b;
-  --color-paper-translucent: rgba(244, 241, 234, 0.86);
+  --color-paper-translucent: rgba(244, 241, 234, 0.88);
   --color-ink-subtle: rgba(32, 33, 31, 0.06);
+
+  /* Extended Brand Palette — "Maharashtra Earth & Dusk" */
+  --color-terracotta: #b5562f;        /* brick / clay-pot — primary colour accent (large headings, icons, borders) */
+  --color-terracotta-ink: #9a4424;    /* AA text on ivory (5.76:1) & solid fill for ivory label text */
+  --color-terracotta-tint: #f6e3d6;   /* soft warm section/tile background */
+
+  --color-marigold: #e0a12b;          /* warm highlight — fills, badges, stars (use charcoal text) */
+  --color-marigold-ink: #8a5e08;      /* AA marigold-toned text on light backgrounds (5.05:1 on ivory) */
+  --color-marigold-tint: #fbefd3;     /* soft highlight background */
+
+  --color-basalt-green: #2f5d50;      /* farmland / trust — deep section bg (ivory text 6.60:1) */
+  --color-sage-tint: #e3ebe4;         /* soft green background */
+
+  --color-dusk: #2b3557;              /* dusk sky from finished-home photos — cinematic dark sections */
+  --color-dusk-tint: #e4e7f0;         /* soft dusk background */
+
+  --color-whatsapp: #25d366;          /* only for WhatsApp buttons (use charcoal ink for AA 8.08:1) */
+
+  /* Gradients */
+  --gradient-warm: linear-gradient(135deg, #b5562f 0%, #e0a12b 100%);
+  --gradient-dusk: linear-gradient(160deg, #2b3557 0%, #20211f 100%);
+  --gradient-earth: linear-gradient(135deg, #2f5d50 0%, #20211f 100%);
 
   /* Typography Scale (Fluid) */
   --text-hero: clamp(2.9rem, 7.5vw, 7rem);
@@ -45,7 +69,7 @@
   --grid-columns: 12;
   --grid-gap: 16px;
   --page-gutter: 20px;
-  --section-space: 72px;
+  --section-space: 56px;
   --header-height: 72px;
 
   /* Radii & Elevation */
@@ -76,7 +100,7 @@
 @media (min-width: 640px) {
   :root {
     --page-gutter: 32px;
-    --section-space: 88px;
+    --section-space: 72px;
     --grid-gap: 24px;
     --header-height: 80px;
   }
@@ -86,7 +110,7 @@
 @media (min-width: 1024px) {
   :root {
     --page-gutter: 48px;
-    --section-space: 128px;
+    --section-space: 88px;
     --grid-gap: 24px;
     --header-height: 88px;
   }
@@ -96,7 +120,7 @@
 @media (min-width: 1440px) {
   :root {
     --page-gutter: 48px;
-    --section-space: 144px;
+    --section-space: 96px;
     --grid-gap: 32px;
   }
 }
@@ -114,6 +138,46 @@
 
   --color-muted-ink: #b9b1a3;
   --color-accent-ink: #c7a982;
+  --color-terracotta-ink: #d9825a;
+  --color-marigold-ink: #f0be5c;
   --color-paper-translucent: rgba(32, 33, 31, 0.86);
+  --color-ink-subtle: rgba(244, 241, 234, 0.08);
+}
+
+/* Earth Theme Surface Scope (Basalt Green — Eco / Sustainable Masonry) */
+[data-theme="earth"],
+.theme-earth {
+  --color-ink: #f4f1ea;
+  --color-paper: #2f5d50;
+  --color-stone: #d3dfd5;
+  --color-accent: #e0a12b;
+  --color-muted: #c2d4c7;
+  --color-line: rgba(244, 241, 234, 0.2);
+  --color-surface: #254b40;
+
+  --color-muted-ink: #dce8de;
+  --color-accent-ink: #f5c768;
+  --color-terracotta-ink: #f2a483;
+  --color-marigold-ink: #f5c768;
+  --color-paper-translucent: rgba(47, 93, 80, 0.9);
+  --color-ink-subtle: rgba(244, 241, 234, 0.09);
+}
+
+/* Dusk Theme Surface Scope (Deep Blue — Evening Homes & Active Sites) */
+[data-theme="dusk"],
+.theme-dusk {
+  --color-ink: #f4f1ea;
+  --color-paper: #2b3557;
+  --color-stone: #cfd5e6;
+  --color-accent: #e0a12b;
+  --color-muted: #b5bdd6;
+  --color-line: rgba(244, 241, 234, 0.18);
+  --color-surface: #212945;
+
+  --color-muted-ink: #d5dbf0;
+  --color-accent-ink: #f0be5c;
+  --color-terracotta-ink: #eb936d;
+  --color-marigold-ink: #f0be5c;
+  --color-paper-translucent: rgba(43, 53, 87, 0.9);
   --color-ink-subtle: rgba(244, 241, 234, 0.08);
 }

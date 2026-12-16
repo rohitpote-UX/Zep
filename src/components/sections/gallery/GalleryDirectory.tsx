@@ -9,6 +9,7 @@ import {
   GALLERY_FILTER_KEY_MAP,
   resolveGalleryItemCopy,
 } from "@/i18n/mappings";
+import { ZEP_MEDIA_BY_ID } from "@/data/zep-media";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 import type { GalleryCategoryFilter, GalleryItem } from "@/lib/api/types";
 import { MOTION_EASES } from "@/lib/motion";
@@ -123,9 +124,9 @@ export function GalleryDirectory({
                   <Image
                     src={
                       erroredSrcs[item.src] &&
-                      (item.fallbackSrc ?? "/images/gallery/zep-interior-limestone.jpg") !==
+                      (item.fallbackSrc ?? ZEP_MEDIA_BY_ID["img-037"].fallbackSrc) !==
                         item.src
-                        ? (item.fallbackSrc ?? "/images/gallery/zep-interior-limestone.jpg")
+                        ? (item.fallbackSrc ?? ZEP_MEDIA_BY_ID["img-037"].fallbackSrc)
                         : item.src
                     }
                     alt={localized.caption}
@@ -138,7 +139,7 @@ export function GalleryDirectory({
                     blurDataURL={!erroredSrcs[item.src] ? item.blurDataURL : undefined}
                     onError={() => {
                       const fallback =
-                        item.fallbackSrc ?? "/images/gallery/zep-interior-limestone.jpg";
+                        item.fallbackSrc ?? ZEP_MEDIA_BY_ID["img-037"].fallbackSrc;
                       if (fallback !== item.src) {
                         setErroredSrcs((prev) => ({ ...prev, [item.src]: true }));
                       }
