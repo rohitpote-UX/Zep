@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="mr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#F4F1EA" />
+    <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="icon"
+      href="/icons/favicon-48.png"
+      sizes="48x48"
+      type="image/png"
+    />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <!--seo-->
+    <title>ZEP Construction</title>
+    <!--/seo-->
+    <script>
+      // Veil for the first home-page visit of a session. The storage key and the
+      // time limit match PRELOADER_* in src/lib/constants.js.
+      (function () {
+        try {
+          if (window.matchMedia("(prefers-reduced-motion: reduce)").matches)
+            return;
+          var path = window.location.pathname.replace(/\/+$/, "");
+          if (path !== "" && path !== "/en") return;
+          if (window.sessionStorage.getItem("zep_preloader_seen_v1") === "1")
+            return;
+          document.documentElement.dataset.zepPreloader = "active";
+          window.setTimeout(function () {
+            delete document.documentElement.dataset.zepPreloader;
+          }, 2600);
+        } catch (error) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[var(--color-paper)] text-[var(--color-ink)] antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,91 +1,56 @@
-# ZEP Construction — Operations, Deployment & Editorial Handover Guide
+# Publishing and editing the ZEP Construction website
 
-## 1. Architecture & Technology Stack
+## Publish to Hostinger
 
-- **Frontend:** Next.js `16.4.6` App Router, React `19.3.1`, TypeScript strict mode, Tailwind CSS `4.3.5`, GSAP `3.15.1`, Lenis `1.3.28`, Framer Motion `14.14.0`, React Hook Form `7.92.0`, Zod `4.6.7`.
-- **Backend & Admin:** PHP `8.2+`, Laravel `12` (`laravel/framework v12.74.0`), Filament Admin (`filament/filament v3.3.58`), MySQL 8.0 (production/staging) & SQLite (automated PHPUnit tests).
-- **Decoupled Boundary:** Next.js communicates exclusively over HTTPS REST API (`/api/v1/*`) via `NEXT_PUBLIC_API_URL`. Next.js never connects directly to MySQL and never exposes private backend credentials in browser bundles.
+You need Node.js 22 or newer on your computer. Any Hostinger web hosting plan works.
 
----
+The domain `https://zepconstruction.in` is set as `SITE_URL` in `src/lib/constants.js`.
 
-## 2. Local Development Setup
+1. **Build.**
 
-### Backend (`backend/`)
-1. Ensure PHP 8.2+ has `intl`, `gd`, `mbstring`, `openssl`, `fileinfo`, `pdo_mysql`, and `pdo_sqlite` enabled.
-2. Copy `.env.example` -> `.env`, set `DB_*` (MySQL or SQLite), `FRONTEND_URL=http://localhost:3000`, `CORS_ALLOWED_ORIGINS=http://localhost:3000`, and SMTP settings.
-3. Install dependencies & initialize:
-   ```bash
-   cd backend
-   composer install
-   php artisan key:generate
-   php artisan migrate --seed
-   php artisan storage:link
-   php artisan zep:create-admin
-   ```
-4. Start API + Admin server & Queue worker:
-   ```bash
-   php artisan serve --port=8000
-   php artisan queue:work --tries=3
-   ```
-
-### Frontend (project root)
-1. Copy `.env.local.example` -> `.env.local` and set `NEXT_PUBLIC_API_URL=http://127.0.0.1:8000/api/v1`.
-2. Start Next.js:
    ```bash
    npm install
-   npm run dev
+   npm run build:zip
    ```
 
----
+   This creates `hostinger-upload.zip`.
 
-## 3. Managing Content in Filament Admin (`/admin`)
+2. **Upload.** In hPanel open **Files → File Manager → public_html**. Delete the old website files, upload the zip and extract it there, then delete the zip. `index.html` must sit directly in `public_html`, not in a subfolder.
 
-1. Sign in at `https://api.zepconstruction.example/admin`.
-2. **Company Settings:** Edit company name, tagline, hero copy/media, address, verified phone/WhatsApp/email, social links, strengths, verified certifications, and speculative-careers toggle.
-3. **Projects, Media & Progress:**
-   - Create projects under **Portfolio -> Projects**, choose category, status (`Completed`, `Ongoing`, `Upcoming`), and toggle `Published` / `Featured`.
-   - Upload project photos/videos or external HTTPS video URLs under the **Project Media & Gallery** relation tab. Always fill descriptive `alt_text`.
-   - Under **Construction Progress Updates**, log site milestones. Leave **Progress % Approved** turned off until management approves disclosing percentage progress publicly.
-   - Projects cannot be permanently deleted while published & featured; unfeature/unpublish first, or soft-delete and restore safely.
-4. **Services, Team, Testimonials, Achievements, Blog & SEO:**
-   - Only **Approved** testimonials and **Verified** achievements appear on the public website.
-   - Manage page-specific titles, meta descriptions, and canonical paths under **SEO Settings**.
-5. **Enquiries & Career Applications:**
-   - Filter incoming leads under **Enquiries**, update status (`New -> In Review -> Contacted -> Archived`), and add internal notes.
-   - Career resumes are saved on the private `local` disk (`storage/app/private`). Use **Download Resume** inside Filament **Career Applications**; resumes are never exposed in public storage.
+3. **Turn on HTTPS.** In hPanel open **Security → SSL**, install the free certificate and enable **Force HTTPS**.
 
----
+4. **Check** `/about`, `/videos`, `/en` and `/sitemap.xml` on the live domain.
 
-## 4. Production Deployment Checklist
+Repeat steps 1 and 2 after every change.
 
-### Environments
-Maintain separate `.env` configurations for **Development**, **Staging** (`.env.staging.example`), and **Production** (`.env.production.example`). Never run destructive migrations directly against production.
+## Get found on Google
 
-### Backend (PHP/Laravel Host)
-- Serve over HTTPS with Nginx/Apache pointing strictly to `backend/public`.
-- Set `APP_ENV=production`, `APP_DEBUG=false`, `ZEP_MEDIA_DISK=s3` (or CDN-backed object storage), `QUEUE_CONNECTION=database` (or Redis).
-- Run deploy hooks:
-  ```bash
-  composer install --no-dev --optimize-autoloader
-  php artisan migrate --force
-  php artisan config:cache
-  php artisan route:cache
-  php artisan view:cache
-  php artisan filament:optimize
-  ```
-- Configure Supervisor for `php artisan queue:work --sleep=3 --tries=3` (handles WebP thumbnails, enquiry/career emails, and Next.js ISR revalidation) and cron `* * * * * php artisan schedule:run`.
+The website has a page for Karad (`/construction-company-in-karad`), titles and descriptions per page, structured data and a sitemap. These steps happen outside the website and matter most for local searches:
 
-### Frontend (Vercel / Next.js Host)
-- Set `.env.production` values (`NEXT_PUBLIC_API_URL`, `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_MEDIA_ORIGIN`, `REVALIDATE_SECRET`, `LARAVEL_API_URL`).
-- Verify `GET /sitemap.xml` and `GET /robots.txt` resolve against production URLs.
+1. **Google Business Profile** (business.google.com): create and verify the listing with the same name and phone number as the website, choose a construction category, set Karad as the service area, and add site photos.
+2. **Google Search Console** (search.google.com/search-console): add `zepconstruction.in`, verify it through DNS, and submit `https://zepconstruction.in/sitemap.xml`.
+3. **Reviews:** ask each real customer for a Google review after handover, and reply to every one.
+4. **Keep adding real work:** new projects with photos and their location, and short articles, in Marathi first.
+5. **Office address:** the city is set to Karad. Enter the street address as `address` in `zepContact` in `src/data/zep.js`. It then appears on the website and in the data Google reads.
 
----
+## If something looks wrong
 
-## 5. Backups, Recovery & Troubleshooting
+| Problem | Fix |
+|---|---|
+| Home page works, other pages show 404 | `.htaccess` is missing from `public_html`. It is a hidden file: turn on "show hidden files" in File Manager, and upload the zip rather than selected files. |
+| Page is blank or has no styling | The files are in a subfolder. Move them directly into `public_html`. |
+| Old version still shows | Clear the cache in hPanel, then reload the page. |
 
-- **Database Backups:** Schedule daily automated encrypted `mysqldump` snapshots retained for 30 days plus pre-deployment snapshots before running `migrate --force`.
-- **Media Backups:** Enable bucket versioning and cross-region replication on S3/object storage, plus daily backup of `backend/storage/app/private` (applicant resumes).
-- **Troubleshooting:**
-  - *CORS Errors:* Confirm `CORS_ALLOWED_ORIGINS` matches exact frontend scheme/host/port (`https://...`), then run `php artisan config:cache`.
-  - *Stale Frontend Data:* Check `FRONTEND_REVALIDATE_URL` & `REVALIDATE_SECRET` match between backend and Next.js `/api/revalidate` and verify `queue:work` is running.
-  - *Admin Upload Errors:* Ensure PHP `upload_max_filesize` and `post_max_size` exceed `ZEP_MAX_IMAGE_SIZE_KB` / `ZEP_MAX_VIDEO_SIZE_KB`.
+## Edit the content
+
+| To change | Edit |
+|---|---|
+| Any English or Marathi text | `messages/en.json` and `messages/mr.json` (same keys in both) |
+| Phone, WhatsApp, email, address | `zepContact` in `src/data/zep.js` |
+| Projects | `src/data/mock/projects.js`, and their texts under `projects.items` in `messages/` |
+| Gallery, blog posts, job openings, certifications | `src/data/site-content.js` |
+| Numbers on the home page | `src/data/hero-stats.config.js` |
+
+Values in square brackets, such as `[OFFICIAL_EMAIL]`, are placeholders. The website hides them until a real value is entered.
+
+Put new photos in `public/images/` and run `npm run images`. Videos go in `public/media/`.

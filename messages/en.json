@@ -10,12 +10,12 @@
     "view": "View",
     "all": "All",
     "contactStudio": "Contact Studio",
-    "regionFallback": "Maharashtra, India",
     "preloaderTagline": "Architecture · Craft · Structure",
     "preloaderStatus": "Loading",
     "industry": "Architectural Construction & Development",
-    "region": "Maharashtra",
-    "swipeHint": "Swipe to see more"
+    "swipeHint": "Swipe to see more",
+    "city": "Karad",
+    "country": "India"
   },
   "navigation": {
     "home": "Home",
@@ -53,7 +53,8 @@
       "videos": "Watch client testimonials, live site execution, and completed project walkthroughs.",
       "blog": "Practical construction guidance on planning, materials, and RCC strength.",
       "contact": "Discuss drawings, site visits, budgets, and timelines with our team."
-    }
+    },
+    "karad": "Construction in Karad"
   },
   "accessibility": {
     "languageSwitcher": "Language selection",
@@ -85,17 +86,17 @@
     "previousImage": "Previous image",
     "nextImage": "Next image",
     "officeMap": "{brandName} office location map",
-    "bilingualPromptLabel": "Marathi language option"
+    "bilingualPromptLabel": "English language option"
   },
   "home": {
     "hero": {
-      "eyebrow": "CONSTRUCTION | QUALITY | TRUST",
+      "eyebrow": "CONSTRUCTION COMPANY IN KARAD",
       "headlineLine1": "Building Strong Foundations.",
       "headlineLine2": "Creating Lasting Spaces.",
-      "description": "From residential homes to commercial developments, we bring together quality materials, skilled manpower and modern construction practices to deliver strong, safe and durable spaces.",
+      "description": "From homes to commercial buildings in Karad, we bring together quality materials, skilled manpower and modern construction practices to deliver strong, safe and durable spaces.",
       "primaryCta": "Discuss Your Project",
       "secondaryCta": "Explore Our Services",
-      "caption": "ZEP Construction · Maharashtra, India",
+      "caption": "ZEP Construction · Karad, Maharashtra",
       "scroll": "Scroll",
       "callNow": "Call {phone}",
       "chatWhatsapp": "Chat on WhatsApp"
@@ -138,8 +139,7 @@
     "featuredProjects": {
       "eyebrow": "Selected Works",
       "title": "Selected structures across residential and commercial construction.",
-      "description": "Verified projects and site developments undertaken by ZEP Construction.",
-      "noticeContext": "Featured projects"
+      "description": "Verified projects and site developments undertaken by ZEP Construction."
     },
     "ongoing": {
       "eyebrow": "Active Sites",
@@ -358,8 +358,7 @@
     "overview": {
       "eyebrow": "Company Overview",
       "headingWithCity": "Rooted in {city}, {country}.",
-      "headingDefault": "Built by {brandName}.",
-      "noticeContext": "Company profile details"
+      "headingDefault": "Built by {brandName}."
     },
     "vision": {
       "eyebrow": "Vision",
@@ -403,7 +402,6 @@
     },
     "team": {
       "empty": "Team profiles will be added soon.",
-      "noticeContext": "Team profiles",
       "items": {
         "zep-team-01": {
           "role": "Leadership",
@@ -424,8 +422,6 @@
       "pageEyebrow": "Capabilities",
       "title": "Our Services",
       "description": "Comprehensive construction solutions designed to meet residential and commercial requirements.",
-      "noticeContext": "Service capabilities",
-      "pageNoticeContext": "Services",
       "emptyState": "Service details will be updated soon."
     },
     "actions": {
@@ -608,7 +604,6 @@
     },
     "directory": {
       "eyebrow": "Portfolio",
-      "noticeContext": "Project portfolio",
       "updating": "Updating portfolio...",
       "countOne": "{count} commission shown",
       "countMany": "{count} commissions shown",
@@ -752,7 +747,6 @@
       "previewTitle": "Photography from active formwork through completed spaces.",
       "previewDescription": "Real photos of the homes we build: from foundation and brickwork to finished rooms.",
       "openFullGallery": "Open Full Gallery",
-      "noticeContext": "Visual archive",
       "emptyState": "More photos for this category are coming soon. Please check the other categories.",
       "videoAwaiting": "Video slot awaiting asset"
     },
@@ -910,7 +904,6 @@
       "description": "Simple, useful guides on building your home, choosing materials and how we work on site."
     },
     "directory": {
-      "noticeContext": "Journal articles",
       "emptyBadge": "Editorial Archive",
       "emptyTitle": "No published journal articles yet.",
       "emptyBody": "New articles on home building, materials and site tips are coming soon. Meanwhile, see the homes we have built.",
@@ -955,7 +948,6 @@
       }
     },
     "openings": {
-      "noticeContext": "Career openings",
       "availableEyebrow": "Available Positions",
       "availableTitle": "Open disciplines.",
       "applyEyebrow": "Apply Now",
@@ -991,11 +983,7 @@
     }
   },
   "forms": {
-    "honeypotLabel": "Website",
     "submitting": "Submitting...",
-    "uploading": "Uploading...",
-    "referencePrefix": "Reference: {code}",
-    "existingReference": "Existing reference: {code}",
     "contact": {
       "defaultService": "General Consultation",
       "projectPrefill": "Inquiry regarding scope similar to {project}: ",
@@ -1013,17 +1001,16 @@
       "consentLabel": "I consent to {companyName} reviewing this inquiry solely to respond regarding my project request.",
       "directCorrespondence": "Direct correspondence: {email}",
       "whatsappFooter": "WhatsApp enquiry:",
-      "submit": "Send Inquiry",
-      "successEyebrow": "Inquiry Recorded",
-      "successHeading": "Thank you — your project inquiry is confirmed.",
-      "successDefaultMessage": "Thank you. Your inquiry has been saved and routed to our team.",
+      "submit": "Send on WhatsApp",
       "sendAnother": "Send Another Inquiry",
-      "deliveryError": "We could not confirm delivery of your inquiry. Please reach our studio directly.",
-      "networkError": "Network error while sending your inquiry. Please retry or contact us directly.",
       "quickBarTitle": "Prefer talking directly with our team?",
       "quickBarSubtitle": "Call or message on WhatsApp to discuss your plot, estimate, or house plans right away.",
       "quickWhatsapp": "Chat on WhatsApp",
-      "quickCall": "Call {phone}"
+      "quickCall": "Call {phone}",
+      "handoffEyebrow": "One last step",
+      "handoffHeading": "Press send in WhatsApp to deliver your inquiry.",
+      "handoffBody": "WhatsApp has opened with your details filled in. Your inquiry reaches our team once you press send there. If it did not open, use the button below.",
+      "openWhatsapp": "Open WhatsApp"
     },
     "careers": {
       "nameLabel": "Full Name",
@@ -1031,16 +1018,14 @@
       "phoneLabel": "Phone Number",
       "positionLabel": "Position",
       "positionPlaceholder": "Role or engineering discipline",
-      "resumeLabel": "Resume (PDF, DOC, DOCX — Max 5 MB)",
       "coverNoteLabel": "Cover Note (Optional)",
-      "submit": "Submit Application",
-      "successEyebrow": "Application Recorded",
-      "successBody": "Your resume has been encrypted and stored privately for review by the hiring team.",
+      "submit": "Apply on WhatsApp",
       "submitAnother": "Submit Another Application",
-      "notConfigured": "Online applications are not available right now. Please call or WhatsApp us to apply.",
-      "resumeRequired": "Please attach your resume in PDF, DOC, or DOCX format.",
-      "submitError": "Unable to submit application. Please verify fields and resume format.",
-      "networkError": "Network error submitting application. Please try again."
+      "handoffEyebrow": "One last step",
+      "handoffHeading": "Press send in WhatsApp to apply.",
+      "handoffBody": "WhatsApp has opened with your details filled in. Press send there, then attach your resume in the same chat.",
+      "openWhatsapp": "Open WhatsApp",
+      "resumeNote": "You can attach your resume in the WhatsApp chat that opens next."
     },
     "validation": {
       "nameMin": "Please provide your full name (at least 2 characters).",
@@ -1051,12 +1036,6 @@
       "locationMin": "Please indicate the city or site location.",
       "messageMin": "Please share at least 20 characters describing your scope.",
       "consentRequired": "Please confirm consent so our team may respond to your inquiry."
-    },
-    "api": {
-      "invalidJson": "Request body must be valid JSON.",
-      "validationError": "Please review the highlighted fields and try again.",
-      "backendUnreachable": "Unable to reach the inquiry backend right now. Please contact our office directly.",
-      "notConfigured": "Online enquiries are not available right now. Please call or WhatsApp us on the numbers on this page."
     }
   },
   "footer": {
@@ -1071,7 +1050,9 @@
     "studioLabel": "Studio",
     "directLabel": "Direct",
     "copyright": "© {year} {brandName}. All rights reserved.",
-    "backToTop": "Back to Top"
+    "backToTop": "Back to Top",
+    "creditLabel": "Website designed and developed by",
+    "creditPitch": "Need a website for your business? Call"
   },
   "legal": {
     "eyebrow": "Legal Governance",
@@ -1101,8 +1082,6 @@
     "registrationOnRequest": "registration details available on request"
   },
   "errors": {
-    "apiUnavailableTitle": "{contextLabel} are temporarily unavailable from the content server.",
-    "apiUnavailableBody": "Please refresh shortly or contact our studio directly for up-to-date project documentation.",
     "notFound": {
       "eyebrow": "Error 404 · Route Not Found",
       "title": "Looks like this path wasn't built.",
@@ -1196,27 +1175,25 @@
     }
   },
   "metadata": {
-    "defaultTitle": "ZEP Construction | Residential & Commercial Construction in Maharashtra",
-    "defaultDescription": "Explore ZEP Construction's residential construction, commercial projects, turnkey solutions, home renovation and construction management services in Maharashtra.",
     "home": {
-      "title": "ZEP Construction | Residential & Commercial Construction in Maharashtra",
-      "description": "Explore ZEP Construction's residential construction, commercial projects, turnkey solutions, home renovation and construction management services in Maharashtra."
+      "title": "Best Construction Company in Karad | ZEP Construction",
+      "description": "Planning a house, bungalow or commercial building in Karad? ZEP Construction offers construction with material, RCC work, turnkey projects and renovation. Call 7057897434."
     },
     "about": {
-      "title": "About ZEP Construction | Purpose, Mission & Principles",
-      "description": "Learn about ZEP Construction's mission, transparent dealings, skilled manpower and focus on strong, safe and durable construction."
+      "title": "About ZEP Construction | Construction Company in Karad",
+      "description": "Learn how ZEP Construction builds in and around Karad with quality materials, skilled manpower and transparent dealings."
     },
     "services": {
-      "title": "Construction Services in Maharashtra | ZEP Construction",
-      "description": "Residential construction, commercial construction, turnkey projects, home renovation, structural construction, supervision and complete construction with material."
+      "title": "Construction Services in Karad – Home, Commercial, RCC | ZEP Construction",
+      "description": "Home and commercial construction, turnkey projects, renovation, RCC work, site supervision and complete construction with material in Karad."
     },
     "projects": {
-      "title": "Projects Portfolio | ZEP Construction",
-      "description": "View residential and commercial construction project updates shared by ZEP Construction."
+      "title": "Construction Projects – Houses & Buildings | ZEP Construction",
+      "description": "See completed and ongoing residential and commercial construction projects by ZEP Construction, with photos and drawings."
     },
     "gallery": {
-      "title": "Construction Gallery & Visual References | ZEP Construction",
-      "description": "Architectural, interior, structural framing and finish study photography curated by ZEP Construction."
+      "title": "Construction Photo Gallery – Sites & Homes | ZEP Construction",
+      "description": "Foundations, RCC columns, brickwork and finishing: real site photos from ZEP Construction."
     },
     "videos": {
       "title": "Client Reviews & Site Films | ZEP Construction",
@@ -1227,8 +1204,8 @@
       "description": "Published articles and construction notes from ZEP Construction."
     },
     "contact": {
-      "title": "Contact ZEP Construction | 7057897434 & 9763799777",
-      "description": "Connect with ZEP Construction via phone, WhatsApp or enquiry form to discuss residential or commercial construction requirements."
+      "title": "Contact a Building Contractor in Karad | ZEP Construction",
+      "description": "Call or WhatsApp ZEP Construction about your house or building project in Karad: 7057897434, 9763799777."
     },
     "careers": {
       "title": "Careers | ZEP Construction",
@@ -1241,6 +1218,10 @@
     "terms": {
       "title": "Terms & Conditions | ZEP Construction",
       "description": "Website terms of use and informational notices for ZEP Construction."
+    },
+    "karad": {
+      "title": "Construction Company in Karad – Home & Building Contractor | ZEP Construction",
+      "description": "Looking for a building contractor in Karad for a house, bungalow, shop or commercial building? See services, what affects cost, and common questions. Call 7057897434."
     }
   },
   "media": {
@@ -1287,9 +1268,40 @@
     }
   },
   "bilingualPrompt": {
-    "title": "मराठीत पहा? / View in Marathi?",
-    "subtitle": "Switch to simple, everyday Marathi anytime.",
-    "switchCta": "मराठीत पहा",
+    "title": "View in English? / इंग्रजीत पहा?",
+    "subtitle": "Switch the website to English anytime.",
+    "switchCta": "English",
     "dismiss": "Dismiss language prompt"
+  },
+  "karad": {
+    "section": {
+      "eyebrow": "Karad & nearby",
+      "title": "Your partner for the best construction in Karad.",
+      "body": "Bought a plot, replacing an old house, or putting up a shop or commercial building? ZEP Construction handles the whole job in one place, from foundation to finishing.",
+      "cta": "See our services in Karad"
+    },
+    "page": {
+      "eyebrow": "Karad, Satara District",
+      "title": "Construction Company in Karad",
+      "description": "Houses, bungalows, shops and commercial buildings — complete construction from planning to handover.",
+      "introTitle": "Building a house or commercial property in Karad?",
+      "introP1": "Building is a big decision, so the scope of work, materials and schedule should be clear from the start. ZEP Construction takes on residential and commercial construction for families and businesses in and around Karad.",
+      "introP2": "Choose complete construction with material, only the RCC structure, or supervision for work already under way. Send your plot details and drawings on WhatsApp and we can start the discussion from there.",
+      "servicesTitle": "Our construction services in Karad",
+      "projectsTitle": "Selected work",
+      "faqTitle": "Common questions about construction in Karad"
+    },
+    "faq": {
+      "q1": "How do I choose the best construction company in Karad?",
+      "a1": "Look at completed and ongoing work first. Get material brands and grades, the scope of work, payment stages and the schedule in writing. Ask who will supervise the site. Do not decide on the lowest rate alone.",
+      "q2": "How much does it cost to build a house in Karad?",
+      "a2": "Cost depends on built-up area, number of floors, soil and foundation, material grade and finishing. A fair estimate needs your drawings and a look at the site. Send us your plot details and we will discuss a budget.",
+      "q3": "Do you build with material included?",
+      "a3": "Yes. We supply both material and construction as per the agreed scope. The materials to be used are settled before work starts.",
+      "q4": "Do you renovate old houses?",
+      "a4": "Yes. We take on renovation to improve the usability, strength and look of existing houses. The current condition of the house has to be checked first.",
+      "q5": "What do I need to get started?",
+      "a5": "The plot location and size, drawings if you have them, the area you want to build and a rough budget. Check with the local office which documents you need for building permission. To begin, call or WhatsApp 7057897434."
+    }
   }
 }

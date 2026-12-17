@@ -99,7 +99,7 @@ function findDuplicateKeys(rawJson, fileLabel) {
     } else if (ch === '"') {
       readString();
     } else {
-      while (i < len && !/[\s,\}\]]/.test(rawJson[i])) i++;
+      while (i < len && !/[\s,}\]]/.test(rawJson[i])) i++;
     }
   }
 
@@ -171,11 +171,15 @@ function main() {
     }
     const mrVal = mrMap.get(key);
     if (enVal === "__OBJECT__" && mrVal !== "__OBJECT__") {
-      errors.push(`Nesting mismatch at "${key}": object in en.json, leaf in mr.json`);
+      errors.push(
+        `Nesting mismatch at "${key}": object in en.json, leaf in mr.json`,
+      );
       continue;
     }
     if (enVal !== "__OBJECT__" && mrVal === "__OBJECT__") {
-      errors.push(`Nesting mismatch at "${key}": leaf in en.json, object in mr.json`);
+      errors.push(
+        `Nesting mismatch at "${key}": leaf in en.json, object in mr.json`,
+      );
       continue;
     }
     if (typeof enVal === "string") {
@@ -190,7 +194,7 @@ function main() {
       const mrVars = extractPlaceholders(mrVal).join(",");
       if (enVars !== mrVars) {
         errors.push(
-          `Placeholder mismatch at "${key}": en=[${enVars}] vs mr=[${mrVars}]`
+          `Placeholder mismatch at "${key}": en=[${enVars}] vs mr=[${mrVars}]`,
         );
       }
     }
@@ -202,7 +206,9 @@ function main() {
     }
   }
 
-  const leafCount = Array.from(enMap.values()).filter((v) => v !== "__OBJECT__").length;
+  const leafCount = Array.from(enMap.values()).filter(
+    (v) => v !== "__OBJECT__",
+  ).length;
 
   if (errors.length > 0) {
     console.error(`Validation failed with ${errors.length} error(s):`);
@@ -211,7 +217,7 @@ function main() {
   }
 
   console.log(
-    `OK: messages/en.json and messages/mr.json match cleanly (${leafCount} leaf translation keys validated).`
+    `OK: messages/en.json and messages/mr.json match cleanly (${leafCount} leaf translation keys validated).`,
   );
 }
 

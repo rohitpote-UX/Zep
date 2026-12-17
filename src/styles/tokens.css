@@ -8,6 +8,11 @@
    ========================================================================== */
 
 :root {
+  /* Fonts (self-hosted through @fontsource) */
+  --font-display: "Instrument Serif";
+  --font-body: "Manrope Variable";
+  --font-devanagari: "Noto Sans Devanagari Variable";
+
   /* Brand & Semantic Colours (Light Theme Default) */
   --color-ink: #20211f;
   --color-paper: #f4f1ea;
@@ -24,21 +29,21 @@
   --color-ink-subtle: rgba(32, 33, 31, 0.06);
 
   /* Extended Brand Palette — "Maharashtra Earth & Dusk" */
-  --color-terracotta: #b5562f;        /* brick / clay-pot — primary colour accent (large headings, icons, borders) */
-  --color-terracotta-ink: #9a4424;    /* AA text on ivory (5.76:1) & solid fill for ivory label text */
-  --color-terracotta-tint: #f6e3d6;   /* soft warm section/tile background */
+  --color-terracotta: #b5562f; /* brick / clay-pot — primary colour accent (large headings, icons, borders) */
+  --color-terracotta-ink: #9a4424; /* AA text on ivory (5.76:1) & solid fill for ivory label text */
+  --color-terracotta-tint: #f6e3d6; /* soft warm section/tile background */
 
-  --color-marigold: #e0a12b;          /* warm highlight — fills, badges, stars (use charcoal text) */
-  --color-marigold-ink: #8a5e08;      /* AA marigold-toned text on light backgrounds (5.05:1 on ivory) */
-  --color-marigold-tint: #fbefd3;     /* soft highlight background */
+  --color-marigold: #e0a12b; /* warm highlight — fills, badges, stars (use charcoal text) */
+  --color-marigold-ink: #8a5e08; /* AA marigold-toned text on light backgrounds (5.05:1 on ivory) */
+  --color-marigold-tint: #fbefd3; /* soft highlight background */
 
-  --color-basalt-green: #2f5d50;      /* farmland / trust — deep section bg (ivory text 6.60:1) */
-  --color-sage-tint: #e3ebe4;         /* soft green background */
+  --color-basalt-green: #2f5d50; /* farmland / trust — deep section bg (ivory text 6.60:1) */
+  --color-sage-tint: #e3ebe4; /* soft green background */
 
-  --color-dusk: #2b3557;              /* dusk sky from finished-home photos — cinematic dark sections */
-  --color-dusk-tint: #e4e7f0;         /* soft dusk background */
+  --color-dusk: #2b3557; /* dusk sky from finished-home photos — cinematic dark sections */
+  --color-dusk-tint: #e4e7f0; /* soft dusk background */
 
-  --color-whatsapp: #25d366;          /* only for WhatsApp buttons (use charcoal ink for AA 8.08:1) */
+  --color-whatsapp: #25d366; /* only for WhatsApp buttons (use charcoal ink for AA 8.08:1) */
 
   /* Gradients */
   --gradient-warm: linear-gradient(135deg, #b5562f 0%, #e0a12b 100%);

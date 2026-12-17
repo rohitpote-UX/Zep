@@ -11,12 +11,10 @@
 # Testing
 /coverage
 
-# Next.js
-/.next/
-/out/
-
-# Production
-/build
+# Build output
+/dist
+/dist-ssr
+/hostinger-upload.zip
 
 # Debug
 npm-debug.log*
@@ -27,21 +25,6 @@ yarn-error.log*
 # Env files
 .env*
 
-# Vercel
-.vercel
-
-# Backend Laravel Artifacts
-/backend/vendor
-/backend/.env
-/backend/.env.backup
-/backend/storage/*.key
-/backend/public/storage
-/backend/.php-ini
-
 # Playwright / Test artifacts
 /test-results
 /playwright-report
-
-# TypeScript
-*.tsbuildinfo
-next-env.d.ts

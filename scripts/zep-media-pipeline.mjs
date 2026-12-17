@@ -4,7 +4,7 @@
  *
  * Strict Safety Guarantees:
  * - Reads ONLY zep-media-audit/media-manifest.json and zep-media-audit/approved-assets.json
- * - Never writes to or modifies public/images/All Images/ or any non-zep/ folder
+ * - Never writes to or modifies media-source/All Images/ or any non-zep/ folder
  * - Never processes BLOCKED, REVIEW, or NOT_INSPECTED assets
  * - Never overwrites existing generated files (reports SKIP_EXISTS conflicts cleanly)
  * - Strips all EXIF/GPS metadata, preserves uncropped aspect ratio, never upscales
@@ -21,12 +21,28 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const REPO_ROOT = path.resolve(__dirname, "..");
 
-const AUDIT_MANIFEST_PATH = path.join(REPO_ROOT, "zep-media-audit", "media-manifest.json");
-const APPROVAL_LIST_PATH = path.join(REPO_ROOT, "zep-media-audit", "approved-assets.json");
+const AUDIT_MANIFEST_PATH = path.join(
+  REPO_ROOT,
+  "zep-media-audit",
+  "media-manifest.json",
+);
+const APPROVAL_LIST_PATH = path.join(
+  REPO_ROOT,
+  "zep-media-audit",
+  "approved-assets.json",
+);
 const ZEP_PUBLIC_DIR = path.join(REPO_ROOT, "public", "images", "zep");
 const PUBLIC_MANIFEST_PATH = path.join(ZEP_PUBLIC_DIR, "media-manifest.json");
-const PROCESSING_REPORT_PATH = path.join(REPO_ROOT, "zep-media-audit", "processing-report.md");
-const OUTPUT_LIST_PATH = path.join(REPO_ROOT, "zep-media-audit", "output-file-list.md");
+const PROCESSING_REPORT_PATH = path.join(
+  REPO_ROOT,
+  "zep-media-audit",
+  "processing-report.md",
+);
+const OUTPUT_LIST_PATH = path.join(
+  REPO_ROOT,
+  "zep-media-audit",
+  "output-file-list.md",
+);
 
 const DRY_RUN = process.argv.includes("--dry-run");
 const TARGET_WIDTHS = [480, 768, 1280, 1920];
@@ -48,28 +64,41 @@ const FORBIDDEN_NAME_TOKENS = [
 
 function validatePublicName(name) {
   if (!/^[a-z0-9][a-z0-9-]*[a-z0-9]$/.test(name)) {
-    throw new Error(`Invalid public_name "${name}": must be lowercase hyphenated ASCII alphanumeric.`);
+    throw new Error(
+      `Invalid public_name "${name}": must be lowercase hyphenated ASCII alphanumeric.`,
+    );
   }
   if (name.includes(".")) {
-    throw new Error(`Invalid public_name "${name}": must not contain dots or double extensions.`);
+    throw new Error(
+      `Invalid public_name "${name}": must not contain dots or double extensions.`,
+    );
   }
   const low = name.toLowerCase();
   for (const tok of FORBIDDEN_NAME_TOKENS) {
     if (low.includes(tok)) {
-      throw new Error(`Forbidden identifier "${tok}" detected inside public_name "${name}".`);
+      throw new Error(
+        `Forbidden identifier "${tok}" detected inside public_name "${name}".`,
+      );
     }
   }
 }
 
 function validateOutputDirectory(relDir) {
   const normalized = relDir.replaceAll("\\", "/");
-  if (!normalized.startsWith("public/images/zep/") || !normalized.endsWith("/")) {
-    throw new Error(`Invalid output_directory "${relDir}": must start with "public/images/zep/" and end with "/".`);
+  if (
+    !normalized.startsWith("public/images/zep/") ||
+    !normalized.endsWith("/")
+  ) {
+    throw new Error(
+      `Invalid output_directory "${relDir}": must start with "public/images/zep/" and end with "/".`,
+    );
   }
   const low = normalized.toLowerCase();
   for (const tok of FORBIDDEN_NAME_TOKENS) {
     if (low.includes(tok)) {
-      throw new Error(`Forbidden token "${tok}" in output_directory "${relDir}".`);
+      throw new Error(
+        `Forbidden token "${tok}" in output_directory "${relDir}".`,
+      );
     }
   }
   return path.join(REPO_ROOT, ...normalized.split("/").filter(Boolean));
@@ -94,7 +123,11 @@ async function sha256File(filePath) {
   return crypto.createHash("sha256").update(buf).digest("hex");
 }
 
-async function encodeWithQualityBudget(pipelineFactory, format, maxTargetBytes) {
+async function encodeWithQualityBudget(
+  pipelineFactory,
+  format,
+  maxTargetBytes,
+) {
   const qualities = format === "webp" ? [82, 78, 74, 70] : [60, 52];
   let best = null;
   for (const quality of qualities) {
@@ -115,14 +148,20 @@ async function main() {
     throw new Error(`Missing audit manifest: ${AUDIT_MANIFEST_PATH}`);
   }
   if (!fs.existsSync(APPROVAL_LIST_PATH)) {
-    throw new Error(`Approval Gate Failed: ${APPROVAL_LIST_PATH} does not exist. Stopping.`);
+    throw new Error(
+      `Approval Gate Failed: ${APPROVAL_LIST_PATH} does not exist. Stopping.`,
+    );
   }
 
-  const auditManifest = JSON.parse(await fsp.readFile(AUDIT_MANIFEST_PATH, "utf8"));
+  const auditManifest = JSON.parse(
+    await fsp.readFile(AUDIT_MANIFEST_PATH, "utf8"),
+  );
   const approvals = JSON.parse(await fsp.readFile(APPROVAL_LIST_PATH, "utf8"));
 
   if (!Array.isArray(approvals.assets) || approvals.assets.length === 0) {
-    throw new Error("Approval Gate Failed: approved-assets.json contains no approved assets.");
+    throw new Error(
+      "Approval Gate Failed: approved-assets.json contains no approved assets.",
+    );
   }
 
   const auditMap = new Map(auditManifest.assets.map((a) => [a.asset_id, a]));
@@ -133,28 +172,36 @@ async function main() {
   for (const entry of approvals.assets) {
     const audited = auditMap.get(entry.asset_id);
     if (!audited) {
-      throw new Error(`Asset "${entry.asset_id}" does not exist in zep-media-audit/media-manifest.json.`);
+      throw new Error(
+        `Asset "${entry.asset_id}" does not exist in zep-media-audit/media-manifest.json.`,
+      );
     }
     if (audited.inspection_status !== "INSPECTED") {
-      throw new Error(`Asset "${entry.asset_id}" has inspection_status="${audited.inspection_status}".`);
+      throw new Error(
+        `Asset "${entry.asset_id}" has inspection_status="${audited.inspection_status}".`,
+      );
     }
     if (audited.privacy?.status !== "CLEAR") {
       throw new Error(
-        `Security Gate Blocked "${entry.asset_id}": privacy.status="${audited.privacy?.status}" (must be CLEAR).`
+        `Security Gate Blocked "${entry.asset_id}": privacy.status="${audited.privacy?.status}" (must be CLEAR).`,
       );
     }
     if (audited.media_type !== "image") {
-      throw new Error(`Unsupported media_type "${audited.media_type}" in image batch for "${entry.asset_id}".`);
+      throw new Error(
+        `Unsupported media_type "${audited.media_type}" in image batch for "${entry.asset_id}".`,
+      );
     }
 
     const srcAbs = path.join(REPO_ROOT, ...audited.source_path.split("/"));
     if (!fs.existsSync(srcAbs)) {
-      throw new Error(`Missing source file for "${entry.asset_id}": ${audited.source_path}`);
+      throw new Error(
+        `Missing source file for "${entry.asset_id}": ${audited.source_path}`,
+      );
     }
     const actualHash = await sha256File(srcAbs);
     if (actualHash !== audited.sha256) {
       throw new Error(
-        `SHA-256 mismatch on "${entry.asset_id}": expected ${audited.sha256}, found ${actualHash}.`
+        `SHA-256 mismatch on "${entry.asset_id}": expected ${audited.sha256}, found ${actualHash}.`,
       );
     }
 
@@ -170,10 +217,11 @@ async function main() {
     }
     if (
       audited.dimensions &&
-      (audited.dimensions.width !== imgWidth || audited.dimensions.height !== imgHeight)
+      (audited.dimensions.width !== imgWidth ||
+        audited.dimensions.height !== imgHeight)
     ) {
       throw new Error(
-        `Dimensions differ from audit for "${entry.asset_id}": audit ${audited.dimensions.width}x${audited.dimensions.height} vs actual ${imgWidth}x${imgHeight}`
+        `Dimensions differ from audit for "${entry.asset_id}": audit ${audited.dimensions.width}x${audited.dimensions.height} vs actual ${imgWidth}x${imgHeight}`,
       );
     }
 
@@ -205,7 +253,9 @@ async function main() {
   const conflicts = [];
   const overTargetWarnings = [];
 
-  const formats = Array.isArray(approvals.formats) ? approvals.formats : ["webp", "avif"];
+  const formats = Array.isArray(approvals.formats)
+    ? approvals.formats
+    : ["webp", "avif"];
 
   for (const job of verifiedJobs) {
     const { entry, audited, srcAbs, outAbsDir, width, height } = job;
@@ -253,7 +303,9 @@ async function main() {
             met_target: existingStat.size <= maxTargetBytes,
             status: "SKIP_EXISTS",
           });
-          outputFileRows.push(`${entry.output_directory}${outFilename} | ${fmt} | ${targetW}x${targetH} | ${existingStat.size} B | SKIP_EXISTS`);
+          outputFileRows.push(
+            `${entry.output_directory}${outFilename} | ${fmt} | ${targetW}x${targetH} | ${existingStat.size} B | SKIP_EXISTS`,
+          );
           continue;
         }
 
@@ -270,7 +322,9 @@ async function main() {
             met_target: true,
             status: "DRY_RUN_READY",
           });
-          outputFileRows.push(`${entry.output_directory}${outFilename} | ${fmt} | ${targetW}x${targetH} | 0 B | DRY_RUN`);
+          outputFileRows.push(
+            `${entry.output_directory}${outFilename} | ${fmt} | ${targetW}x${targetH} | 0 B | DRY_RUN`,
+          );
           continue;
         }
 
@@ -280,19 +334,29 @@ async function main() {
               .rotate() // auto-orient cleanly; Sharp strips EXIF/GPS by default when .withMetadata() is NOT called
               .resize({ width: targetW, withoutEnlargement: true }),
           fmt,
-          maxTargetBytes
+          maxTargetBytes,
         );
 
         await fsp.writeFile(outAbs, encoded.buf);
         // Verify output image opens cleanly, is non-zero, preserves aspect ratio, and stripped EXIF/ICC metadata
         const verifyMeta = await sharp(outAbs).metadata();
-        if (!verifyMeta.width || !verifyMeta.height || verifyMeta.exif || verifyMeta.iptc || verifyMeta.xmp) {
-          throw new Error(`Post-write verification failed for ${outAbs} (metadata present or invalid dimensions)`);
+        if (
+          !verifyMeta.width ||
+          !verifyMeta.height ||
+          verifyMeta.exif ||
+          verifyMeta.iptc ||
+          verifyMeta.xmp
+        ) {
+          throw new Error(
+            `Post-write verification failed for ${outAbs} (metadata present or invalid dimensions)`,
+          );
         }
         const origRatio = width / height;
         const outRatio = verifyMeta.width / verifyMeta.height;
         if (Math.abs(origRatio - outRatio) > 0.015) {
-          throw new Error(`Aspect ratio drift on ${outAbs}: expected ${origRatio.toFixed(4)}, got ${outRatio.toFixed(4)}`);
+          throw new Error(
+            `Aspect ratio drift on ${outAbs}: expected ${origRatio.toFixed(4)}, got ${outRatio.toFixed(4)}`,
+          );
         }
 
         if (targetW === mainWidth && fmt === "webp" && !encoded.metTarget) {
@@ -316,7 +380,9 @@ async function main() {
           met_target: encoded.metTarget,
           status: "CREATED",
         });
-        outputFileRows.push(`${entry.output_directory}${outFilename} | ${fmt} | ${targetW}x${targetH} | ${encoded.bytes} B | CREATED`);
+        outputFileRows.push(
+          `${entry.output_directory}${outFilename} | ${fmt} | ${targetW}x${targetH} | ${encoded.bytes} B | CREATED`,
+        );
       }
     }
     if (!DRY_RUN) {
@@ -327,7 +393,9 @@ async function main() {
     const altLow = `${altText.en} ${altText.mr}`.toLowerCase();
     for (const tok of FORBIDDEN_NAME_TOKENS) {
       if (altLow.includes(tok)) {
-        throw new Error(`Forbidden identifier "${tok}" inside public alt_text for "${entry.asset_id}".`);
+        throw new Error(
+          `Forbidden identifier "${tok}" inside public alt_text for "${entry.asset_id}".`,
+        );
       }
     }
 
@@ -360,7 +428,11 @@ async function main() {
 
   if (!DRY_RUN) {
     await fsp.mkdir(ZEP_PUBLIC_DIR, { recursive: true });
-    await fsp.writeFile(PUBLIC_MANIFEST_PATH, `${JSON.stringify(publicManifest, null, 2)}\n`, "utf8");
+    await fsp.writeFile(
+      PUBLIC_MANIFEST_PATH,
+      `${JSON.stringify(publicManifest, null, 2)}\n`,
+      "utf8",
+    );
 
     const reportLines = [
       "# ZEP Construction — Media Processing Report",
@@ -380,7 +452,7 @@ async function main() {
               (w) =>
                 `  - \`${w.public_url}\`: **${(w.bytes / 1024).toFixed(1)} KB** (target ${(
                   w.target_bytes / 1024
-                ).toFixed(0)} KB)`
+                ).toFixed(0)} KB)`,
             )
             .join("\n")}`,
       "",
@@ -392,7 +464,7 @@ async function main() {
         (r) =>
           `| \`${r.asset_id}\` | \`${r.format}\` | \`${r.public_url}\` | \`${r.width}x${r.height}\` | ${(
             r.bytes / 1024
-          ).toFixed(1)} KB | q${r.quality} | \`${r.status}\` |`
+          ).toFixed(1)} KB | q${r.quality} | \`${r.status}\` |`,
       ),
       "",
       "## 3. Skipped Source Assets (`101` Excluded)",
@@ -400,10 +472,15 @@ async function main() {
       "| Source Asset ID | Media Type | Privacy Status | Reason Excluded |",
       "| :--- | :--- | :--- | :--- |",
       ...skippedAssets.map(
-        (s) => `| \`${s.asset_id}\` | \`${s.media_type}\` | **${s.privacy_status}** | ${s.reason} |`
+        (s) =>
+          `| \`${s.asset_id}\` | \`${s.media_type}\` | **${s.privacy_status}** | ${s.reason} |`,
       ),
     ];
-    await fsp.writeFile(PROCESSING_REPORT_PATH, `${reportLines.join("\n")}\n`, "utf8");
+    await fsp.writeFile(
+      PROCESSING_REPORT_PATH,
+      `${reportLines.join("\n")}\n`,
+      "utf8",
+    );
 
     const fileListLines = [
       "# ZEP Construction — Output Media File List",
@@ -415,7 +492,11 @@ async function main() {
       "public/images/zep/media-manifest.json",
       "```",
     ];
-    await fsp.writeFile(OUTPUT_LIST_PATH, `${fileListLines.join("\n")}\n`, "utf8");
+    await fsp.writeFile(
+      OUTPUT_LIST_PATH,
+      `${fileListLines.join("\n")}\n`,
+      "utf8",
+    );
   }
 
   console.log(
@@ -429,8 +510,8 @@ async function main() {
         over_target_warnings: overTargetWarnings,
       },
       null,
-      2
-    )
+      2,
+    ),
   );
 }
 

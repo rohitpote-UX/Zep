@@ -1,109 +1,57 @@
 # ZEP Construction
 
-Official web platform for **ZEP Construction** (Maharashtra, India) — built with **Next.js 16 (App Router)**, **Tailwind CSS v4**, **GSAP + ScrollTrigger**, **next-intl** (English & Marathi), and a **Laravel** backend API in `/backend`.
+Website for **ZEP Construction** (Maharashtra, India) in Marathi (`/`, the default) and English (`/en`). Live address: https://zepconstruction.in
 
----
+Built with **React 19 (JavaScript)**, **Vite**, **Tailwind CSS v4** and **React Router**. It builds to plain static files: no Node.js, PHP or database is needed on the server.
 
-## Tech Stack
-
-- **Frontend:** Next.js `16.4.6` (App Router, Turbopack), React `19.3.1`, TypeScript `5.9`
-- **Styling & Typography:** Tailwind CSS v4 (`@tailwindcss/postcss`), `Instrument Serif`, `Manrope`, `Noto Sans Devanagari`
-- **Motion & Interaction:** GSAP `3.15` + ScrollTrigger, Framer Motion, Lenis smooth scroll
-- **Internationalization:** `next-intl` (`en` default at `/`, `mr` Marathi at `/mr`)
-- **Validation & Forms:** React Hook Form + Zod
-- **Icons:** Lucide React
-- **Backend CMS & API:** Laravel + Filament Admin (`/backend`)
-- **Testing & QA:** Playwright E2E, ESLint, TypeScript, custom i18n key parity validator
-
----
-
-## Key Pages & Features
-
-| Route | Description |
-|---|---|
-| `/` & `/mr` | Home page with 3s architectural preloader, video hero, animated HeroStats, Company Intro 3-frame collage, Featured & Ongoing Projects, Services, Catalan Vault & Sustainable Masonry showcase, Gallery Preview, Testimonials, and deferred-video Final CTA |
-| `/about` | Company story, Vision & Mission, Core Values, architectural **Founder** spotlight, Leadership & Team, Achievements, and Credentials |
-| `/projects` | Filterable project directory + **Architectural Design Dossiers** (inline PDF preview & full-screen PDF viewer for working drawings & 3D concept models) |
-| `/services` | Residential, commercial, turnkey, structural, renovation, and supervision service details + FAQs |
-| `/gallery` | Filterable visual archive + Awwwards-inspired staggered GSAP curtain-reveal showcase & lightbox |
-| `/videos` | Dedicated **Films & Reviews** screening room featuring client testimonials, site execution reels, and project walkthroughs |
-| `/blog` | Construction journal & technical articles |
-| `/contact` | Inquiry form, WhatsApp & phone actions, and office details |
-| `/careers` | Open positions & application form |
-
----
-
-## Getting Started (Local Development)
-
-### 1. Install Dependencies
+## Run it locally
 
 ```bash
 npm install
-```
-
-### 2. Run the Development Server
-
-```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) (English) or [http://localhost:3000/mr](http://localhost:3000/mr) (Marathi).
+Open the address shown in the terminal (normally http://localhost:3000).
 
-### 3. Available Scripts
+## Publish to Hostinger
 
-```bash
-npm run dev            # Start Next.js dev server
-npm run build          # Create production build
-npm run start          # Start production server
-npm run typecheck      # Run TypeScript check (tsc --noEmit)
-npm run lint           # Run ESLint
-npm run validate:i18n  # Verify English & Marathi translation key parity
-npm run test:e2e       # Run Playwright end-to-end tests
-```
+See [docs/DEPLOYMENT_AND_HANDOVER.md](docs/DEPLOYMENT_AND_HANDOVER.md). In short: run `npm run build:zip`, and extract `hostinger-upload.zip` inside `public_html`.
 
----
+## Commands
 
-## Environment Variables
-
-Create `.env.local` for local overrides or configure these in **Vercel → Settings → Environment Variables**:
-
-| Variable | Purpose |
+| Command | What it does |
 |---|---|
-| `NEXT_PUBLIC_SITE_URL` | Canonical site URL (e.g. `https://zepconstruction.com`) |
-| `NEXT_PUBLIC_API_URL` | Base URL for the Laravel REST API (`/api/v1`) |
-| `NEXT_PUBLIC_MEDIA_ORIGIN` | Optional external media origin for `next/image` `remotePatterns` |
-| `REVALIDATE_SECRET` | Secret header (`x-zep-revalidate-secret`) for `/api/revalidate` |
+| `npm run dev` | Development server |
+| `npm run build` | Production build in `dist/`, with ready-made HTML for every page |
+| `npm run build:zip` | Same, plus `hostinger-upload.zip` for uploading |
+| `npm run preview` | Shows the production build locally |
+| `npm run images` | Creates smaller versions of photos; run after adding or replacing one |
+| `npm run lint` | Code checks |
+| `npm run validate:i18n` | Checks that English and Marathi have the same texts |
+| `npm run test:e2e` | Browser tests (needs Google Chrome) |
 
-> In local development without `NEXT_PUBLIC_API_URL`, the app safely falls back to verified local data in `src/data/`.
-
----
-
-## Deploying to Vercel
-
-1. Push your changes to GitHub (`rohitpote-UX/Zep`).
-2. In **Vercel**, select **Add New → Project** and import **`rohitpote-UX/Zep`**.
-3. Keep **Framework Preset** as **Next.js** and **Root Directory** as `./`.
-4. Add your production environment variables (if connecting a hosted Laravel backend).
-5. Click **Deploy**.
-
----
-
-## Project Structure
+## Where things are
 
 ```text
-├── backend/                  # Laravel API + Filament Admin Panel
-├── messages/                 # next-intl translation files (en.json, mr.json)
-├── public/
-│   ├── documents/projects/   # Project design PDF dossiers
-│   ├── images/               # Optimized images, founder portrait, gallery, Catalan vault
-│   └── videos/               # Hero, footer CTA, and showcase video reels
-├── scripts/                  # i18n parity validation script
-├── src/
-│   ├── app/[locale]/         # App Router pages (EN & MR) and API routes
-│   ├── components/           # Layout, motion, UI primitives, and page sections
-│   ├── data/                 # Configs, media manifests, and fallback datasets
-│   ├── hooks/                # Custom React & GSAP animation hooks
-│   ├── i18n/                 # Routing, navigation, and message mappings
-│   └── lib/                  # API client, serializers, constants, SEO helpers
-└── next.config.ts            # Next.js config, image formats, security & cache headers
+index.html          Page template
+messages/           All English and Marathi text (en.json, mr.json)
+public/             Images, videos (media/), PDFs and .htaccess for Hostinger
+media-source/       Original photos; not part of the website
+scripts/            Prerendering, image sizes, text validation
+src/
+├── main.jsx        Starts the app in the browser
+├── entry-server.jsx  Renders pages to HTML during the build
+├── App.jsx         Layout shared by all pages
+├── routes.jsx      List of pages
+├── pages/          One file per page
+├── components/     Layout, sections, forms and UI parts
+├── data/           Projects, services, gallery, blog, contact details
+├── hooks/          React hooks
+├── i18n/           Language setup
+├── lib/            Content access, SEO, helpers
+└── styles/         Tailwind entry and design tokens
 ```
+
+## Enquiries
+
+There is no server, so the contact and careers forms open WhatsApp with the visitor's details filled in. The number is the first entry of `zepContact.phones` in `src/data/zep.js`.
