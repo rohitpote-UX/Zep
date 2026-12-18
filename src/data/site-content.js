@@ -86,7 +86,9 @@ export const COMPANY_ACHIEVEMENTS = [
   {
     id: "metric-completed",
     label: "Projects Completed",
-    verified: false,
+    // Confirmed by client on 2026-12-17.
+    verified: true,
+    numericValue: 53,
     placeholderToken: "[XX]+ Projects Completed",
   },
   {
@@ -104,7 +106,9 @@ export const COMPANY_ACHIEVEMENTS = [
   {
     id: "metric-ongoing",
     label: "Ongoing Projects",
-    verified: false,
+    // Confirmed by client on 2026-12-17.
+    verified: true,
+    numericValue: 17,
     placeholderToken: "[XX] Ongoing Projects",
   },
 ];

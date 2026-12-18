@@ -27,14 +27,14 @@ export const heroStatsConfig = {
     },
     {
       id: "projects",
-      value: 15,
+      value: 53,
       decimals: 0,
-      suffix: "+",
-      maxDisplayValue: "15+",
+      suffix: "",
+      maxDisplayValue: "53",
       approved: true,
       source: "Confirmed by client",
       reviewCount: null,
-      verifiedAt: "2026-12-16",
+      verifiedAt: "2026-12-17",
       labelKey: "items.projects.label",
     },
     {

@@ -115,7 +115,13 @@ export function AchievementsSection({ metrics }) {
     <section className="pb-[var(--section-space)]">
       <Container>
         <Divider className="mb-12" />
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div
+          className={cn(
+            "grid grid-cols-1 gap-6 sm:grid-cols-2",
+            verifiedMetrics.length === 3 && "lg:grid-cols-3",
+            verifiedMetrics.length >= 4 && "lg:grid-cols-4",
+          )}
+        >
           {verifiedMetrics.map((metric, idx) => (
             <VerifiedCounter key={metric.id} metric={metric} index={idx} />
           ))}
